@@ -1,57 +1,51 @@
 const translations = {
   "zh-Hans": {
     "welcome": "Synesthesia 会嗅嗅你的文字，将其放入香水瓶中，让它们交织成艺术。",
-    "slogan": "Synesthesia\n文字通感实验",
     "tagline": "文字通感实验",
-    "citrus": "柑橘调",
-    "floral": "花香调",
+    "floral": "花香",
     "wood": "木质与苔藓",
     "animal": "皮革与动物气息",
     "meta": "Synesthesia 文字通感实验。Synesthesia 会嗅嗅这些字，将其放入香水瓶中。",
     "drink": "茶与饮品",
-    "whiteFloral": "白花调",
     "spice": "香辛料",
     "material": "实物与材质",
     "fruit": "蔬菜与果实",
     "green": "绿叶与草本",
     "resin": "树脂与香脂",
-    "gourmand": "美食"
+    "gourmand": "美食",
+    "citrus": "柑橘"
   },
   "zh-Hant": {
     "welcome": "Synesthesia 會嗅嗅你的文字，將其放入香水瓶中，讓它們交織成藝術。",
-    "slogan": "Synesthesia\n文字通感實驗",
     "tagline": "文字通感實驗",
-    "citrus": "柑橘調",
-    "floral": "花香調",
+    "floral": "花香",
     "wood": "木質與苔蘚",
     "animal": "皮革與動物氣息",
     "meta": "Synesthesia 文字通感實驗。Synesthesia 會嗅嗅這些字，將其放入香水瓶中。",
     "drink": "茶與飲品",
-    "whiteFloral": "白花調",
     "spice": "香辛料",
     "material": "實物與材質",
     "fruit": "蔬菜與果實",
     "green": "綠葉與草本",
     "resin": "樹脂與香脂",
-    "gourmand": "美食"
+    "gourmand": "美食",
+    "citrus": "柑橘"
   },
   "en": {
     "welcome": "Synesthesia takes a sniff of your words and puts them in a perfume bottle, weaving them into art.",
-    "slogan": "Synesthesia\nAn experiment in words and senses.",
     "tagline": "An experiment in words and senses.",
-    "citrus": "Citrus",
     "floral": "Floral",
     "wood": "Woods & Mosses",
     "animal": "Leather & Animalic",
     "meta": "Synesthesia. An experiment in words and senses. Synesthesia takes a sniff of your words and puts them in a perfume bottle, weaving them into art.",
     "drink": "Tea & Drinks",
-    "whiteFloral": "White floral",
     "spice": "Spices",
     "material": "Objects & Materials",
     "fruit": "Vegetables & Fruits",
     "green": "Greens & Herbs",
     "resin": "Resins & Balsams",
-    "gourmand": "Gourmand"
+    "gourmand": "Gourmand",
+    "citrus": "Citrus"
   }
 };
 
@@ -68,6 +62,8 @@ const languagePicker = document.querySelector('#language');
 const carousel = document.querySelector('#examples');
 const appearanceButton = document.querySelector('#appearance');
 const examplePanel = document.querySelector('article');
+const bottle = document.querySelector('#bottle');
+const announcement = document.querySelector('#slide-announcement');
 const dots = [...document.querySelectorAll('[data-slide]')];
 // Preload the five local native textures before a carousel transition needs them.
 examples.forEach(example => {
@@ -87,7 +83,6 @@ function animateBottleChange() {
   transitionLayers.forEach(layer => layer.remove());
   transitionAnimations = [];
   transitionLayers = [];
-  const bottle = document.querySelector('#bottle');
   const appearance = getComputedStyle(bottle);
   // Crossfade only scent and halo layers. Glass, outlines, and cap stay mounted.
   for (const selector of ['.scent-field', '.bottle-halo']) {
@@ -111,22 +106,22 @@ function animateBottleChange() {
     transitionAnimations.push(incoming.animate([{ opacity: 0 }, { opacity }], timing));
     const fade = outgoing.animate([{ opacity }, { opacity: 0 }], timing);
     transitionAnimations.push(fade);
-    fade.finished.then(() => outgoing.remove()).catch(() => outgoing.remove());
+    fade.finished.then(() => outgoing.remove(), () => outgoing.remove());
   }
 }
 
 function populateExample(panel, example) {
   const content = example.copy[language];
   const copy = translations[language];
-  panel.querySelector('[data-example="expression"]').textContent = content.expression;
-  panel.querySelector('[data-example="interpretation"]').textContent = content.interpretation;
+  panel.querySelector('blockquote p').textContent = content.expression;
+  panel.querySelector(':scope > p').textContent = content.interpretation;
 
   const list = panel.querySelector('ul');
-  list.replaceChildren(...example.copy[language].portions.map((portion, index) => {
+  list.replaceChildren(...content.portions.map(portion => {
     const note = scentNotes[portion.note];
     const row = document.createElement('li');
-    row.style.setProperty('--note-light', (note.lightP3 || note.light));
-    row.style.setProperty('--note-dark', (note.darkP3 || note.dark));
+    row.style.setProperty('--note-light', note.lightP3 || note.light);
+    row.style.setProperty('--note-dark', note.darkP3 || note.dark);
     const swatch = document.createElement('i');
     swatch.setAttribute('aria-hidden', 'true');
     const label = document.createElement('span');
@@ -141,8 +136,8 @@ function populateExample(panel, example) {
     return row;
   }));
 
-  const source = panel.querySelector("cite");
-  source.textContent = content.source || "";
+  const source = panel.querySelector('cite');
+  source.textContent = content.source || '';
   source.hidden = !content.source;
 }
 
@@ -178,14 +173,14 @@ function renderExample(announce = false, animate = false) {
   carousel.style.setProperty('--artwork-dark', `url("${content.artwork}")`);
   carousel.style.setProperty('--artwork-light', `url("${content.lightArtwork}")`);
   populateExample(examplePanel, example);
-  example.copy[language].portions.forEach((portion, index) => {
+  content.portions.forEach((portion, index) => {
     const note = scentNotes[portion.note];
     carousel.style.setProperty(`--scent-${index + 1}-light`, note.lightP3 || note.light);
     carousel.style.setProperty(`--scent-${index + 1}-dark`, note.darkP3 || note.dark);
   });
 
   // Match the native glow's weighted angular palette and wraparound seam.
-  const portions = example.copy[language].portions;
+  const portions = content.portions;
   const lastWeight = portions.at(-1).percentage;
   const firstWeight = portions[0].percentage;
   const seam = `color-mix(in srgb, var(--scent-${portions.length}) ${firstWeight / (lastWeight + firstWeight) * 100}%, var(--scent-1))`;
@@ -203,7 +198,7 @@ function renderExample(announce = false, animate = false) {
     else dot.removeAttribute('aria-current');
   });
   if (announce) {
-    document.querySelector('#slide-announcement').textContent = `Example ${currentSlide + 1} of ${examples.length}`;
+    announcement.textContent = `Example ${currentSlide + 1} of ${examples.length}`;
   }
 }
 
@@ -212,12 +207,19 @@ function setLanguage(nextLanguage) {
   const copy = translations[language];
   document.documentElement.lang = language;
   document.querySelectorAll('[data-i18n]').forEach(element => {
-    element.textContent = copy[element.dataset.i18n];
+    const text = copy[element.dataset.i18n];
+    if (element.dataset.i18n === 'welcome') {
+      const ending = text.match(/[^，,]+$/)[0].trim();
+      const span = document.createElement('span');
+      span.textContent = ending;
+      element.replaceChildren(text.slice(0, -ending.length), span);
+    } else {
+      element.textContent = text;
+    }
   });
   languagePicker.value = language;
-  document.title = 'Synesthesia';
   document.querySelector('meta[name="description"]').content = copy.meta;
-  document.querySelector('#slide-announcement').textContent = '';
+  announcement.textContent = '';
   renderExample();
   sizeExamples();
   syncAppearance();
@@ -288,16 +290,19 @@ bottleStage.addEventListener('pointerup', event => {
 });
 bottleStage.addEventListener('pointercancel', () => { pointerStart = null; });
 
-// Explicit shared links can select a language. Otherwise follow the browser's
-// preferred supported language on every new visit, rather than stored state.
-const requestedLanguage = new URLSearchParams(location.search).get('lang');
-setLanguage(resolveLanguage(requestedLanguage)
-  || (navigator.languages || [navigator.language]).map(resolveLanguage).find(Boolean) || 'en');
+// An explicit URL language takes priority; otherwise follow the browser.
+function syncLanguage() {
+  const requestedLanguage = new URLSearchParams(location.search).get('lang');
+  setLanguage(resolveLanguage(requestedLanguage)
+    || (navigator.languages || [navigator.language]).map(resolveLanguage).find(Boolean) || 'en');
+}
+syncLanguage();
+window.addEventListener('languagechange', syncLanguage);
 languagePicker.addEventListener('change', () => {
-  setLanguage(languagePicker.value);
   const url = new URL(location.href);
-  url.searchParams.set('lang', language);
+  url.searchParams.set('lang', languagePicker.value);
   history.replaceState(null, '', url);
+  setLanguage(languagePicker.value);
 });
 
 let exampleWidth;

@@ -4,14 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark light">
-    <meta name="description" content="Synesthesia. An experiment in words and senses. Synesthesia takes a sniff of your words and puts them in a perfume bottle, weaving them into art.">
+    <meta name="description" content="An experiment in words and senses.">
     <title>Synesthesia</title>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="assets/favicon.png" sizes="64x64">
-    <script src="theme.js"></script>
-    <link rel="stylesheet" href="styles.css">
-    <script src="examples.js" defer></script>
-    <script src="app.js" defer></script>
+    <script src="theme.js?v=778d016d60"></script>
+    <link rel="stylesheet" href="styles.css?v=777954cb79">
+    <script src="examples.js?v=a2814cd224" defer></script>
+    <script src="app.js?v=e0c997ae1e" defer></script>
   </head>
   <body>
     <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -44,34 +44,29 @@
           <h1>Synesthesia</h1>
           <p data-i18n="tagline">An experiment in words and senses.</p>
         </hgroup>
-        <!-- App Store 下载徽章暂不展示。
-        <button type="button" id="store-button" aria-label="Download on the App Store">
-          <img id="store-badge" src="assets/app-store-zh-Hans.svg" alt="Download on the App Store" width="109" height="40">
-        </button>
-        -->
         <p id="availability">Coming Soon</p>
-        <p data-i18n="welcome">Synesthesia takes a sniff of your words and puts them in a perfume bottle, weaving them into art.</p>
+        <p data-i18n="welcome">Synesthesia takes a sniff of your words and puts them in a perfume bottle, <span>weaving them into art.</span></p>
       </header>
       <section id="examples" aria-label="Examples" aria-roledescription="carousel" tabindex="0">
         <div id="bottle-stage">
-      <figure id="bottle" role="img" aria-label="Perfume bottle">
-        <div class="bottle-halo" aria-hidden="true"><div class="glow-wide"></div><div class="glow-close"></div></div>
-        <div class="bottle-body" aria-hidden="true"></div>
-        <div class="liquid" aria-hidden="true">
-          <div class="scent-field"></div>
-          <div class="liquid-glass"></div>
-        </div>
-        <div class="bottle-reflections" aria-hidden="true"></div>
-        <div class="bottle-cap" aria-hidden="true"></div>
-        <svg viewBox="0 0 1 1" aria-hidden="true">
-          <use href="#body-shape"/>
-          <use href="#cap-shape"/>
-        </svg>
-      </figure>
+          <figure id="bottle" role="img" aria-label="Perfume bottle">
+            <div class="bottle-halo" aria-hidden="true"><div class="glow-wide"></div><div class="glow-close"></div></div>
+            <div class="bottle-body" aria-hidden="true"></div>
+            <div class="liquid" aria-hidden="true">
+              <div class="scent-field"></div>
+              <div class="liquid-glass"></div>
+            </div>
+            <div class="bottle-reflections" aria-hidden="true"></div>
+            <div class="bottle-cap" aria-hidden="true"></div>
+            <svg viewBox="0 0 1 1" aria-hidden="true">
+              <use href="#body-shape"/>
+              <use href="#cap-shape"/>
+            </svg>
+          </figure>
         </div>
         <article>
-          <blockquote><p data-example="expression">How she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days.</p></blockquote>
-          <p data-example="interpretation">Carrot grounds the memory with earthy quietude, while Clove and Star anise weave the warmth of summer into the tender shadow of simple sorrows.</p>
+          <blockquote><p>How she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days.</p></blockquote>
+          <p>Carrot grounds the memory with earthy quietude, while Clove and Star anise weave the warmth of summer into the tender shadow of simple sorrows.</p>
           <ul>
             <li style="--note-light:color(display-p3 0.92767143 0.52746125 0.18220985);--note-dark:color(display-p3 0.79276342 0.44584956 0.14730389)"><i aria-hidden="true"></i><span>Carrot<small>Vegetables & Fruits</small></span><data value="39">39%</data></li>
             <li style="--note-light:color(display-p3 0.60222919 0.40224070 0.20874233);--note-dark:color(display-p3 0.51330390 0.33970432 0.17145286)"><i aria-hidden="true"></i><span>Star anise<small>Spices</small></span><data value="33">33%</data></li>

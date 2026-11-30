@@ -1,4 +1,4 @@
-// Current iPhone records and fresh on-device results; each language uses its own formula and native light/dark artwork.
+// Original iPhone results; each language uses its own formula and compressed native artwork.
 const scentNotes = {
   "Yuzu": {
     "id": "yuzu",
@@ -130,32 +130,6 @@ const scentNotes = {
     "lightP3": "color(display-p3 0.47440505 0.32035378 0.22223999)",
     "darkP3": "color(display-p3 0.40053669 0.26985261 0.18512698)"
   },
-  "Hyrax": {
-    "id": "hyrax",
-    "names": {
-      "zh-Hans": "蹄兔",
-      "zh-Hant": "蹄兔",
-      "en": "Hyrax"
-    },
-    "light": "#7D4C2F",
-    "dark": "#6A4027",
-    "family": "animal",
-    "lightP3": "color(display-p3 0.48128809 0.29606454 0.17292619)",
-    "darkP3": "color(display-p3 0.40803484 0.24931068 0.14316785)"
-  },
-  "Cumin": {
-    "id": "cumin",
-    "names": {
-      "zh-Hans": "孜然",
-      "zh-Hant": "孜然",
-      "en": "Cumin"
-    },
-    "light": "#AB7433",
-    "dark": "#91622A",
-    "family": "spice",
-    "lightP3": "color(display-p3 0.66109097 0.45326366 0.18109462)",
-    "darkP3": "color(display-p3 0.56051425 0.38293282 0.14848977)"
-  },
   "Amber": {
     "id": "amber",
     "names": {
@@ -169,19 +143,6 @@ const scentNotes = {
     "lightP3": "color(display-p3 0.76836458 0.49917158 0.15784188)",
     "darkP3": "color(display-p3 0.63659592 0.40129734 0.11392870)"
   },
-  "Sesame": {
-    "id": "d0c04f4b1951e4ae",
-    "names": {
-      "zh-Hans": "芝麻",
-      "zh-Hant": "芝麻",
-      "en": "Sesame"
-    },
-    "light": "#DACBA1",
-    "dark": "#BAAD89",
-    "family": "spice",
-    "lightP3": "color(display-p3 0.85293006 0.79751634 0.62238643)",
-    "darkP3": "color(display-p3 0.72687224 0.67973279 0.53228012)"
-  },
   "Sea water": {
     "id": "sea-water",
     "names": {
@@ -194,32 +155,6 @@ const scentNotes = {
     "family": "material",
     "lightP3": "color(display-p3 0.18172660 0.50768888 0.73880998)",
     "darkP3": "color(display-p3 0.11297813 0.42567111 0.63494676)"
-  },
-  "Peat": {
-    "id": "peat",
-    "names": {
-      "zh-Hans": "泥炭",
-      "zh-Hant": "泥炭",
-      "en": "Peat"
-    },
-    "light": "#413A32",
-    "dark": "#383129",
-    "family": "material",
-    "lightP3": "color(display-p3 0.25116595 0.22821033 0.19802793)",
-    "darkP3": "color(display-p3 0.21592081 0.19291183 0.16273816)"
-  },
-  "Oyster": {
-    "id": "oyster",
-    "names": {
-      "zh-Hans": "牡蛎",
-      "zh-Hant": "牡蠣",
-      "en": "Oyster"
-    },
-    "light": "#BDBAA8",
-    "dark": "#A19E8F",
-    "family": "gourmand",
-    "lightP3": "color(display-p3 0.74008261 0.73003233 0.66113915)",
-    "darkP3": "color(display-p3 0.63007808 0.62013787 0.56324146)"
   },
   "Whiskey": {
     "id": "c60aac4fce685ecd",
@@ -493,6 +428,71 @@ const scentNotes = {
     "family": "green",
     "lightP3": "color(display-p3 0.49996447 0.59507520 0.30838268)",
     "darkP3": "color(display-p3 0.42343447 0.50446467 0.25869905)"
+  },
+  "Mineral": {
+    "id": "mineral",
+    "names": {
+      "zh-Hans": "矿物",
+      "zh-Hant": "礦物",
+      "en": "Mineral"
+    },
+    "light": "#7C9CA0",
+    "dark": "#698588",
+    "family": "material",
+    "lightP3": "color(display-p3 0.50296905 0.61051331 0.62850347)",
+    "darkP3": "color(display-p3 0.42719277 0.52028141 0.53388302)"
+  },
+  "Violet leaf": {
+    "id": "878ca338e9daf5d2",
+    "names": {
+      "zh-Hans": "紫罗兰叶",
+      "zh-Hant": "紫羅蘭葉",
+      "en": "Violet leaf"
+    },
+    "light": "#5EB758",
+    "dark": "#4F9C4A",
+    "family": "green",
+    "lightP3": "color(display-p3 0.41994616 0.72227788 0.33706061)",
+    "darkP3": "color(display-p3 0.35426053 0.61576345 0.28326952)"
+  },
+  "Flint": {
+    "id": "flint",
+    "names": {
+      "zh-Hans": "火石",
+      "zh-Hant": "火石",
+      "en": "Flint"
+    },
+    "light": "#5F7587",
+    "dark": "#506372",
+    "family": "material",
+    "lightP3": "color(display-p3 0.38270225 0.45717800 0.53106108)",
+    "darkP3": "color(display-p3 0.32328386 0.38674933 0.44753074)"
+  },
+  "Bakula flower": {
+    "id": "bakula-flower",
+    "names": {
+      "zh-Hans": "香榄花",
+      "zh-Hant": "香欖花",
+      "en": "Bakula flower"
+    },
+    "light": "#F2DA97",
+    "dark": "#CFBA80",
+    "family": "floral",
+    "lightP3": "color(display-p3 0.94619997 0.85651905 0.57720167)",
+    "darkP3": "color(display-p3 0.80926463 0.73079512 0.48899877)"
+  },
+  "Burnt match": {
+    "id": "burnt-match",
+    "names": {
+      "zh-Hans": "火柴烬",
+      "zh-Hant": "火柴燼",
+      "en": "Burnt match"
+    },
+    "light": "#63372D",
+    "dark": "#582E25",
+    "family": "material",
+    "lightP3": "color(display-p3 0.37995956 0.21351895 0.16913115)",
+    "darkP3": "color(display-p3 0.33739092 0.17814560 0.13812415)"
   }
 };
 
@@ -522,9 +522,9 @@ const examples = [
             "percentage": 21
           }
         ],
-        "artwork": "assets/examples/01.png?v=9e7152cdc2",
-        "lightArtwork": "assets/examples/01-light.png?v=a293bfd15c",
-        "source": "《阿麗思漫遊奇境記》"
+        "source": "《阿麗思漫遊奇境記》",
+        "artwork": "assets/examples/01.jpg?v=24f51044c2",
+        "lightArtwork": "assets/examples/01-light.jpg?v=218190b1b9"
       },
       "zh-Hans": {
         "title": "夏日童年",
@@ -544,9 +544,9 @@ const examples = [
             "percentage": 4
           }
         ],
-        "artwork": "assets/examples/01-zh-Hans.png?v=3e6dc93947",
-        "lightArtwork": "assets/examples/01-zh-Hans-light.png?v=be94d4d398",
-        "source": "《阿丽思漫游奇境记》"
+        "source": "《阿丽思漫游奇境记》",
+        "artwork": "assets/examples/01-zh-Hans.jpg?v=d67d0ab589",
+        "lightArtwork": "assets/examples/01-zh-Hans-light.jpg?v=27f7821b9f"
       },
       "en": {
         "title": "Echoes of Innocence",
@@ -566,84 +566,88 @@ const examples = [
             "percentage": 28
           }
         ],
-        "artwork": "assets/examples/01-en.png?v=ecd1aca201",
-        "lightArtwork": "assets/examples/01-en-light.png?v=0459e47dba",
-        "source": "Alice in wonderland"
+        "source": "Alice’s Adventures in Wonderland",
+        "artwork": "assets/examples/01-en.jpg?v=8f4847f5d9",
+        "lightArtwork": "assets/examples/01-en-light.jpg?v=b6c6790ccf"
       }
     }
   },
   {
-    "id": "6B3EC38C-2841-4053-9558-3BCD42580228",
+    "id": "717C6FFF-F3F7-45B8-BF1E-4657A9927356",
     "copy": {
       "zh-Hant": {
-        "title": "運動與時間的張力",
-        "expression": "明天我們會跑得更快一點，兩手伸得更遠一點⋯⋯總有一天——於是我們繼續往前掙扎，像逆流中的扁舟，被浪頭不斷地後推入過去。",
-        "interpretation": "琥珀與孜然構成穩定的基礎，結合芝麻與蹄兔，呈現壓迫感與混亂感，並透過支持力量與激勵動力，回應挑戰下的警示狀態與努力的阻力。",
+        "title": "秩序與韌性的交織",
+        "expression": "一顆沙裡看出一個世界，一朵野花裡一座天堂，把無限放在你的手掌上，永恆在一剎那裡收藏。",
+        "interpretation": "青草與松露的結合，呈現質地堅實的寧靜，松木的層次則強化了內外平衡的永恆意識。",
         "portions": [
           {
-            "note": "Hyrax",
-            "percentage": 42
+            "note": "Truffle",
+            "percentage": 64
           },
           {
-            "note": "Cumin",
-            "percentage": 24
+            "note": "Grass",
+            "percentage": 32
           },
           {
-            "note": "Amber",
-            "percentage": 21
-          },
-          {
-            "note": "Sesame",
-            "percentage": 13
+            "note": "Pine",
+            "percentage": 4
           }
         ],
-        "artwork": "assets/examples/02.png?v=6e5b1fa685",
-        "lightArtwork": "assets/examples/02-light.png?v=baa3534449",
-        "source": "《大亨小傳》"
+        "source": "《天真的預示》",
+        "artwork": "assets/examples/02.jpg?v=2efe7f7796",
+        "lightArtwork": "assets/examples/02-light.jpg?v=9e34969787"
       },
       "zh-Hans": {
-        "title": "奔跑的节奏",
-        "expression": "明天我们会跑得更快一点，两手伸得更远一点⋯⋯总有一天——于是我们继续往前挣扎，像逆流中的扁舟，被浪头不断地后推入过去。",
-        "interpretation": "广藿香与雨水的组合，在广藿香的动力感与雨水的阻力象征中，展现出被浪头推动的冲劲与身体在奔跑时的姿态。海水的清新感则进一步增强前进的积极氛围。",
+        "title": "沉稳的永恒",
+        "expression": "一颗沙里看出一个世界，一朵野花里一座天堂，把无限放在你的手掌上，永恒在一刹那里收藏。",
+        "interpretation": "紫罗兰叶、广藿香、金属、矿物组合回应原文，以微观世界的宁静与原始力量的沉重，构建出一种纯净而坚韧的整体感。",
         "portions": [
           {
-            "note": "Rain",
-            "percentage": 38
-          },
-          {
-            "note": "Sea water",
-            "percentage": 33
+            "note": "Mineral",
+            "percentage": 32
           },
           {
             "note": "Patchouli",
-            "percentage": 29
+            "percentage": 27
+          },
+          {
+            "note": "Metal",
+            "percentage": 23
+          },
+          {
+            "note": "Violet leaf",
+            "percentage": 18
           }
         ],
-        "artwork": "assets/examples/02-zh-Hans.png?v=09b424fa1a",
-        "lightArtwork": "assets/examples/02-zh-Hans-light.png?v=b1e5a6a923",
-        "source": "《大亨小传》"
+        "source": "《天真的预示》",
+        "artwork": "assets/examples/02-zh-Hans.jpg?v=2f75595121",
+        "lightArtwork": "assets/examples/02-zh-Hans-light.jpg?v=5033619708"
       },
       "en": {
-        "title": "Dawn's Drift",
-        "expression": "Tomorrow we will run faster, stretch out our arms farther…And then one fine morning—So we beat on, boats against the current, borne back ceaselessly into the past.",
-        "interpretation": "Oyster and sea water cradle the fading oil slick, while peat and wind-swept canvas echo the boat-borne nostalgia of displacement.",
+        "title": "Ephemeral Foundations",
+        "expression": "To see a world in a grain of sand and a heaven in a wild flower, hold infinity in the palm of your hand and eternity in an hour.",
+        "interpretation": "Ink traces the fragile permanence of Bakula flower, while Burnt match and Flint echo the fleeting nature of eternity in an hour.",
         "portions": [
           {
-            "note": "Peat",
-            "percentage": 38
+            "note": "Flint",
+            "percentage": 30
           },
           {
-            "note": "Oyster",
-            "percentage": 33
+            "note": "Bakula flower",
+            "percentage": 27
           },
           {
-            "note": "Sea water",
-            "percentage": 29
+            "note": "Ink",
+            "percentage": 23
+          },
+          {
+            "note": "Burnt match",
+            "percentage": 20
           }
         ],
-        "artwork": "assets/examples/02-en.png?v=8df52f93ee",
-        "lightArtwork": "assets/examples/02-en-light.png?v=53451d678c",
-        "source": "The Great Gatsby"
+        "source": "Auguries of Innocence",
+        "artwork": "assets/examples/02-en.jpg?v=e168a540e6",
+        "lightArtwork": "assets/examples/02-en-light.jpg?v=cbbe5aadc3"
       }
     }
   },
@@ -672,9 +676,9 @@ const examples = [
             "percentage": 20
           }
         ],
-        "artwork": "assets/examples/03.png?v=b7e7a95d9d",
-        "lightArtwork": "assets/examples/03-light.png?v=2cd976ff25",
-        "source": "《波蘭來客》"
+        "source": "《波蘭來客》",
+        "artwork": "assets/examples/03.jpg?v=9e8341a8ba",
+        "lightArtwork": "assets/examples/03-light.jpg?v=6cc5885635"
       },
       "zh-Hans": {
         "title": "记忆与渴望的交织",
@@ -698,9 +702,9 @@ const examples = [
             "percentage": 20
           }
         ],
-        "artwork": "assets/examples/03-zh-Hans.png?v=cf04b4f21e",
-        "lightArtwork": "assets/examples/03-zh-Hans-light.png?v=670a5f5fde",
-        "source": "《波兰来客》"
+        "source": "《波兰来客》",
+        "artwork": "assets/examples/03-zh-Hans.jpg?v=baebc64179",
+        "lightArtwork": "assets/examples/03-zh-Hans-light.jpg?v=f7f772a323"
       },
       "en": {
         "title": "Echoes of Collapse",
@@ -724,9 +728,9 @@ const examples = [
             "percentage": 20
           }
         ],
-        "artwork": "assets/examples/03-en.png?v=ea4c04e6de",
-        "lightArtwork": "assets/examples/03-en-light.png?v=718d6ee146",
-        "source": "Visitor from Poland"
+        "source": "Visitor from Poland",
+        "artwork": "assets/examples/03-en.jpg?v=33d773f2f6",
+        "lightArtwork": "assets/examples/03-en-light.jpg?v=2256a6e809"
       }
     }
   },
@@ -755,9 +759,9 @@ const examples = [
             "percentage": 18
           }
         ],
-        "artwork": "assets/examples/04.png?v=bb4d65b380",
-        "lightArtwork": "assets/examples/04-light.png?v=65de998c12",
-        "source": "《奔跑的母親》"
+        "source": "《奔跑的母親》",
+        "artwork": "assets/examples/04.jpg?v=d62f502de7",
+        "lightArtwork": "assets/examples/04-light.jpg?v=4d3342608f"
       },
       "zh-Hans": {
         "title": "空间与秘密的交织",
@@ -777,9 +781,9 @@ const examples = [
             "percentage": 29
           }
         ],
-        "artwork": "assets/examples/04-zh-Hans.png?v=4d6d63aa03",
-        "lightArtwork": "assets/examples/04-zh-Hans-light.png?v=99cdc78398",
-        "source": "《奔跑的母亲》"
+        "source": "《奔跑的母亲》",
+        "artwork": "assets/examples/04-zh-Hans.jpg?v=95cfd3b770",
+        "lightArtwork": "assets/examples/04-zh-Hans-light.jpg?v=3e26a9e5f5"
       },
       "en": {
         "title": "Railroad Reverie",
@@ -799,9 +803,9 @@ const examples = [
             "percentage": 29
           }
         ],
-        "artwork": "assets/examples/04-en.png?v=d4b48ad027",
-        "lightArtwork": "assets/examples/04-en-light.png?v=3fb0479ba3",
-        "source": "Running Mother"
+        "source": "Running Mother",
+        "artwork": "assets/examples/04-en.jpg?v=b32e6d5436",
+        "lightArtwork": "assets/examples/04-en-light.jpg?v=bd0221643f"
       }
     }
   },
@@ -826,8 +830,8 @@ const examples = [
             "percentage": 29
           }
         ],
-        "artwork": "assets/examples/05.png?v=159b95e22c",
-        "lightArtwork": "assets/examples/05-light.png?v=04b6f8e42d"
+        "artwork": "assets/examples/05.jpg?v=21c0a7309c",
+        "lightArtwork": "assets/examples/05-light.jpg?v=beba946534"
       },
       "zh-Hans": {
         "title": "记忆的氛围",
@@ -847,8 +851,8 @@ const examples = [
             "percentage": 4
           }
         ],
-        "artwork": "assets/examples/05-zh-Hans.png?v=b0c637a456",
-        "lightArtwork": "assets/examples/05-zh-Hans-light.png?v=f1bbbb26c1"
+        "artwork": "assets/examples/05-zh-Hans.jpg?v=9b32eab2d0",
+        "lightArtwork": "assets/examples/05-zh-Hans-light.jpg?v=13f88a9dcb"
       },
       "en": {
         "title": "Reflections of Memory",
@@ -868,8 +872,8 @@ const examples = [
             "percentage": 27
           }
         ],
-        "artwork": "assets/examples/05-en.png?v=82a52b6cb5",
-        "lightArtwork": "assets/examples/05-en-light.png?v=c52b91a4f2"
+        "artwork": "assets/examples/05-en.jpg?v=7be4e8e623",
+        "lightArtwork": "assets/examples/05-en-light.jpg?v=1bd1072f76"
       }
     }
   }

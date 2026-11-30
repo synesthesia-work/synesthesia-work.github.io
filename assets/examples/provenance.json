@@ -1,15 +1,15 @@
 {
   "source": "Synesthesia on the paired iPhone",
-  "generatedOn": "2026-11-29",
+  "generatedOn": "2026-11-30",
   "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
-  "artworkBasis": "Each language uses its actual formula and the current App native renderer in light and dark appearances.",
-  "textBasis": "Latest original zh-Hant phone history; fresh on-device Apple Intelligence runs using current production sources and current localized prompt resources for zh-Hans and en.",
+  "artworkBasis": "JPEG compression of the original native PNG artwork at its unchanged 319 × 462 resolution. Original raster hashes are recorded per image. Quality 94, no chroma subsampling, progressive encoding, original ICC color profile retained.",
+  "textBasis": "Auguries of Innocence uses matching original zh-Hant, zh-Hans and en phone history records read on 2026-11-30. Other examples retain their 2026-11-29 sources.",
   "examples": [
     {
       "recordId": "A5FC4CE1-6239-42F4-AA6C-F958B4DF699B",
       "original": {
         "language": "zh-Hant",
-        "seed": 5799953234849890966,
+        "seed": 5799953234849891000,
         "text": "將來她一定真能夠同愁他們孩子們的小愁ㄦ，同樂他們孩子們的小快樂，總還常常戀記著她自己小時候的情景，和那些快活的夏季天。",
         "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
         "formula": {
@@ -180,277 +180,294 @@
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
-            "file": "assets/examples/01.png",
-            "sha256": "9e7152cdc2aea99a6752dac5c78afd821240bf9e5b8d1b8fdf0b196aa3a3b3bb"
+            "file": "assets/examples/01.jpg",
+            "sha256": "24f51044c2aa838870106557c280d3e00cc680152729f301e2daccba2e63a40e",
+            "sourceSha256": "9e7152cdc2aea99a6752dac5c78afd821240bf9e5b8d1b8fdf0b196aa3a3b3bb"
           },
           "light": {
-            "file": "assets/examples/01-light.png",
-            "sha256": "a293bfd15cf4f1d1fa874a3e8662cff16f936975e00a035eaf3a4bece91ef8a5"
+            "file": "assets/examples/01-light.jpg",
+            "sha256": "218190b1b9e672b9dfbc4c854a91cbacfbe179f4be1a68da4c14357fbc29d286",
+            "sourceSha256": "a293bfd15cf4f1d1fa874a3e8662cff16f936975e00a035eaf3a4bece91ef8a5"
           }
         },
         "zh-Hans": {
           "dark": {
-            "file": "assets/examples/01-zh-Hans.png",
-            "sha256": "3e6dc939475632740f0d7656a876519c3ddc97d52fbfd4784e29fd5e4e658229"
+            "file": "assets/examples/01-zh-Hans.jpg",
+            "sha256": "d67d0ab5896b95e9a41acf7a74f8b672d0cd5579fac1c8f2328554cde5de5197",
+            "sourceSha256": "3e6dc939475632740f0d7656a876519c3ddc97d52fbfd4784e29fd5e4e658229"
           },
           "light": {
-            "file": "assets/examples/01-zh-Hans-light.png",
-            "sha256": "be94d4d398a5183271efab5f28a3ce3fb7b29121eb9e2c5675bf4485f56d6470"
+            "file": "assets/examples/01-zh-Hans-light.jpg",
+            "sha256": "27f7821b9fcf5762dba2f96b566275609145fa5054554bdc8e5c3f78718244ba",
+            "sourceSha256": "be94d4d398a5183271efab5f28a3ce3fb7b29121eb9e2c5675bf4485f56d6470"
           }
         },
         "en": {
           "dark": {
-            "file": "assets/examples/01-en.png",
-            "sha256": "ecd1aca201fb2aeb1551a7f471bf828e8e35593c4962af2a5d1ada09b9b8f34c"
+            "file": "assets/examples/01-en.jpg",
+            "sha256": "8f4847f5d9acc30d63242421303fe9d0a141a45566f9b342206fae0920e77111",
+            "sourceSha256": "ecd1aca201fb2aeb1551a7f471bf828e8e35593c4962af2a5d1ada09b9b8f34c"
           },
           "light": {
-            "file": "assets/examples/01-en-light.png",
-            "sha256": "0459e47dbaa699eb93313ec829b055bf3ec26be95865ba1790002a93ef57bede"
+            "file": "assets/examples/01-en-light.jpg",
+            "sha256": "b6c6790ccfa52d6a0e6f9732604c8db91347a6c5a69e2989805a80f4f0b97895",
+            "sourceSha256": "0459e47dbaa699eb93313ec829b055bf3ec26be95865ba1790002a93ef57bede"
           }
         }
       }
     },
     {
-      "recordId": "6B3EC38C-2841-4053-9558-3BCD42580228",
+      "recordId": "717C6FFF-F3F7-45B8-BF1E-4657A9927356",
       "original": {
-        "language": "zh-Hant",
+        "seed": 18144694780093989674,
         "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
-        "text": "明天我們會跑得更快一點，兩手伸得更遠一點⋯⋯總有一天——於是我們繼續往前掙扎，像逆流中的扁舟，被浪頭不斷地後推入過去。",
-        "seed": 14934173227055456577,
+        "catalogVersion": "reviewed-scent-families-v16-kusa",
+        "language": "zh-Hant",
+        "text": "一顆沙裡看出一個世界，一朵野花裡一座天堂，把無限放在你的手掌上，永恆在一剎那裡收藏。",
         "formula": {
-          "id": "6B3EC38C-2841-4053-9558-3BCD42580228",
-          "title": "運動與時間的張力",
-          "interpretation": "琥珀與孜然構成穩定的基礎，結合芝麻與蹄兔，呈現壓迫感與混亂感，並透過支持力量與激勵動力，回應挑戰下的警示狀態與努力的阻力。",
           "portions": [
             {
-              "percentage": 42,
               "ingredient": {
-                "id": "hyrax",
+                "lightColorHex": "584136",
+                "id": "truffle",
+                "family": "gourmand",
+                "englishName": "Truffle",
+                "darkColorHex": "4E382D",
                 "selectionKeywords": [
-                  "兽穴",
-                  "野性",
-                  "hyrax",
-                  "den"
+                  "菌",
+                  "松露",
+                  "幽暗",
+                  "truffle",
+                  "mushroom"
                 ],
-                "englishName": "Hyrax",
-                "darkColorHex": "6A4027",
-                "family": "animal",
-                "name": "蹄兔",
-                "lightColorHex": "7D4C2F"
-              }
+                "name": "松露"
+              },
+              "percentage": 64
             },
             {
-              "percentage": 24,
               "ingredient": {
-                "id": "cumin",
-                "selectionKeywords": [
-                  "汗",
-                  "孜然",
-                  "燥热",
-                  "cumin",
-                  "sweat"
-                ],
-                "englishName": "Cumin",
-                "darkColorHex": "91622A",
-                "family": "spice",
-                "name": "孜然",
-                "lightColorHex": "AB7433"
-              }
+                "lightColorHex": "3FAE59",
+                "englishName": "Grass",
+                "id": "f6cc5b085b61387a",
+                "darkColorHex": "269745",
+                "name": "青草",
+                "family": "green"
+              },
+              "percentage": 32
             },
             {
-              "percentage": 21,
               "ingredient": {
-                "englishName": "Amber",
-                "lightColorHex": "C7802F",
-                "name": "琥珀",
-                "darkColorHex": "A56723",
-                "id": "amber",
-                "family": "resin"
-              }
-            },
-            {
-              "percentage": 13,
-              "ingredient": {
-                "name": "芝麻",
-                "englishName": "Sesame",
-                "lightColorHex": "DACBA1",
-                "family": "spice",
-                "darkColorHex": "BAAD89",
-                "id": "d0c04f4b1951e4ae"
-              }
+                "darkColorHex": "367555",
+                "family": "wood",
+                "id": "pine",
+                "name": "松木",
+                "englishName": "Pine",
+                "lightColorHex": "3F805E"
+              },
+              "percentage": 4
             }
-          ]
+          ],
+          "title": "秩序與韌性的交織",
+          "id": "717C6FFF-F3F7-45B8-BF1E-4657A9927356",
+          "interpretation": "青草與松露的結合，呈現質地堅實的寧靜，松木的層次則強化了內外平衡的永恆意識。"
         },
-        "catalogVersion": "reviewed-scent-families-v16-kusa",
-        "date": 817542421.537991
+        "date": 817721711.975663
       },
       "generated": {
         "zh-Hans": {
+          "date": 817721777.029148,
+          "language": "zh-Hans",
           "formula": {
-            "id": "71A309D0-8325-4237-ABD2-0C3801F7D91B",
-            "interpretation": "广藿香与雨水的组合，在广藿香的动力感与雨水的阻力象征中，展现出被浪头推动的冲劲与身体在奔跑时的姿态。海水的清新感则进一步增强前进的积极氛围。",
+            "title": "沉稳的永恒",
+            "id": "F43DAD5D-7E57-4D6E-823B-FD458CEB9B66",
+            "interpretation": "紫罗兰叶、广藿香、金属、矿物组合回应原文，以微观世界的宁静与原始力量的沉重，构建出一种纯净而坚韧的整体感。",
             "portions": [
               {
+                "percentage": 32,
                 "ingredient": {
-                  "darkColorHex": "65A2C7",
-                  "englishName": "Rain",
-                  "family": "material",
-                  "id": "rain",
-                  "lightColorHex": "79B8DF",
-                  "name": "雨水",
+                  "englishName": "Mineral",
                   "selectionKeywords": [
-                    "雨",
-                    "雨水",
-                    "rain",
-                    "drizzle"
-                  ]
-                },
-                "percentage": 38
+                    "矿",
+                    "岩石",
+                    "石壁",
+                    "mineral",
+                    "rock"
+                  ],
+                  "lightColorHex": "7C9CA0",
+                  "family": "material",
+                  "darkColorHex": "698588",
+                  "name": "矿物",
+                  "id": "mineral"
+                }
               },
               {
+                "percentage": 27,
                 "ingredient": {
-                  "darkColorHex": "036E9D",
-                  "englishName": "Sea water",
-                  "family": "material",
-                  "id": "sea-water",
-                  "lightColorHex": "1D83B7",
-                  "name": "海水",
-                  "selectionKeywords": [
-                    "海",
-                    "潮汐",
-                    "海风",
-                    "sea",
-                    "ocean",
-                    "tide"
-                  ]
-                },
-                "percentage": 33
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "68714F",
+                  "id": "a1f407b43ac8085b",
                   "englishName": "Patchouli",
                   "family": "wood",
-                  "id": "a1f407b43ac8085b",
+                  "name": "广藿香",
                   "lightColorHex": "7B855E",
-                  "name": "广藿香"
-                },
-                "percentage": 29
+                  "darkColorHex": "68714F"
+                }
+              },
+              {
+                "percentage": 23,
+                "ingredient": {
+                  "englishName": "Metal",
+                  "selectionKeywords": [
+                    "铁",
+                    "钢",
+                    "冰冷",
+                    "冷硬",
+                    "metal",
+                    "steel"
+                  ],
+                  "lightColorHex": "87929B",
+                  "family": "material",
+                  "darkColorHex": "727C84",
+                  "name": "金属",
+                  "id": "metal"
+                }
+              },
+              {
+                "percentage": 18,
+                "ingredient": {
+                  "id": "878ca338e9daf5d2",
+                  "englishName": "Violet leaf",
+                  "family": "green",
+                  "name": "紫罗兰叶",
+                  "lightColorHex": "5EB758",
+                  "darkColorHex": "4F9C4A"
+                }
               }
-            ],
-            "title": "奔跑的节奏"
+            ]
           },
+          "seed": 5039779432686727236,
+          "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
+          "catalogVersion": "reviewed-scent-families-v16-kusa",
           "index": 1,
-          "input": "明天我们会跑得更快一点，两手伸得更远一点⋯⋯总有一天——于是我们继续往前挣扎，像逆流中的扁舟，被浪头不断地后推入过去。",
-          "language": "zh-Hans",
-          "samplingAttempt": 0
+          "input": "一颗沙里看出一个世界，一朵野花里一座天堂，把无限放在你的手掌上，永恒在一刹那里收藏。"
         },
         "en": {
           "formula": {
-            "id": "805D3C32-7856-43AD-85A2-54A5489FBE6E",
-            "interpretation": "Oyster and sea water cradle the fading oil slick, while peat and wind-swept canvas echo the boat-borne nostalgia of displacement.",
             "portions": [
               {
+                "percentage": 30,
                 "ingredient": {
-                  "darkColorHex": "383129",
-                  "englishName": "Peat",
                   "family": "material",
-                  "id": "peat",
-                  "lightColorHex": "413A32",
-                  "name": "泥炭",
+                  "name": "火石",
+                  "id": "flint",
+                  "lightColorHex": "5F7587",
+                  "darkColorHex": "506372",
                   "selectionKeywords": [
-                    "泥炭",
-                    "沼泽",
-                    "peat",
-                    "bog"
-                  ]
-                },
-                "percentage": 38
+                    "火石",
+                    "石头",
+                    "燧石",
+                    "flint",
+                    "stone"
+                  ],
+                  "englishName": "Flint"
+                }
               },
               {
+                "percentage": 27,
                 "ingredient": {
-                  "darkColorHex": "A19E8F",
-                  "englishName": "Oyster",
-                  "family": "gourmand",
-                  "id": "oyster",
-                  "lightColorHex": "BDBAA8",
-                  "name": "牡蛎",
-                  "selectionKeywords": [
-                    "牡蛎",
-                    "海鲜",
-                    "咸腥",
-                    "oyster",
-                    "brine"
-                  ]
-                },
-                "percentage": 33
+                  "family": "floral",
+                  "name": "香榄花",
+                  "lightColorHex": "F2DA97",
+                  "darkColorHex": "CFBA80",
+                  "englishName": "Bakula flower",
+                  "id": "bakula-flower"
+                }
               },
               {
+                "percentage": 23,
                 "ingredient": {
-                  "darkColorHex": "036E9D",
-                  "englishName": "Sea water",
                   "family": "material",
-                  "id": "sea-water",
-                  "lightColorHex": "1D83B7",
-                  "name": "海水",
+                  "name": "墨水",
+                  "darkColorHex": "213045",
+                  "id": "b728b7e775f708fa",
+                  "lightColorHex": "29394F",
+                  "englishName": "Ink"
+                }
+              },
+              {
+                "percentage": 20,
+                "ingredient": {
+                  "family": "material",
+                  "name": "火柴烬",
+                  "id": "burnt-match",
+                  "lightColorHex": "63372D",
+                  "darkColorHex": "582E25",
                   "selectionKeywords": [
-                    "海",
-                    "潮汐",
-                    "海风",
-                    "sea",
-                    "ocean",
-                    "tide"
-                  ]
-                },
-                "percentage": 29
+                    "火柴",
+                    "硫磺",
+                    "match",
+                    "sulfur"
+                  ],
+                  "englishName": "Burnt match"
+                }
               }
             ],
-            "title": "Dawn's Drift"
+            "id": "539F44CC-E29E-44AB-8FBC-768F4E462D7E",
+            "interpretation": "Ink traces the fragile permanence of Bakula flower, while Burnt match and Flint echo the fleeting nature of eternity in an hour.",
+            "title": "Ephemeral Foundations"
           },
-          "index": 1,
-          "input": "Tomorrow we will run faster, stretch out our arms farther…And then one fine morning—So we beat on, boats against the current, borne back ceaselessly into the past.",
+          "date": 817721602.447549,
+          "seed": 5922579749601339808,
+          "catalogVersion": "reviewed-scent-families-v16-kusa",
+          "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
           "language": "en",
-          "samplingAttempt": 0
+          "index": 1,
+          "input": "To see a world in a grain of sand and a heaven in a wild flower, hold infinity in the palm of your hand and eternity in an hour."
         }
       },
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
-            "file": "assets/examples/02.png",
-            "sha256": "6e5b1fa6854a3413089f25df6abb9efae4c2875c95ed8f74583a0ed42d1583e3"
+            "file": "assets/examples/02.jpg",
+            "sha256": "2efe7f77964b8c38915ef85968045197bf502ff4015f946cae1ecadbfed14cec",
+            "sourceSha256": "d86455c65c9216b511df77a29de88f7dfe55f841a2ecb0dd16b3d720239558b6"
           },
           "light": {
-            "file": "assets/examples/02-light.png",
-            "sha256": "baa3534449dedd94c03e4abfcfea2b74f714a1f7e441a8ebe777d4f17d33ec36"
+            "file": "assets/examples/02-light.jpg",
+            "sha256": "9e34969787f01259c8db450d0bfb5f8de219c9222f769c1dfda80451a3ac7c68",
+            "sourceSha256": "d3e986940021f3996647484f6611a4b2e5231ec185c41e7ee35d88f9b44e05d0"
           }
         },
         "zh-Hans": {
           "dark": {
-            "file": "assets/examples/02-zh-Hans.png",
-            "sha256": "09b424fa1a213a1cb23278b27185464ed0b7b22cddf99dd3f208710c9d59b80a"
+            "file": "assets/examples/02-zh-Hans.jpg",
+            "sha256": "2f755951219027ea3f5d08939f83de83fb132308e00a5427e31c7a48d1a83ad2",
+            "sourceSha256": "d689ff410e0ddb6f0219932bbdc4be76ed9eb107e85a6ef95a3145d9029ecbdd"
           },
           "light": {
-            "file": "assets/examples/02-zh-Hans-light.png",
-            "sha256": "b1e5a6a92353d27e9b26ba83e6943e7c5a5b76f112d3028470723c792a906a60"
+            "file": "assets/examples/02-zh-Hans-light.jpg",
+            "sha256": "503361970830dc4193a3bcef2d89f88a4531f8c2ccd5dd1c9bfabbd34e935151",
+            "sourceSha256": "54f985579fe4865f48555bb8a83b6a298b826457bfe426a47b5c33a828ba4213"
           }
         },
         "en": {
           "dark": {
-            "file": "assets/examples/02-en.png",
-            "sha256": "8df52f93eedd433e1486c0c0f976a38fc90024d525a216f38466faec95108ee8"
+            "file": "assets/examples/02-en.jpg",
+            "sha256": "e168a540e6cffffe73cce14f5affac90d646813041909099ecaf12c1585273e7",
+            "sourceSha256": "7fbbb9217d60ea3ab85ce0f83e928100ea7b967ed7c6e9226f5c6b9bcc4a8f3a"
           },
           "light": {
-            "file": "assets/examples/02-en-light.png",
-            "sha256": "53451d678cf0f14e282a46e6074e362dde78673ecf8cb75e9df74dc2669471c6"
+            "file": "assets/examples/02-en-light.jpg",
+            "sha256": "cbbe5aadc3246320f49113931d907e50d94da9df9573c75e4fd6b13f508307dc",
+            "sourceSha256": "989ac4724ede591054845ea50a4d2ccd0fa085829d76c62d9b86ef28cbbb3ed9"
           }
         }
-      }
+      },
+      "source": "Matching original zh-Hant, zh-Hans and en history records read over USB from the paired iPhone on 2026-11-30."
     },
     {
       "recordId": "D4301EA5-031B-4459-8C19-B18305A32B1E",
       "original": {
         "language": "zh-Hant",
-        "seed": 16507140306681204750,
+        "seed": 16507140306681205000,
         "text": "那時我們有夢想，關於文學，關於愛情，關於穿越世界的旅行。如今我們深夜飲酒，杯子碰到一起，都是夢碎的聲音。",
         "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
         "formula": {
@@ -661,32 +678,38 @@
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
-            "file": "assets/examples/03.png",
-            "sha256": "b7e7a95d9dbbbbb548d029ecd6d4d9af681b5810b1fcef8ff4a0869469da0b70"
+            "file": "assets/examples/03.jpg",
+            "sha256": "9e8341a8bacc6c2b45805ee27255b7a48083483f6572120e06500a4db8169e29",
+            "sourceSha256": "b7e7a95d9dbbbbb548d029ecd6d4d9af681b5810b1fcef8ff4a0869469da0b70"
           },
           "light": {
-            "file": "assets/examples/03-light.png",
-            "sha256": "2cd976ff25a017405224ecd8435884418530bd8757464ea81a676bd2761d567f"
+            "file": "assets/examples/03-light.jpg",
+            "sha256": "6cc58856350e85243dc2b4af3f3fd92d48e068b9cc25f23dd2f4db78afdba551",
+            "sourceSha256": "2cd976ff25a017405224ecd8435884418530bd8757464ea81a676bd2761d567f"
           }
         },
         "zh-Hans": {
           "dark": {
-            "file": "assets/examples/03-zh-Hans.png",
-            "sha256": "cf04b4f21ed3d221d64578868c070f716a4dc6a6d5e0d4b30e89013dfc95f568"
+            "file": "assets/examples/03-zh-Hans.jpg",
+            "sha256": "baebc64179b032b5828096ec2f9ad3b29ce90310459c49dec382680979a2f359",
+            "sourceSha256": "cf04b4f21ed3d221d64578868c070f716a4dc6a6d5e0d4b30e89013dfc95f568"
           },
           "light": {
-            "file": "assets/examples/03-zh-Hans-light.png",
-            "sha256": "670a5f5fde8a7e1e57d0571090bc3948cb3b1917beb4b7032de4fe178d67d6cd"
+            "file": "assets/examples/03-zh-Hans-light.jpg",
+            "sha256": "f7f772a323c3dd0a0c98b527cc6cae1223d82f6090d469291bf1b8611db98f3b",
+            "sourceSha256": "670a5f5fde8a7e1e57d0571090bc3948cb3b1917beb4b7032de4fe178d67d6cd"
           }
         },
         "en": {
           "dark": {
-            "file": "assets/examples/03-en.png",
-            "sha256": "ea4c04e6deae20abea0a4af09557fc85287c5787e9f215c002beb2a851d67a92"
+            "file": "assets/examples/03-en.jpg",
+            "sha256": "33d773f2f648a6173aaf9e538c00830ca627ee0a55b63215aee5f8d32220d2ce",
+            "sourceSha256": "ea4c04e6deae20abea0a4af09557fc85287c5787e9f215c002beb2a851d67a92"
           },
           "light": {
-            "file": "assets/examples/03-en-light.png",
-            "sha256": "718d6ee1467044fb74f13780b58e2f559544a1778423d400886238f02d55e788"
+            "file": "assets/examples/03-en-light.jpg",
+            "sha256": "2256a6e809ce87e7a53c1fa7f05d4206bf2048d6526d0661347a6fb9ba615d46",
+            "sourceSha256": "718d6ee1467044fb74f13780b58e2f559544a1778423d400886238f02d55e788"
           }
         }
       }
@@ -695,7 +718,7 @@
       "recordId": "DAD6351C-6AB0-44BA-B7EB-73853D8A779D",
       "original": {
         "language": "zh-Hant",
-        "seed": 17327248207199633528,
+        "seed": 17327248207199633000,
         "text": "每當火車來而復去，鐵軌兩旁的矮屋就顯得更其矮小，蒼鬱的綠野舒展成為全部的天地。遠去的笛聲揭開了天空的奧秘。只有這時，你心甘情願做成了小孩。",
         "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
         "formula": {
@@ -888,32 +911,38 @@
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
-            "file": "assets/examples/04.png",
-            "sha256": "bb4d65b38040dc8404f14b1a6275f9596f54ade197fa141a0620cd8f601eda49"
+            "file": "assets/examples/04.jpg",
+            "sha256": "d62f502de7d7ad12588df79615b312a4d5eb5b1a9fce81279115ec9947aaf6c6",
+            "sourceSha256": "bb4d65b38040dc8404f14b1a6275f9596f54ade197fa141a0620cd8f601eda49"
           },
           "light": {
-            "file": "assets/examples/04-light.png",
-            "sha256": "65de998c12bf3e3858d2423d92ff0cce3be837f89b8cdd9a08e3dd07501dca34"
+            "file": "assets/examples/04-light.jpg",
+            "sha256": "4d3342608f880de2b831bdf7b0991fb1973dfcbbf756b5b0f67891edd588fb4e",
+            "sourceSha256": "65de998c12bf3e3858d2423d92ff0cce3be837f89b8cdd9a08e3dd07501dca34"
           }
         },
         "zh-Hans": {
           "dark": {
-            "file": "assets/examples/04-zh-Hans.png",
-            "sha256": "4d6d63aa039cb0f8e4ae305e097370bdbcd11c73e30c6946cd564f3cfa557822"
+            "file": "assets/examples/04-zh-Hans.jpg",
+            "sha256": "95cfd3b770a5b4c19c639d01a3ce05351bad58351168a0950202466e86cd8033",
+            "sourceSha256": "4d6d63aa039cb0f8e4ae305e097370bdbcd11c73e30c6946cd564f3cfa557822"
           },
           "light": {
-            "file": "assets/examples/04-zh-Hans-light.png",
-            "sha256": "99cdc783985b3dd7cbaa8014ed6f12da933c42f6245148412f9ed19a9a2d19ca"
+            "file": "assets/examples/04-zh-Hans-light.jpg",
+            "sha256": "3e26a9e5f5d883a8914fd8d5a4ebbf51ee39810713d3e627d46998ad13ccf785",
+            "sourceSha256": "99cdc783985b3dd7cbaa8014ed6f12da933c42f6245148412f9ed19a9a2d19ca"
           }
         },
         "en": {
           "dark": {
-            "file": "assets/examples/04-en.png",
-            "sha256": "d4b48ad027a88881d8f92fb6da98aaf644bbb623a164a3eb525158167ac4c277"
+            "file": "assets/examples/04-en.jpg",
+            "sha256": "b32e6d543677f45bc2a5ffb0d6cae587c1efa2a63d14195ca3fc7f7893990234",
+            "sourceSha256": "d4b48ad027a88881d8f92fb6da98aaf644bbb623a164a3eb525158167ac4c277"
           },
           "light": {
-            "file": "assets/examples/04-en-light.png",
-            "sha256": "3fb0479ba3505bb1eadc844ca732edbbcbd48510797dfd8a01a518536afb1f00"
+            "file": "assets/examples/04-en-light.jpg",
+            "sha256": "bd0221643f26dcd323d120d6ef8ce4b785e066e3f2519bcf1dad4e871c047c06",
+            "sourceSha256": "3fb0479ba3505bb1eadc844ca732edbbcbd48510797dfd8a01a518536afb1f00"
           }
         }
       }
@@ -924,7 +953,7 @@
         "language": "zh-Hant",
         "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
         "text": "盛放在這淡黃色碗中的我的記憶。蓋子掀起的瞬間，氤氳而上的水汽，飄散在暖色燈光的小房間，居住在這裡的我的記憶。酸酸的，在我的耳邊說著我聽不懂的泰語。",
-        "seed": 13654224389617070404,
+        "seed": 13654224389617070000,
         "formula": {
           "id": "2CC8276D-49CE-4776-8592-C738EFEBD83C",
           "title": "記憶的交織",
@@ -1081,32 +1110,38 @@
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
-            "file": "assets/examples/05.png",
-            "sha256": "159b95e22ca7a9872e24101b3f8fe90c60fdf9e56e7b4b7a3cc1e1996715563d"
+            "file": "assets/examples/05.jpg",
+            "sha256": "21c0a7309cf8bd0d0302bacbb4054cb7f942b1d64966cd9070a3d748122fd0f3",
+            "sourceSha256": "159b95e22ca7a9872e24101b3f8fe90c60fdf9e56e7b4b7a3cc1e1996715563d"
           },
           "light": {
-            "file": "assets/examples/05-light.png",
-            "sha256": "04b6f8e42d5ce725c494bad4003491d88fd240dd6eb2ac9f29f392906b10e7f2"
+            "file": "assets/examples/05-light.jpg",
+            "sha256": "beba94653465a5d2af914b74b5150aec5ce30754170c4941dc2e0190367a87f0",
+            "sourceSha256": "04b6f8e42d5ce725c494bad4003491d88fd240dd6eb2ac9f29f392906b10e7f2"
           }
         },
         "zh-Hans": {
           "dark": {
-            "file": "assets/examples/05-zh-Hans.png",
-            "sha256": "b0c637a456160b609b08e5de573b92af8472f2868c3be89f4fd644014cc295ac"
+            "file": "assets/examples/05-zh-Hans.jpg",
+            "sha256": "9b32eab2d052fe2859d55067d2266ba6c0b404f0b1b65cb562c32d932dad2f47",
+            "sourceSha256": "b0c637a456160b609b08e5de573b92af8472f2868c3be89f4fd644014cc295ac"
           },
           "light": {
-            "file": "assets/examples/05-zh-Hans-light.png",
-            "sha256": "f1bbbb26c1edaafec7c88cfff3d4114269919daa82ce8b7ed8f7f0c47f5aa75e"
+            "file": "assets/examples/05-zh-Hans-light.jpg",
+            "sha256": "13f88a9dcbfb50d4ed84b570ffe482385795bc36801e43c0c27e52ce365dad5a",
+            "sourceSha256": "f1bbbb26c1edaafec7c88cfff3d4114269919daa82ce8b7ed8f7f0c47f5aa75e"
           }
         },
         "en": {
           "dark": {
-            "file": "assets/examples/05-en.png",
-            "sha256": "82a52b6cb5173195179622e0572f47fafe7122307ce31ed59429c5e21bf8f0f0"
+            "file": "assets/examples/05-en.jpg",
+            "sha256": "7be4e8e623c1cfe4c6e48c9d229c600c34f837e12dc267cbba9c500d8e456ef7",
+            "sourceSha256": "82a52b6cb5173195179622e0572f47fafe7122307ce31ed59429c5e21bf8f0f0"
           },
           "light": {
-            "file": "assets/examples/05-en-light.png",
-            "sha256": "c52b91a4f2e7101772b01a05749a7dcd2c63e43ec09a4d388a7d0ab46a97b6b9"
+            "file": "assets/examples/05-en-light.jpg",
+            "sha256": "1bd1072f76e6324f42e099292d2466717a900926b0818bed8dfff8a5711cdf68",
+            "sourceSha256": "c52b91a4f2e7101772b01a05749a7dcd2c63e43ec09a4d388a7d0ab46a97b6b9"
           }
         }
       }

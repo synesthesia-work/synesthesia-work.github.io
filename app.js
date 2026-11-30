@@ -65,18 +65,40 @@ const examplePanel = document.querySelector('article');
 const bottle = document.querySelector('#bottle');
 const announcement = document.querySelector('#slide-announcement');
 const dots = [...document.querySelectorAll('[data-slide]')];
-// Preload the five local native textures before a carousel transition needs them.
-examples.forEach(example => {
-  for (const source of Object.values(example.copy).flatMap(copy => [copy.artwork, copy.lightArtwork])) {
-    const image = new Image(); image.src = source;
-  }
-});
 const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
 let currentSlide = 0;
 let language;
 let transitionLayers = [];
 let transitionAnimations = [];
 let rotationTimer;
+let renderVersion = 0;
+let hasRenderedExample = false;
+const artworkCache = new Map();
+
+function loadArtwork(source) {
+  if (!artworkCache.has(source)) {
+    const image = new Image();
+    const ready = new Promise((resolve, reject) => {
+      const timer = setTimeout(() => {
+        image.src = '';
+        reject(new Error('Artwork image timed out'));
+      }, 4000);
+      image.src = source;
+      image.decode().then(() => resolve(image), reject).finally(() => clearTimeout(timer));
+    });
+    artworkCache.set(source, ready);
+    ready.catch(() => artworkCache.delete(source));
+  }
+  return artworkCache.get(source);
+}
+
+function fallbackArtwork(content, theme) {
+  const colors = content.portions.map(portion => {
+    const note = scentNotes[portion.note];
+    return note[`${theme}P3`] || note[theme];
+  });
+  return `radial-gradient(ellipse at 20% 15%, ${colors[0]}, transparent 75%), linear-gradient(140deg, ${colors.slice(1).join(', ')})`;
+}
 
 function animateBottleChange() {
   transitionAnimations.forEach(animation => animation.cancel());
@@ -162,16 +184,25 @@ function sizeExamples() {
   carousel.style.setProperty('--example-height', `${Math.ceil(height)}px`);
 }
 
-function renderExample(announce = false, animate = false) {
+async function renderExample(announce = false, animate = false) {
+  const version = ++renderVersion;
+  const example = examples[currentSlide];
+  const content = example.copy[language];
+  const theme = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+  const source = theme === 'light' ? content.lightArtwork : content.artwork;
+  let artwork = fallbackArtwork(content, theme);
+  // First paint is immediate; later slides retain their complete old artwork
+  // until the new image has decoded.
+  if (hasRenderedExample) {
+    try { artwork = `url("${(await loadArtwork(source)).src}")`; } catch { /* Keep the local palette if loading fails. */ }
+    if (version !== renderVersion) return;
+  }
   if (animate && !motionPreference.matches) {
     animateBottleChange();
     examplePanel.getAnimations().forEach(animation => animation.cancel());
     examplePanel.animate([{ opacity: .35 }, { opacity: 1 }], { duration: 320, easing: 'ease-out' });
   }
-  const example = examples[currentSlide];
-  const content = example.copy[language];
-  carousel.style.setProperty('--artwork-dark', `url("${content.artwork}")`);
-  carousel.style.setProperty('--artwork-light', `url("${content.lightArtwork}")`);
+  carousel.style.setProperty('--artwork', artwork);
   populateExample(examplePanel, example);
   content.portions.forEach((portion, index) => {
     const note = scentNotes[portion.note];
@@ -199,6 +230,20 @@ function renderExample(announce = false, animate = false) {
   });
   if (announce) {
     announcement.textContent = `Example ${currentSlide + 1} of ${examples.length}`;
+  }
+  if (!hasRenderedExample) {
+    hasRenderedExample = true;
+    try {
+      const ready = await loadArtwork(source);
+      if (version !== renderVersion) return;
+      carousel.style.setProperty('--artwork', `url("${ready.src}")`);
+    } catch { /* The first-paint palette is also the offline fallback. */ }
+  }
+  if (version !== renderVersion) return;
+  // Warm just the neighboring slides in the selected language and appearance.
+  for (const offset of [1, -1]) {
+    const neighbor = examples[(currentSlide + offset + examples.length) % examples.length].copy[language];
+    loadArtwork(theme === 'light' ? neighbor.lightArtwork : neighbor.artwork).catch(() => {});
   }
 }
 
@@ -233,7 +278,10 @@ function syncAppearance() {
 appearanceButton.addEventListener('click', () => {
   setAppearance(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
 });
-document.addEventListener('appearancechange', syncAppearance);
+document.addEventListener('appearancechange', () => {
+  syncAppearance();
+  renderExample(false, true);
+});
 
 function goToSlide(index) {
   const nextSlide = (index + examples.length) % examples.length;

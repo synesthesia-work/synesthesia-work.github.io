@@ -100,7 +100,7 @@ function fallbackArtwork(content, theme) {
     const note = scentNotes[portion.note];
     return note[`${theme}P3`] || note[theme];
   });
-  return `radial-gradient(ellipse at 20% 15%, ${colors[0]}, transparent 75%), linear-gradient(140deg, ${colors.slice(1).join(', ')})`;
+  return `radial-gradient(ellipse at 20% 15%, ${colors[0]}, transparent 75%), linear-gradient(140deg, ${colors.join(', ')})`;
 }
 
 function animateBottleChange() {

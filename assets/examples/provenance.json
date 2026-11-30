@@ -1,86 +1,74 @@
 {
   "source": "Synesthesia on the paired iPhone",
   "generatedOn": "2026-11-30",
-  "generationVersion": "per-example",
+  "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
   "artworkBasis": "JPEG compression of the original native PNG artwork at its unchanged 319 × 462 resolution. Original raster hashes are recorded per image. Quality 94, no chroma subsampling, progressive encoding, original ICC color profile retained.",
-  "textBasis": "The Great Gatsby was freshly generated for zh-Hans, zh-Hant and en on the paired iPhone using the current v13 flow on 2026-11-30. The other four examples retain their existing source records. Simplified Chinese uses …… and Traditional Chinese uses ⋯⋯.",
+  "textBasis": "All five examples use current v13 independent on-device Apple Intelligence results in zh-Hans, zh-Hant and en generated on 2026-11-30. No previous-version results are retained. Raw records are included; display typography uses …… for Simplified Chinese and ⋯⋯ for Traditional Chinese.",
   "examples": [
     {
-      "recordId": "A5FC4CE1-6239-42F4-AA6C-F958B4DF699B",
+      "recordId": "0B5F03D9-715F-4498-B0AF-7BC8E965C129",
       "original": {
-        "language": "zh-Hant",
-        "seed": 5799953234849891000,
-        "text": "將來她一定真能夠同愁他們孩子們的小愁ㄦ，同樂他們孩子們的小快樂，總還常常戀記著她自己小時候的情景，和那些快活的夏季天。",
-        "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
+        "catalogVersion": "reviewed-scent-families-v16-kusa",
+        "date": 817745489.236296,
         "formula": {
+          "id": "0B5F03D9-715F-4498-B0AF-7BC8E965C129",
+          "interpretation": "土壤與青草的結合喚醒了純真的回憶，廣藿香則象徵著與孩子共度的快樂時刻。",
           "portions": [
             {
               "ingredient": {
-                "darkColorHex": "D8C41C",
-                "lightColorHex": "EFDB3C",
-                "selectionKeywords": [
-                  "柚子",
-                  "yuzu"
-                ],
-                "family": "citrus",
-                "englishName": "Yuzu",
-                "name": "日本柚子",
-                "id": "yuzu"
+                "darkColorHex": "269745",
+                "englishName": "Grass",
+                "family": "green",
+                "id": "f6cc5b085b61387a",
+                "lightColorHex": "3FAE59",
+                "name": "青草"
               },
-              "percentage": 28
+              "percentage": 52
+            },
+            {
+              "ingredient": {
+                "darkColorHex": "573B26",
+                "englishName": "Earth",
+                "family": "material",
+                "id": "earth",
+                "lightColorHex": "61442E",
+                "name": "土壤",
+                "selectionKeywords": [
+                  "泥土",
+                  "土壤",
+                  "潮湿的土地",
+                  "earth",
+                  "soil"
+                ]
+              },
+              "percentage": 45
             },
             {
               "ingredient": {
                 "darkColorHex": "68714F",
-                "id": "a1f407b43ac8085b",
                 "englishName": "Patchouli",
                 "family": "wood",
+                "id": "a1f407b43ac8085b",
                 "lightColorHex": "7B855E",
                 "name": "广藿香"
               },
-              "percentage": 26
-            },
-            {
-              "ingredient": {
-                "id": "37290d74ac4d186e",
-                "lightColorHex": "704B35",
-                "darkColorHex": "5F3F2C",
-                "englishName": "Coffee",
-                "name": "咖啡",
-                "family": "drink"
-              },
-              "percentage": 25
-            },
-            {
-              "ingredient": {
-                "darkColorHex": "65A2C7",
-                "englishName": "Rain",
-                "selectionKeywords": [
-                  "雨",
-                  "雨水",
-                  "rain",
-                  "drizzle"
-                ],
-                "family": "material",
-                "lightColorHex": "79B8DF",
-                "name": "雨水",
-                "id": "rain"
-              },
-              "percentage": 21
+              "percentage": 3
             }
           ],
-          "id": "A5FC4CE1-6239-42F4-AA6C-F958B4DF699B",
-          "title": "回憶中的童年",
-          "interpretation": "咖啡與廣藿香的組合，透過雨水與日本柚子的清新，回應對孩童的憂慮與歡樂，並強化自由奔跑的活潑感。"
+          "title": "純真夏日的記憶"
         },
-        "catalogVersion": "reviewed-scent-families-v16-kusa",
-        "date": 817585393.413917
+        "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+        "language": "zh-Hant",
+        "seed": 5799953234849890966,
+        "text": "將來她一定真能夠同愁他們孩子們的小愁ㄦ，同樂他們孩子們的小快樂，總還常常戀記著她自己小時候的情景，和那些快活的夏季天。"
       },
       "generated": {
         "zh-Hans": {
+          "language": "zh-Hans",
+          "input": "将来她一定真能够同愁他们孩子们的小愁ㄦ，同乐他们孩子们的小快乐，总还常常恋记着她自己小时候的情景，和那些快活的夏季天。",
           "formula": {
-            "id": "F6B474BA-55B8-4EA0-8C5E-1D460985F3F1",
-            "interpretation": "生姜与青草的组合唤醒了夏季的活跃感，桉树则增添了欢快的氛围。",
+            "id": "ADA835B5-5DA8-44E9-A0BA-7292AE9A150F",
+            "interpretation": "青草与桉树的组合勾勒出阳光洒满的场景，栀子花的加入则象征轻松愉悦的时光。",
             "portions": [
               {
                 "ingredient": {
@@ -95,12 +83,12 @@
               },
               {
                 "ingredient": {
-                  "darkColorHex": "B8A36A",
-                  "englishName": "Ginger",
-                  "family": "spice",
-                  "id": "08ddff4ebe39249a",
-                  "lightColorHex": "D8BF7D",
-                  "name": "生姜"
+                  "darkColorHex": "D3CFBE",
+                  "englishName": "Gardenia",
+                  "family": "whiteFloral",
+                  "id": "fd8c1e308b44d0dc",
+                  "lightColorHex": "F7F2DF",
+                  "name": "栀子花"
                 },
                 "percentage": 45
               },
@@ -116,18 +104,86 @@
                 "percentage": 4
               }
             ],
-            "title": "夏日童年"
+            "title": "童年回忆"
           },
-          "index": 0,
-          "input": "将来她一定真能够同愁他们孩子们的小愁ㄦ，同乐他们孩子们的小快乐，总还常常恋记着她自己小时候的情景，和那些快活的夏季天。",
-          "language": "zh-Hans",
-          "samplingAttempt": 0
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817745472.396373,
+            "formula": {
+              "id": "ADA835B5-5DA8-44E9-A0BA-7292AE9A150F",
+              "interpretation": "青草与桉树的组合勾勒出阳光洒满的场景，栀子花的加入则象征轻松愉悦的时光。",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "269745",
+                    "englishName": "Grass",
+                    "family": "green",
+                    "id": "f6cc5b085b61387a",
+                    "lightColorHex": "3FAE59",
+                    "name": "青草"
+                  },
+                  "percentage": 51
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "D3CFBE",
+                    "englishName": "Gardenia",
+                    "family": "whiteFloral",
+                    "id": "fd8c1e308b44d0dc",
+                    "lightColorHex": "F7F2DF",
+                    "name": "栀子花"
+                  },
+                  "percentage": 45
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "4F8675",
+                    "englishName": "Eucalyptus",
+                    "family": "green",
+                    "id": "eucalyptus",
+                    "lightColorHex": "6EAE9A",
+                    "name": "桉树"
+                  },
+                  "percentage": 4
+                }
+              ],
+              "title": "童年回忆"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "zh-Hans",
+            "seed": 1497140486912332241,
+            "text": "将来她一定真能够同愁他们孩子们的小愁ㄦ，同乐他们孩子们的小快乐，总还常常恋记着她自己小时候的情景，和那些快活的夏季天。"
+          }
         },
         "en": {
+          "language": "en",
+          "input": "How she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days.",
           "formula": {
-            "id": "A61ABDFB-DE2D-496D-8D11-241A9FDA445B",
-            "interpretation": "Carrot grounds the memory with earthy quietude, while Clove and Star anise weave the warmth of summer into the tender shadow of simple sorrows.",
+            "id": "52523C06-81FC-4F10-9BC1-9530C8FC623F",
+            "interpretation": "Hay and grass weave through carrot notes, grounding the recollection in warmth and simplicity.",
             "portions": [
+              {
+                "ingredient": {
+                  "darkColorHex": "A58E52",
+                  "englishName": "Hay",
+                  "family": "green",
+                  "id": "4e30ea25cda1c18c",
+                  "lightColorHex": "C2A761",
+                  "name": "干草"
+                },
+                "percentage": 89
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "269745",
+                  "englishName": "Grass",
+                  "family": "green",
+                  "id": "f6cc5b085b61387a",
+                  "lightColorHex": "3FAE59",
+                  "name": "青草"
+                },
+                "percentage": 6
+              },
               {
                 "ingredient": {
                   "darkColorHex": "CE732D",
@@ -137,84 +193,101 @@
                   "lightColorHex": "F18837",
                   "name": "胡萝卜"
                 },
-                "percentage": 39
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "85572F",
-                  "englishName": "Star anise",
-                  "family": "spice",
-                  "id": "star-anise",
-                  "lightColorHex": "9C6739",
-                  "name": "八角",
-                  "selectionKeywords": [
-                    "八角",
-                    "甘草",
-                    "甜辛",
-                    "star anise",
-                    "licorice"
-                  ]
-                },
-                "percentage": 33
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "684531",
-                  "englishName": "Clove",
-                  "family": "spice",
-                  "id": "cabdd39f4f4ce08f",
-                  "lightColorHex": "7B523B",
-                  "name": "丁香"
-                },
-                "percentage": 28
+                "percentage": 5
               }
             ],
-            "title": "Echoes of Innocence"
+            "title": "Sunlit Childhood"
           },
-          "index": 0,
-          "input": "How she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days.",
-          "language": "en",
-          "samplingAttempt": 0
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817745508.276499,
+            "formula": {
+              "id": "52523C06-81FC-4F10-9BC1-9530C8FC623F",
+              "interpretation": "Hay and grass weave through carrot notes, grounding the recollection in warmth and simplicity.",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "A58E52",
+                    "englishName": "Hay",
+                    "family": "green",
+                    "id": "4e30ea25cda1c18c",
+                    "lightColorHex": "C2A761",
+                    "name": "干草"
+                  },
+                  "percentage": 89
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "269745",
+                    "englishName": "Grass",
+                    "family": "green",
+                    "id": "f6cc5b085b61387a",
+                    "lightColorHex": "3FAE59",
+                    "name": "青草"
+                  },
+                  "percentage": 6
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "CE732D",
+                    "englishName": "Carrot",
+                    "family": "fruit",
+                    "id": "b96482290a873ee9",
+                    "lightColorHex": "F18837",
+                    "name": "胡萝卜"
+                  },
+                  "percentage": 5
+                }
+              ],
+              "title": "Sunlit Childhood"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "en",
+            "seed": 17006134230379734530,
+            "text": "How she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days."
+          }
         }
       },
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
             "file": "assets/examples/01.jpg",
-            "sha256": "24f51044c2aa838870106557c280d3e00cc680152729f301e2daccba2e63a40e",
-            "sourceSha256": "9e7152cdc2aea99a6752dac5c78afd821240bf9e5b8d1b8fdf0b196aa3a3b3bb"
+            "sha256": "8ba10df2ed6cac344bdc90b13771de5047e95d4b443a691da9e49f56c2f0df1c",
+            "sourceSha256": "c596f81e40dc032b0ef65a7f457cb1e45b57b0e8842fbb35f8b5c59c412f9ee1"
           },
           "light": {
             "file": "assets/examples/01-light.jpg",
-            "sha256": "218190b1b9e672b9dfbc4c854a91cbacfbe179f4be1a68da4c14357fbc29d286",
-            "sourceSha256": "a293bfd15cf4f1d1fa874a3e8662cff16f936975e00a035eaf3a4bece91ef8a5"
+            "sha256": "c2d4af68188e7bb654859ce6d8049e39997660855474eca5a2b2df64edc4506f",
+            "sourceSha256": "1314b270cafda8cc1261fd3310738d4743dbbb41d692976d4fec613afb55ed8c"
           }
         },
         "zh-Hans": {
           "dark": {
             "file": "assets/examples/01-zh-Hans.jpg",
-            "sha256": "d67d0ab5896b95e9a41acf7a74f8b672d0cd5579fac1c8f2328554cde5de5197",
-            "sourceSha256": "3e6dc939475632740f0d7656a876519c3ddc97d52fbfd4784e29fd5e4e658229"
+            "sha256": "932940710dd46bb1e6fd5bb3a28e2d4ab84a6c9345187dcba8dc282d8867dead",
+            "sourceSha256": "4a59ce3c760b8d7e7cba4583042eac7a5462c49947ce948f9c97dd2321652798"
           },
           "light": {
             "file": "assets/examples/01-zh-Hans-light.jpg",
-            "sha256": "27f7821b9fcf5762dba2f96b566275609145fa5054554bdc8e5c3f78718244ba",
-            "sourceSha256": "be94d4d398a5183271efab5f28a3ce3fb7b29121eb9e2c5675bf4485f56d6470"
+            "sha256": "3f899f739e7623c410112d3607003ef96951b4a38196b950384b092c9346bdbe",
+            "sourceSha256": "15e51a645b0091d4ddd6836df47f1997cdff08749c8e8580d1ca3f25269f89c4"
           }
         },
         "en": {
           "dark": {
             "file": "assets/examples/01-en.jpg",
-            "sha256": "8f4847f5d9acc30d63242421303fe9d0a141a45566f9b342206fae0920e77111",
-            "sourceSha256": "ecd1aca201fb2aeb1551a7f471bf828e8e35593c4962af2a5d1ada09b9b8f34c"
+            "sha256": "852449ecff57a247a831286ef1dab7c0525ce0084c6d8e24dcae5d917be1a624",
+            "sourceSha256": "24d0871c7c99413fd9f1fe35c30bdb91054540be8d6d57f549425e920f495a03"
           },
           "light": {
             "file": "assets/examples/01-en-light.jpg",
-            "sha256": "b6c6790ccfa52d6a0e6f9732604c8db91347a6c5a69e2989805a80f4f0b97895",
-            "sourceSha256": "0459e47dbaa699eb93313ec829b055bf3ec26be95865ba1790002a93ef57bede"
+            "sha256": "c4a45186484aafae3ba90570b7b4f67f4eaf97a140ba76bc828de842b6633851",
+            "sourceSha256": "4a84fb8e2975aea61bae9500b4b93f4b3e55e1d93d98fc78c01c340292ffd2b7"
           }
         }
-      }
+      },
+      "source": "Fresh independent zh-Hans, zh-Hant and en Apple Intelligence runs on the paired iPhone on 2026-11-30; native 319 × 462 light/dark artwork. Chinese ellipsis typography is normalized for display.",
+      "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa"
     },
     {
       "recordId": "8FCEC884-013F-4EFE-A256-06EC54A7C0B5",
@@ -603,100 +676,82 @@
           }
         }
       },
-      "source": "Fresh zh-Hans, zh-Hant and en Apple Intelligence runs on the paired iPhone on 2026-11-30; unedited model results and native 319 × 462 light/dark artwork.",
-      "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
-      "generationSources": {
-        "Fragrance.swift": "618dacf2f132ece1ac6c4edf32655d10bb59e26b66de5e1b47e1d27f593810f3",
-        "AppleScentModel.swift": "d3d055035078c84be338c342e577b2a50893a72e07af1203febcd7faa72c9e9a",
-        "ScentComposition.swift": "c2440a6d42964acef502502ba69bf39616c9458defbcae00014aaf1f41748405",
-        "ModelPrompts.swift": "c60c33b117e62b860bcbfdb66224b780a7fef6ab3ad44fc813b35ec6cf8c2099",
-        "PerfumeAging.swift": "739b725ffab83bb3dd5b2fe977d93e52391a1c2febc1a61c17461a24d54fb53b",
-        "Localization.swift": "b60f235c173a6fd2c580b632b62f4585e3f46032004bd99b84041efa56dc00f2"
-      },
-      "rendererSources": {
-        "ScentArtworkModel.swift": "34595386f68d42273e90a166c820f8a97488cca4f181b697509faffe70444162",
-        "ScentArtworkRenderer.swift": "f84a49174493f4f624233729914a3827edd3dba2103ebfe4c6608fa153be0dc2",
-        "ScentArtwork.metal": "f83ff6936f4066be29c311a000ff14766926878fa1a501ec938d50fb6b044213"
-      },
-      "localizationSource": {
-        "file": "Shared/Localizable.xcstrings",
-        "sha256": "c244bf1842302974ec92bd37aabd5d69e18228fa6a788214bd47ba3d47728db7"
-      }
+      "source": "Fresh independent zh-Hans, zh-Hant and en Apple Intelligence runs on the paired iPhone on 2026-11-30; native 319 × 462 light/dark artwork. Chinese ellipsis typography is normalized for display.",
+      "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa"
     },
     {
-      "recordId": "D4301EA5-031B-4459-8C19-B18305A32B1E",
+      "recordId": "C2897D8F-C53A-48DE-A280-7F0E36A34834",
       "original": {
-        "language": "zh-Hant",
-        "seed": 16507140306681205000,
-        "text": "那時我們有夢想，關於文學，關於愛情，關於穿越世界的旅行。如今我們深夜飲酒，杯子碰到一起，都是夢碎的聲音。",
-        "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
+        "catalogVersion": "reviewed-scent-families-v16-kusa",
+        "date": 817745541.140939,
         "formula": {
+          "id": "C2897D8F-C53A-48DE-A280-7F0E36A34834",
+          "interpretation": "羊皮紙與龍涎香的結合，透過白酒與葡萄柚的層次，呈現破碎的期待與迷失感，並激發探索的衝動與潛意識的渴望。",
           "portions": [
             {
-              "percentage": 30,
               "ingredient": {
-                "englishName": "Whiskey",
-                "id": "c60aac4fce685ecd",
-                "name": "威士忌",
+                "darkColorHex": "999788",
+                "englishName": "Ambergris",
+                "family": "animal",
+                "id": "60dd31fa343d17dd",
+                "lightColorHex": "B4B2A0",
+                "name": "龙涎香"
+              },
+              "percentage": 30
+            },
+            {
+              "ingredient": {
+                "darkColorHex": "C4C7C0",
+                "englishName": "Baijiu",
                 "family": "drink",
-                "lightColorHex": "BE8737",
-                "darkColorHex": "A2722D"
-              }
+                "id": "baijiu",
+                "lightColorHex": "E6E9E1",
+                "name": "白酒",
+                "selectionKeywords": [
+                  "白酒",
+                  "烈酒",
+                  "baijiu"
+                ]
+              },
+              "percentage": 27
             },
             {
-              "percentage": 27,
               "ingredient": {
-                "id": "04d588cb41b8022d",
-                "name": "烟",
-                "englishName": "Smoke",
-                "darkColorHex": "4D4A5B",
-                "lightColorHex": "575365",
-                "family": "material"
-              }
-            },
-            {
-              "percentage": 23,
-              "ingredient": {
-                "family": "material",
-                "lightColorHex": "DDCAA2",
                 "darkColorHex": "BDAC8A",
                 "englishName": "Parchment",
-                "name": "羊皮纸",
-                "id": "5a0956fce6f663f6"
-              }
+                "family": "material",
+                "id": "5a0956fce6f663f6",
+                "lightColorHex": "DDCAA2",
+                "name": "羊皮纸"
+              },
+              "percentage": 23
             },
             {
-              "percentage": 20,
               "ingredient": {
-                "id": "sea-water",
-                "selectionKeywords": [
-                  "海",
-                  "潮汐",
-                  "海风",
-                  "sea",
-                  "ocean",
-                  "tide"
-                ],
-                "englishName": "Sea water",
-                "darkColorHex": "036E9D",
-                "family": "material",
-                "name": "海水",
-                "lightColorHex": "1D83B7"
-              }
+                "darkColorHex": "D68F77",
+                "englishName": "Grapefruit",
+                "family": "citrus",
+                "id": "e30970665ed2e345",
+                "lightColorHex": "FAA88C",
+                "name": "葡萄柚"
+              },
+              "percentage": 20
             }
           ],
-          "id": "D4301EA5-031B-4459-8C19-B18305A32B1E",
-          "title": "破碎的想像",
-          "interpretation": "煙與威士忌的組合，透過破碎的現實與深夜的空虛，勾勒出探索理想模糊的旅程。"
+          "title": "破碎想像的滋味"
         },
-        "catalogVersion": "reviewed-scent-families-v16-kusa",
-        "date": 817544744.090048
+        "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+        "language": "zh-Hant",
+        "seed": 16507140306681204750,
+        "text": "那時我們有夢想，關於文學，關於愛情，關於穿越世界的旅行。如今我們深夜飲酒，杯子碰到一起，都是夢碎的聲音。"
       },
       "generated": {
         "zh-Hans": {
+          "language": "zh-Hans",
+          "input": "那时我们有梦想，关于文学，关于爱情，关于穿越世界的旅行。如今我们深夜饮酒，杯子碰到一起，都是梦碎的声音。",
           "formula": {
-            "id": "23D67BE2-A08A-4A76-980A-609C3A077D81",
-            "interpretation": "松露、龙涎香与羊皮纸的组合回应了记忆与现实的连接，白酒则增添了夜晚的神秘感，共同勾勒出关于文学、爱情与旅行的内心渴望。",
+            "id": "68F78DE5-2B56-40FD-A7E5-1EE4B1170503",
+            "interpretation": "白酒与威士忌的组合，通过碰撞与沉浸回应情感的连接与失落。",
             "portions": [
               {
                 "ingredient": {
@@ -712,264 +767,72 @@
                     "baijiu"
                   ]
                 },
-                "percentage": 30
+                "percentage": 53
               },
               {
                 "ingredient": {
-                  "darkColorHex": "BDAC8A",
-                  "englishName": "Parchment",
-                  "family": "material",
-                  "id": "5a0956fce6f663f6",
-                  "lightColorHex": "DDCAA2",
-                  "name": "羊皮纸"
+                  "darkColorHex": "A2722D",
+                  "englishName": "Whiskey",
+                  "family": "drink",
+                  "id": "c60aac4fce685ecd",
+                  "lightColorHex": "BE8737",
+                  "name": "威士忌"
                 },
-                "percentage": 27
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "4E382D",
-                  "englishName": "Truffle",
-                  "family": "gourmand",
-                  "id": "truffle",
-                  "lightColorHex": "584136",
-                  "name": "松露",
-                  "selectionKeywords": [
-                    "菌",
-                    "松露",
-                    "幽暗",
-                    "truffle",
-                    "mushroom"
-                  ]
-                },
-                "percentage": 23
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "999788",
-                  "englishName": "Ambergris",
-                  "family": "animal",
-                  "id": "60dd31fa343d17dd",
-                  "lightColorHex": "B4B2A0",
-                  "name": "龙涎香"
-                },
-                "percentage": 20
+                "percentage": 47
               }
             ],
-            "title": "记忆与渴望的交织"
+            "title": "情感的交织"
           },
-          "index": 2,
-          "input": "那时我们有梦想，关于文学，关于爱情，关于穿越世界的旅行。如今我们深夜饮酒，杯子碰到一起，都是梦碎的声音。",
-          "language": "zh-Hans",
-          "samplingAttempt": 0
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817745518.19235,
+            "formula": {
+              "id": "68F78DE5-2B56-40FD-A7E5-1EE4B1170503",
+              "interpretation": "白酒与威士忌的组合，通过碰撞与沉浸回应情感的连接与失落。",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "C4C7C0",
+                    "englishName": "Baijiu",
+                    "family": "drink",
+                    "id": "baijiu",
+                    "lightColorHex": "E6E9E1",
+                    "name": "白酒",
+                    "selectionKeywords": [
+                      "白酒",
+                      "烈酒",
+                      "baijiu"
+                    ]
+                  },
+                  "percentage": 53
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "A2722D",
+                    "englishName": "Whiskey",
+                    "family": "drink",
+                    "id": "c60aac4fce685ecd",
+                    "lightColorHex": "BE8737",
+                    "name": "威士忌"
+                  },
+                  "percentage": 47
+                }
+              ],
+              "title": "情感的交织"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "zh-Hans",
+            "seed": 11561440637031571033,
+            "text": "那时我们有梦想，关于文学，关于爱情，关于穿越世界的旅行。如今我们深夜饮酒，杯子碰到一起，都是梦碎的声音。"
+          }
         },
         "en": {
-          "formula": {
-            "id": "7822C8F2-D179-4D1E-B55D-931A7A01397B",
-            "interpretation": "Parchment and ink converge beneath ozone’s weight, tracing the fractured edge of sea water’s distant whisper, where crumbling pages dissolve into midnight’s boundary.",
-            "portions": [
-              {
-                "ingredient": {
-                  "darkColorHex": "213045",
-                  "englishName": "Ink",
-                  "family": "material",
-                  "id": "b728b7e775f708fa",
-                  "lightColorHex": "29394F",
-                  "name": "墨水"
-                },
-                "percentage": 30
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "506A98",
-                  "englishName": "Ozone",
-                  "family": "material",
-                  "id": "ozone",
-                  "lightColorHex": "637FAF",
-                  "name": "臭氧",
-                  "selectionKeywords": [
-                    "雷雨",
-                    "闪电",
-                    "臭氧",
-                    "ozone",
-                    "thunder"
-                  ]
-                },
-                "percentage": 27
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "BDAC8A",
-                  "englishName": "Parchment",
-                  "family": "material",
-                  "id": "5a0956fce6f663f6",
-                  "lightColorHex": "DDCAA2",
-                  "name": "羊皮纸"
-                },
-                "percentage": 23
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "036E9D",
-                  "englishName": "Sea water",
-                  "family": "material",
-                  "id": "sea-water",
-                  "lightColorHex": "1D83B7",
-                  "name": "海水",
-                  "selectionKeywords": [
-                    "海",
-                    "潮汐",
-                    "海风",
-                    "sea",
-                    "ocean",
-                    "tide"
-                  ]
-                },
-                "percentage": 20
-              }
-            ],
-            "title": "Echoes of Collapse"
-          },
-          "index": 2,
-          "input": "We had dreams back then, about literature and love, about travelling across the world. Now, deep in the night, we drink, clinking our glasses together—the sound of dreams shattering.",
           "language": "en",
-          "samplingAttempt": 0
-        }
-      },
-      "localizedArtwork": {
-        "zh-Hant": {
-          "dark": {
-            "file": "assets/examples/03.jpg",
-            "sha256": "9e8341a8bacc6c2b45805ee27255b7a48083483f6572120e06500a4db8169e29",
-            "sourceSha256": "b7e7a95d9dbbbbb548d029ecd6d4d9af681b5810b1fcef8ff4a0869469da0b70"
-          },
-          "light": {
-            "file": "assets/examples/03-light.jpg",
-            "sha256": "6cc58856350e85243dc2b4af3f3fd92d48e068b9cc25f23dd2f4db78afdba551",
-            "sourceSha256": "2cd976ff25a017405224ecd8435884418530bd8757464ea81a676bd2761d567f"
-          }
-        },
-        "zh-Hans": {
-          "dark": {
-            "file": "assets/examples/03-zh-Hans.jpg",
-            "sha256": "baebc64179b032b5828096ec2f9ad3b29ce90310459c49dec382680979a2f359",
-            "sourceSha256": "cf04b4f21ed3d221d64578868c070f716a4dc6a6d5e0d4b30e89013dfc95f568"
-          },
-          "light": {
-            "file": "assets/examples/03-zh-Hans-light.jpg",
-            "sha256": "f7f772a323c3dd0a0c98b527cc6cae1223d82f6090d469291bf1b8611db98f3b",
-            "sourceSha256": "670a5f5fde8a7e1e57d0571090bc3948cb3b1917beb4b7032de4fe178d67d6cd"
-          }
-        },
-        "en": {
-          "dark": {
-            "file": "assets/examples/03-en.jpg",
-            "sha256": "33d773f2f648a6173aaf9e538c00830ca627ee0a55b63215aee5f8d32220d2ce",
-            "sourceSha256": "ea4c04e6deae20abea0a4af09557fc85287c5787e9f215c002beb2a851d67a92"
-          },
-          "light": {
-            "file": "assets/examples/03-en-light.jpg",
-            "sha256": "2256a6e809ce87e7a53c1fa7f05d4206bf2048d6526d0661347a6fb9ba615d46",
-            "sourceSha256": "718d6ee1467044fb74f13780b58e2f559544a1778423d400886238f02d55e788"
-          }
-        }
-      }
-    },
-    {
-      "recordId": "DAD6351C-6AB0-44BA-B7EB-73853D8A779D",
-      "original": {
-        "language": "zh-Hant",
-        "seed": 17327248207199633000,
-        "text": "每當火車來而復去，鐵軌兩旁的矮屋就顯得更其矮小，蒼鬱的綠野舒展成為全部的天地。遠去的笛聲揭開了天空的奧秘。只有這時，你心甘情願做成了小孩。",
-        "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
-        "formula": {
-          "portions": [
-            {
-              "ingredient": {
-                "englishName": "Smoke",
-                "family": "material",
-                "name": "烟",
-                "lightColorHex": "575365",
-                "darkColorHex": "4D4A5B",
-                "id": "04d588cb41b8022d"
-              },
-              "percentage": 32
-            },
-            {
-              "ingredient": {
-                "id": "pine-tar",
-                "selectionKeywords": [
-                  "松焦油",
-                  "焦木",
-                  "pine tar",
-                  "charred wood"
-                ],
-                "englishName": "Pine tar",
-                "darkColorHex": "2B2220",
-                "family": "material",
-                "name": "松焦油",
-                "lightColorHex": "342A28"
-              },
-              "percentage": 27
-            },
-            {
-              "ingredient": {
-                "id": "metal",
-                "selectionKeywords": [
-                  "铁",
-                  "钢",
-                  "冰冷",
-                  "冷硬",
-                  "metal",
-                  "steel"
-                ],
-                "englishName": "Metal",
-                "darkColorHex": "727C84",
-                "family": "material",
-                "name": "金属",
-                "lightColorHex": "87929B"
-              },
-              "percentage": 23
-            },
-            {
-              "ingredient": {
-                "id": "bamboo",
-                "selectionKeywords": [
-                  "竹",
-                  "bamboo"
-                ],
-                "englishName": "Bamboo",
-                "darkColorHex": "73A45F",
-                "family": "wood",
-                "name": "竹子",
-                "lightColorHex": "88C071"
-              },
-              "percentage": 18
-            }
-          ],
-          "id": "DAD6351C-6AB0-44BA-B7EB-73853D8A779D",
-          "title": "壓迫與疏離的交織",
-          "interpretation": "煙與松焦油結合，呈現壓迫感與疏離感；竹子與金屬則增添神秘與不安的質感。"
-        },
-        "catalogVersion": "reviewed-scent-families-v16-kusa",
-        "date": 817545420.30536
-      },
-      "generated": {
-        "zh-Hans": {
+          "input": "We had dreams back then, about literature and love, about travelling across the world. Now, deep in the night, we drink, clinking our glasses together—the sound of dreams shattering.",
           "formula": {
-            "id": "056611BF-352C-4D79-AABB-2FE0C8765D0D",
-            "interpretation": "煤焦油与金属的组合暗示旅程的痕迹，松木则回应了远处的笛声，勾勒出空间与未知之间的联系。",
+            "id": "B5664DFA-441B-4A19-BF01-12F1846D2B1F",
+            "interpretation": "Parchment cradles the fragile weight of dreams, while metal grounds the silent echo of clinking glasses against the stillness of night.",
             "portions": [
-              {
-                "ingredient": {
-                  "darkColorHex": "367555",
-                  "englishName": "Pine",
-                  "family": "wood",
-                  "id": "pine",
-                  "lightColorHex": "3F805E",
-                  "name": "松木"
-                },
-                "percentage": 38
-              },
               {
                 "ingredient": {
                   "darkColorHex": "727C84",
@@ -987,59 +850,7 @@
                     "steel"
                   ]
                 },
-                "percentage": 33
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "19171D",
-                  "englishName": "Coal tar",
-                  "family": "material",
-                  "id": "coal-tar",
-                  "lightColorHex": "211F25",
-                  "name": "煤焦油",
-                  "selectionKeywords": [
-                    "煤",
-                    "沥青",
-                    "coal",
-                    "asphalt"
-                  ]
-                },
-                "percentage": 29
-              }
-            ],
-            "title": "空间与秘密的交织"
-          },
-          "index": 3,
-          "input": "每当火车来而复去，铁轨两旁的矮屋就显得更其矮小，苍郁的绿野舒展成为全部的天地。远去的笛声揭开了天空的奥秘。只有这时，你心甘情愿做成了小孩。",
-          "language": "zh-Hans",
-          "samplingAttempt": 0
-        },
-        "en": {
-          "formula": {
-            "id": "8D3C2F21-1E78-4C2E-8F40-3F82AB62EFB8",
-            "interpretation": "Ink weaves through Vetiver’s depth, while Spikenard softens the fading whistle’s enigma against the lush, green expanse.",
-            "portions": [
-              {
-                "ingredient": {
-                  "darkColorHex": "213045",
-                  "englishName": "Ink",
-                  "family": "material",
-                  "id": "b728b7e775f708fa",
-                  "lightColorHex": "29394F",
-                  "name": "墨水"
-                },
-                "percentage": 38
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "797A59",
-                  "englishName": "Vetiver",
-                  "family": "wood",
-                  "id": "54fafc540ce24618",
-                  "lightColorHex": "8F9069",
-                  "name": "香根草"
-                },
-                "percentage": 33
+                "percentage": 42
               },
               {
                 "ingredient": {
@@ -1057,111 +868,468 @@
                     "roots"
                   ]
                 },
+                "percentage": 31
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "BDAC8A",
+                  "englishName": "Parchment",
+                  "family": "material",
+                  "id": "5a0956fce6f663f6",
+                  "lightColorHex": "DDCAA2",
+                  "name": "羊皮纸"
+                },
+                "percentage": 27
+              }
+            ],
+            "title": "Whispers of the Night"
+          },
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817745558.848343,
+            "formula": {
+              "id": "B5664DFA-441B-4A19-BF01-12F1846D2B1F",
+              "interpretation": "Parchment cradles the fragile weight of dreams, while metal grounds the silent echo of clinking glasses against the stillness of night.",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "727C84",
+                    "englishName": "Metal",
+                    "family": "material",
+                    "id": "metal",
+                    "lightColorHex": "87929B",
+                    "name": "金属",
+                    "selectionKeywords": [
+                      "铁",
+                      "钢",
+                      "冰冷",
+                      "冷硬",
+                      "metal",
+                      "steel"
+                    ]
+                  },
+                  "percentage": 42
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "63503A",
+                    "englishName": "Spikenard",
+                    "family": "wood",
+                    "id": "spikenard",
+                    "lightColorHex": "755F46",
+                    "name": "甘松",
+                    "selectionKeywords": [
+                      "甘松",
+                      "根系",
+                      "土质",
+                      "spikenard",
+                      "roots"
+                    ]
+                  },
+                  "percentage": 31
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "BDAC8A",
+                    "englishName": "Parchment",
+                    "family": "material",
+                    "id": "5a0956fce6f663f6",
+                    "lightColorHex": "DDCAA2",
+                    "name": "羊皮纸"
+                  },
+                  "percentage": 27
+                }
+              ],
+              "title": "Whispers of the Night"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "en",
+            "seed": 9556439611568717108,
+            "text": "We had dreams back then, about literature and love, about travelling across the world. Now, deep in the night, we drink, clinking our glasses together—the sound of dreams shattering."
+          }
+        }
+      },
+      "localizedArtwork": {
+        "zh-Hant": {
+          "dark": {
+            "file": "assets/examples/03.jpg",
+            "sha256": "6d8114f9dc32e3d4b6daf73bc48a6928de75cbbedae8b53a3230dd6dcc990f4b",
+            "sourceSha256": "c03fb6f47f6a4d9d40bfcc808b4bf96c2542256ee4e62a90802440c9f3340386"
+          },
+          "light": {
+            "file": "assets/examples/03-light.jpg",
+            "sha256": "51d1e3e88e86469c9d8d6c8869c44a1dcb95fcd735cf3d3a54ab6dc7348fc05f",
+            "sourceSha256": "4536d3f86d4b309b4d361d89bfdb1ef9690a547a1a76c7f303c1590ad53e0f42"
+          }
+        },
+        "zh-Hans": {
+          "dark": {
+            "file": "assets/examples/03-zh-Hans.jpg",
+            "sha256": "ce8781ca2c337aba6c7bcb56be2ad7c547fa70a5da740d241dc2dd4c77c2629d",
+            "sourceSha256": "80adeb0eff431b2f29f4fa297c54a6c376adf39869024b6df859f82f47152586"
+          },
+          "light": {
+            "file": "assets/examples/03-zh-Hans-light.jpg",
+            "sha256": "3c262a334449712b8be29a1f6781bc0a6a0943aced45262131986f18328229a6",
+            "sourceSha256": "6ad8d183788e077508d4dd252c8fff9b05cb9b0e71c48519e921e207ecac1efc"
+          }
+        },
+        "en": {
+          "dark": {
+            "file": "assets/examples/03-en.jpg",
+            "sha256": "4d57302603f8d0b8bb2aaf465d55d253f900cc0539bb79048bd1fa9b1679d7ed",
+            "sourceSha256": "d6b677626659b429e4b91ae4cbf0d6912341347bae8d72bca403c39723d8e52f"
+          },
+          "light": {
+            "file": "assets/examples/03-en-light.jpg",
+            "sha256": "89f69109ab9bc10b72ce35a53fcc08f5eaeea702fee3232deadcad57f1d04219",
+            "sourceSha256": "ddf06bb508e30e7f687bab0a717d8921ec41cf6391e7769e6d14b85a1ee9e236"
+          }
+        }
+      },
+      "source": "Fresh independent zh-Hans, zh-Hant and en Apple Intelligence runs on the paired iPhone on 2026-11-30; native 319 × 462 light/dark artwork. Chinese ellipsis typography is normalized for display.",
+      "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa"
+    },
+    {
+      "recordId": "60E5E34C-023A-4C77-BB93-A35369551AE7",
+      "original": {
+        "catalogVersion": "reviewed-scent-families-v16-kusa",
+        "date": 817745595.36945,
+        "formula": {
+          "id": "60E5E34C-023A-4C77-BB93-A35369551AE7",
+          "interpretation": "煙與松焦油交織，構成對距離的感知與探索的氛圍，尤加利則帶出遠去時的空靈感。",
+          "portions": [
+            {
+              "ingredient": {
+                "darkColorHex": "4D4A5B",
+                "englishName": "Smoke",
+                "family": "material",
+                "id": "04d588cb41b8022d",
+                "lightColorHex": "575365",
+                "name": "烟"
+              },
+              "percentage": 51
+            },
+            {
+              "ingredient": {
+                "darkColorHex": "2B2220",
+                "englishName": "Pine tar",
+                "family": "material",
+                "id": "pine-tar",
+                "lightColorHex": "342A28",
+                "name": "松焦油",
+                "selectionKeywords": [
+                  "松焦油",
+                  "焦木",
+                  "pine tar",
+                  "charred wood"
+                ]
+              },
+              "percentage": 45
+            },
+            {
+              "ingredient": {
+                "darkColorHex": "4F8675",
+                "englishName": "Eucalyptus",
+                "family": "green",
+                "id": "eucalyptus",
+                "lightColorHex": "6EAE9A",
+                "name": "桉树"
+              },
+              "percentage": 4
+            }
+          ],
+          "title": "孤寂的軌跡"
+        },
+        "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+        "language": "zh-Hant",
+        "seed": 17327248207199633528,
+        "text": "每當火車來而復去，鐵軌兩旁的矮屋就顯得更其矮小，蒼鬱的綠野舒展成為全部的天地。遠去的笛聲揭開了天空的奧秘。只有這時，你心甘情願做成了小孩。"
+      },
+      "generated": {
+        "zh-Hans": {
+          "language": "zh-Hans",
+          "input": "每当火车来而复去，铁轨两旁的矮屋就显得更其矮小，苍郁的绿野舒展成为全部的天地。远去的笛声揭开了天空的奥秘。只有这时，你心甘情愿做成了小孩。",
+          "formula": {
+            "id": "EFEAD95C-D579-41A8-9E97-312171DFDBC7",
+            "interpretation": "青草与松木的组合营造出广阔与隐秘的氛围，广藿香则增添了难以捉摸的深度。",
+            "portions": [
+              {
+                "ingredient": {
+                  "darkColorHex": "269745",
+                  "englishName": "Grass",
+                  "family": "green",
+                  "id": "f6cc5b085b61387a",
+                  "lightColorHex": "3FAE59",
+                  "name": "青草"
+                },
+                "percentage": 51
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "367555",
+                  "englishName": "Pine",
+                  "family": "wood",
+                  "id": "pine",
+                  "lightColorHex": "3F805E",
+                  "name": "松木"
+                },
+                "percentage": 45
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "68714F",
+                  "englishName": "Patchouli",
+                  "family": "wood",
+                  "id": "a1f407b43ac8085b",
+                  "lightColorHex": "7B855E",
+                  "name": "广藿香"
+                },
+                "percentage": 4
+              }
+            ],
+            "title": "空间与神秘的交织"
+          },
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817745576.78735,
+            "formula": {
+              "id": "EFEAD95C-D579-41A8-9E97-312171DFDBC7",
+              "interpretation": "青草与松木的组合营造出广阔与隐秘的氛围，广藿香则增添了难以捉摸的深度。",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "269745",
+                    "englishName": "Grass",
+                    "family": "green",
+                    "id": "f6cc5b085b61387a",
+                    "lightColorHex": "3FAE59",
+                    "name": "青草"
+                  },
+                  "percentage": 51
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "367555",
+                    "englishName": "Pine",
+                    "family": "wood",
+                    "id": "pine",
+                    "lightColorHex": "3F805E",
+                    "name": "松木"
+                  },
+                  "percentage": 45
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "68714F",
+                    "englishName": "Patchouli",
+                    "family": "wood",
+                    "id": "a1f407b43ac8085b",
+                    "lightColorHex": "7B855E",
+                    "name": "广藿香"
+                  },
+                  "percentage": 4
+                }
+              ],
+              "title": "空间与神秘的交织"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "zh-Hans",
+            "seed": 7871121497397378678,
+            "text": "每当火车来而复去，铁轨两旁的矮屋就显得更其矮小，苍郁的绿野舒展成为全部的天地。远去的笛声揭开了天空的奥秘。只有这时，你心甘情愿做成了小孩。"
+          }
+        },
+        "en": {
+          "language": "en",
+          "input": "The small houses by the railroad tracks appeared even smaller whenever the trains came and went, and the lush, green fields unfolded, expanding to fill heaven and earth. The fading whistle revealed the mystery of the sky. Only at such moments did you wish you were a child again.",
+          "formula": {
+            "id": "167C6EF7-5A41-4C6A-AE26-54111D1C293B",
+            "interpretation": "Aldehydes trace the fading whistle as ink marks the boundary where trains become whispers, while grass absorbs the lush fields as a canvas stretching toward unknown horizons.",
+            "portions": [
+              {
+                "ingredient": {
+                  "darkColorHex": "213045",
+                  "englishName": "Ink",
+                  "family": "material",
+                  "id": "b728b7e775f708fa",
+                  "lightColorHex": "29394F",
+                  "name": "墨水"
+                },
+                "percentage": 38
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "269745",
+                  "englishName": "Grass",
+                  "family": "green",
+                  "id": "f6cc5b085b61387a",
+                  "lightColorHex": "3FAE59",
+                  "name": "青草"
+                },
+                "percentage": 33
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "BCCED0",
+                  "englishName": "Aldehydes",
+                  "family": "material",
+                  "id": "aldehydes",
+                  "lightColorHex": "E6EFF0",
+                  "name": "醛香"
+                },
                 "percentage": 29
               }
             ],
-            "title": "Railroad Reverie"
+            "title": "Edge of Journey"
           },
-          "index": 3,
-          "input": "The small houses by the railroad tracks appeared even smaller whenever the trains came and went, and the lush, green fields unfolded, expanding to fill heaven and earth. The fading whistle revealed the mystery of the sky. Only at such moments did you wish you were a child again.",
-          "language": "en",
-          "samplingAttempt": 0
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817745617.008222,
+            "formula": {
+              "id": "167C6EF7-5A41-4C6A-AE26-54111D1C293B",
+              "interpretation": "Aldehydes trace the fading whistle as ink marks the boundary where trains become whispers, while grass absorbs the lush fields as a canvas stretching toward unknown horizons.",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "213045",
+                    "englishName": "Ink",
+                    "family": "material",
+                    "id": "b728b7e775f708fa",
+                    "lightColorHex": "29394F",
+                    "name": "墨水"
+                  },
+                  "percentage": 38
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "269745",
+                    "englishName": "Grass",
+                    "family": "green",
+                    "id": "f6cc5b085b61387a",
+                    "lightColorHex": "3FAE59",
+                    "name": "青草"
+                  },
+                  "percentage": 33
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "BCCED0",
+                    "englishName": "Aldehydes",
+                    "family": "material",
+                    "id": "aldehydes",
+                    "lightColorHex": "E6EFF0",
+                    "name": "醛香"
+                  },
+                  "percentage": 29
+                }
+              ],
+              "title": "Edge of Journey"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "en",
+            "seed": 10826603670352702040,
+            "text": "The small houses by the railroad tracks appeared even smaller whenever the trains came and went, and the lush, green fields unfolded, expanding to fill heaven and earth. The fading whistle revealed the mystery of the sky. Only at such moments did you wish you were a child again."
+          }
         }
       },
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
             "file": "assets/examples/04.jpg",
-            "sha256": "d62f502de7d7ad12588df79615b312a4d5eb5b1a9fce81279115ec9947aaf6c6",
-            "sourceSha256": "bb4d65b38040dc8404f14b1a6275f9596f54ade197fa141a0620cd8f601eda49"
+            "sha256": "cbd5dcbcb318f34ad0e0ed8726c5f375513291514d7d81931a99ed84117d04fa",
+            "sourceSha256": "ddb7a2a62de3712c1f1d1d9a7bc9e1a13fba7fc0bb3ccca9364dab31fe1c1622"
           },
           "light": {
             "file": "assets/examples/04-light.jpg",
-            "sha256": "4d3342608f880de2b831bdf7b0991fb1973dfcbbf756b5b0f67891edd588fb4e",
-            "sourceSha256": "65de998c12bf3e3858d2423d92ff0cce3be837f89b8cdd9a08e3dd07501dca34"
+            "sha256": "4cda6a15fc7e623953aaf0b8e11d53102fe37a4999bd09c8214af8fdaabc4d67",
+            "sourceSha256": "90fe7abfe4f4ff1b2331aab70a1df14b57a4ecc33d966666cd6ea0975dfcc2bf"
           }
         },
         "zh-Hans": {
           "dark": {
             "file": "assets/examples/04-zh-Hans.jpg",
-            "sha256": "95cfd3b770a5b4c19c639d01a3ce05351bad58351168a0950202466e86cd8033",
-            "sourceSha256": "4d6d63aa039cb0f8e4ae305e097370bdbcd11c73e30c6946cd564f3cfa557822"
+            "sha256": "4b7b97be8bdb0fb4801fb3aed6d66ad442df5cce41e8b535cedf191acbb3bad2",
+            "sourceSha256": "ae87e5cf0828db473fe4faea8c0e946ad072e47798e01c6e6188d4dcf2ddb517"
           },
           "light": {
             "file": "assets/examples/04-zh-Hans-light.jpg",
-            "sha256": "3e26a9e5f5d883a8914fd8d5a4ebbf51ee39810713d3e627d46998ad13ccf785",
-            "sourceSha256": "99cdc783985b3dd7cbaa8014ed6f12da933c42f6245148412f9ed19a9a2d19ca"
+            "sha256": "991723d2b0f6f36378ceea2cd95b5dd692e2bdf0f12ed539783ffac26b3ea8f5",
+            "sourceSha256": "001cb9ed8c9e7efb5f78e94a4c538aece6b21568fe1929cf207c0ccefe341235"
           }
         },
         "en": {
           "dark": {
             "file": "assets/examples/04-en.jpg",
-            "sha256": "b32e6d543677f45bc2a5ffb0d6cae587c1efa2a63d14195ca3fc7f7893990234",
-            "sourceSha256": "d4b48ad027a88881d8f92fb6da98aaf644bbb623a164a3eb525158167ac4c277"
+            "sha256": "b2c7e78523c403d916182d98ef3c5ab86274e91633358513af612c2c7d5da3da",
+            "sourceSha256": "364f2d4b4b54d8f5f98ca43d5752d697784fd0eef24e731be081dfdbbf22126d"
           },
           "light": {
             "file": "assets/examples/04-en-light.jpg",
-            "sha256": "bd0221643f26dcd323d120d6ef8ce4b785e066e3f2519bcf1dad4e871c047c06",
-            "sourceSha256": "3fb0479ba3505bb1eadc844ca732edbbcbd48510797dfd8a01a518536afb1f00"
+            "sha256": "ad8e89be71f1f928d491d1462b478dbe60d9d89606bf69b25629b3950736c875",
+            "sourceSha256": "c48d50a7b07359547c94499cfae46d77ca7ec6c96e963e25614266f48ff8e12d"
           }
         }
-      }
+      },
+      "source": "Fresh independent zh-Hans, zh-Hant and en Apple Intelligence runs on the paired iPhone on 2026-11-30; native 319 × 462 light/dark artwork. Chinese ellipsis typography is normalized for display.",
+      "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa"
     },
     {
-      "recordId": "2CC8276D-49CE-4776-8592-C738EFEBD83C",
+      "recordId": "5DFA2CA3-C0F2-4690-8EC3-F05123FBCDB8",
       "original": {
-        "language": "zh-Hant",
-        "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
-        "text": "盛放在這淡黃色碗中的我的記憶。蓋子掀起的瞬間，氤氳而上的水汽，飄散在暖色燈光的小房間，居住在這裡的我的記憶。酸酸的，在我的耳邊說著我聽不懂的泰語。",
-        "seed": 13654224389617070000,
+        "catalogVersion": "reviewed-scent-families-v16-kusa",
+        "date": 817745890.606335,
         "formula": {
-          "id": "2CC8276D-49CE-4776-8592-C738EFEBD83C",
-          "title": "記憶的交織",
-          "interpretation": "通寧水與黑醋栗的組合，透過水汽與記憶的連結，與語言與物質的互動共同建構記憶空間，柯巴脂則象徵記憶的沉澱與穩定。",
+          "id": "5DFA2CA3-C0F2-4690-8EC3-F05123FBCDB8",
+          "interpretation": "通寧水與黑醋栗的組合，透過濕潤的氣息與濃郁的酸澀，呈現記憶的沉重與溝通的阻礙。椴樹花的加入，為這份複雜感增添了一絲隱匿的細膩。",
           "portions": [
             {
-              "percentage": 38,
               "ingredient": {
-                "lightColorHex": "DEEBEA",
-                "englishName": "Tonic water",
                 "darkColorHex": "BDC9C8",
+                "englishName": "Tonic water",
                 "family": "drink",
                 "id": "570a730a063b82ef",
+                "lightColorHex": "DEEBEA",
                 "name": "汤力水"
-              }
+              },
+              "percentage": 51
             },
             {
-              "percentage": 33,
               "ingredient": {
-                "lightColorHex": "54316B",
-                "id": "7019275bf53483f2",
+                "darkColorHex": "4A2860",
                 "englishName": "Blackcurrant",
-                "name": "黑加仑",
                 "family": "fruit",
-                "darkColorHex": "4A2860"
-              }
+                "id": "7019275bf53483f2",
+                "lightColorHex": "54316B",
+                "name": "黑加仑"
+              },
+              "percentage": 45
             },
             {
-              "percentage": 29,
               "ingredient": {
-                "lightColorHex": "D2AA5E",
-                "darkColorHex": "B3914F",
-                "id": "copal-resin",
-                "name": "柯巴脂",
-                "englishName": "Copal resin",
-                "family": "resin"
-              }
+                "darkColorHex": "AFB86D",
+                "englishName": "Linden blossom",
+                "family": "floral",
+                "id": "linden-blossom",
+                "lightColorHex": "D8DE8F",
+                "name": "椴树花"
+              },
+              "percentage": 4
             }
-          ]
+          ],
+          "title": "記憶與阻礙的交織"
         },
-        "catalogVersion": "reviewed-scent-families-v16-kusa",
-        "date": 817542872.151203
+        "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+        "language": "zh-Hant",
+        "seed": 13654224389617070404,
+        "text": "盛放在這淡黃色碗中的我的記憶。蓋子掀起的瞬間，氤氳而上的水汽，飄散在暖色燈光的小房間，居住在這裡的我的記憶。酸酸的，在我的耳邊說著我聽不懂的泰語。"
       },
       "generated": {
         "zh-Hans": {
+          "language": "zh-Hans",
+          "input": "盛放在这淡黄色碗中的我的记忆。盖子掀起的瞬间，氤氲而上的水汽，飘散在暖色灯光的小房间，居住在这里的我的记忆。酸酸的，在我的耳边说着我听不懂的泰语。",
           "formula": {
-            "id": "B776EC0E-7254-408E-9022-7688560A5A95",
-            "interpretation": "黑加仑、雨水与椴树花的组合，通过水汽与微弱光线营造出连接记忆与空间的氛围，同时通过不明语言声唤醒记忆碎片。",
+            "id": "A6DE5B17-6091-402A-88E3-5B03A258BBB8",
+            "interpretation": "黑加仑与雨水在空间中流动，与椴树花的微细气息结合，回应记忆与空间的连接，同时被难以理解的声音所阻碍。",
             "portions": [
               {
                 "ingredient": {
@@ -1178,7 +1346,7 @@
                     "drizzle"
                   ]
                 },
-                "percentage": 64
+                "percentage": 51
               },
               {
                 "ingredient": {
@@ -1189,7 +1357,7 @@
                   "lightColorHex": "54316B",
                   "name": "黑加仑"
                 },
-                "percentage": 32
+                "percentage": 45
               },
               {
                 "ingredient": {
@@ -1203,18 +1371,81 @@
                 "percentage": 4
               }
             ],
-            "title": "记忆的氛围"
+            "title": "记忆与阻碍的交织"
           },
-          "index": 4,
-          "input": "盛放在这淡黄色碗中的我的记忆。盖子掀起的瞬间，氤氲而上的水汽，飘散在暖色灯光的小房间，居住在这里的我的记忆。酸酸的，在我的耳边说着我听不懂的泰语。",
-          "language": "zh-Hans",
-          "samplingAttempt": 0
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817745635.186094,
+            "formula": {
+              "id": "A6DE5B17-6091-402A-88E3-5B03A258BBB8",
+              "interpretation": "黑加仑与雨水在空间中流动，与椴树花的微细气息结合，回应记忆与空间的连接，同时被难以理解的声音所阻碍。",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "65A2C7",
+                    "englishName": "Rain",
+                    "family": "material",
+                    "id": "rain",
+                    "lightColorHex": "79B8DF",
+                    "name": "雨水",
+                    "selectionKeywords": [
+                      "雨",
+                      "雨水",
+                      "rain",
+                      "drizzle"
+                    ]
+                  },
+                  "percentage": 51
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "4A2860",
+                    "englishName": "Blackcurrant",
+                    "family": "fruit",
+                    "id": "7019275bf53483f2",
+                    "lightColorHex": "54316B",
+                    "name": "黑加仑"
+                  },
+                  "percentage": 45
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "AFB86D",
+                    "englishName": "Linden blossom",
+                    "family": "floral",
+                    "id": "linden-blossom",
+                    "lightColorHex": "D8DE8F",
+                    "name": "椴树花"
+                  },
+                  "percentage": 4
+                }
+              ],
+              "title": "记忆与阻碍的交织"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "zh-Hans",
+            "seed": 14261819978822909483,
+            "text": "盛放在这淡黄色碗中的我的记忆。盖子掀起的瞬间，氤氲而上的水汽，飘散在暖色灯光的小房间，居住在这里的我的记忆。酸酸的，在我的耳边说着我听不懂的泰语。"
+          }
         },
         "en": {
+          "language": "en",
+          "input": "My memories, held in this pale yellow bowl. The moment the lid is lifted, steam rises and drifts through the small, warmly lit room—the memories of my life here. Tangy, they whisper in my ear in Thai, in words I cannot understand.",
           "formula": {
-            "id": "DE6D0CBD-EBC0-46FE-B869-31552D8A8DE1",
-            "interpretation": "Amber grounds the recollection, while Tarragon sharpens the fragment, and Matcha lends warmth to the historical container beneath a soft glow.",
+            "id": "3F8B610E-94B6-4974-A240-25CC2955FBA5",
+            "interpretation": "Coconut and Ink intertwine with Amber to shape the tension of cultural echo and emotional residue, while the interplay suggests a quiet persistence in atmospheric memory.",
             "portions": [
+              {
+                "ingredient": {
+                  "darkColorHex": "213045",
+                  "englishName": "Ink",
+                  "family": "material",
+                  "id": "b728b7e775f708fa",
+                  "lightColorHex": "29394F",
+                  "name": "墨水"
+                },
+                "percentage": 46
+              },
               {
                 "ingredient": {
                   "darkColorHex": "A56723",
@@ -1224,104 +1455,129 @@
                   "lightColorHex": "C7802F",
                   "name": "琥珀"
                 },
-                "percentage": 42
+                "percentage": 30
               },
               {
                 "ingredient": {
-                  "darkColorHex": "7DA143",
-                  "englishName": "Matcha",
-                  "family": "drink",
-                  "id": "matcha",
-                  "lightColorHex": "93BD50",
-                  "name": "抹茶",
-                  "selectionKeywords": [
-                    "抹茶",
-                    "matcha"
-                  ]
+                  "darkColorHex": "D5CEBD",
+                  "englishName": "Coconut",
+                  "family": "fruit",
+                  "id": "23ebce72c4424e81",
+                  "lightColorHex": "F9F1DE",
+                  "name": "椰子"
                 },
-                "percentage": 31
-              },
-              {
-                "ingredient": {
-                  "darkColorHex": "698044",
-                  "englishName": "Tarragon",
-                  "family": "green",
-                  "id": "tarragon",
-                  "lightColorHex": "7C9751",
-                  "name": "龙蒿",
-                  "selectionKeywords": [
-                    "龙蒿",
-                    "茴香",
-                    "tarragon",
-                    "anise"
-                  ]
-                },
-                "percentage": 27
+                "percentage": 24
               }
             ],
-            "title": "Reflections of Memory"
+            "title": "Lingering Echo"
           },
-          "index": 4,
-          "input": "My memories, held in this pale yellow bowl. The moment the lid is lifted, steam rises and drifts through the small, warmly lit room—the memories of my life here. Tangy, they whisper in my ear in Thai, in words I cannot understand.",
-          "language": "en",
-          "samplingAttempt": 0
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817745908.897157,
+            "formula": {
+              "id": "3F8B610E-94B6-4974-A240-25CC2955FBA5",
+              "interpretation": "Coconut and Ink intertwine with Amber to shape the tension of cultural echo and emotional residue, while the interplay suggests a quiet persistence in atmospheric memory.",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "213045",
+                    "englishName": "Ink",
+                    "family": "material",
+                    "id": "b728b7e775f708fa",
+                    "lightColorHex": "29394F",
+                    "name": "墨水"
+                  },
+                  "percentage": 46
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "A56723",
+                    "englishName": "Amber",
+                    "family": "resin",
+                    "id": "amber",
+                    "lightColorHex": "C7802F",
+                    "name": "琥珀"
+                  },
+                  "percentage": 30
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "D5CEBD",
+                    "englishName": "Coconut",
+                    "family": "fruit",
+                    "id": "23ebce72c4424e81",
+                    "lightColorHex": "F9F1DE",
+                    "name": "椰子"
+                  },
+                  "percentage": 24
+                }
+              ],
+              "title": "Lingering Echo"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "en",
+            "seed": 3972225680239854608,
+            "text": "My memories, held in this pale yellow bowl. The moment the lid is lifted, steam rises and drifts through the small, warmly lit room—the memories of my life here. Tangy, they whisper in my ear in Thai, in words I cannot understand."
+          }
         }
       },
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
             "file": "assets/examples/05.jpg",
-            "sha256": "21c0a7309cf8bd0d0302bacbb4054cb7f942b1d64966cd9070a3d748122fd0f3",
-            "sourceSha256": "159b95e22ca7a9872e24101b3f8fe90c60fdf9e56e7b4b7a3cc1e1996715563d"
+            "sha256": "47e12863fee06e1fc7996897a078346954d2d7912043944efd95cde05050aea0",
+            "sourceSha256": "6be0e8efc878a37bada10951369fd86f794a5d896d7379e8cbaad970faec91bc"
           },
           "light": {
             "file": "assets/examples/05-light.jpg",
-            "sha256": "beba94653465a5d2af914b74b5150aec5ce30754170c4941dc2e0190367a87f0",
-            "sourceSha256": "04b6f8e42d5ce725c494bad4003491d88fd240dd6eb2ac9f29f392906b10e7f2"
+            "sha256": "e047c3a6057884ce5331de5dbf6ec6662d2cce5fcbdb7b91721b7515a3876ebc",
+            "sourceSha256": "b591dbbf60790430e550cbfd6ecfad47ae21cfe3010b92026b219a7970834c63"
           }
         },
         "zh-Hans": {
           "dark": {
             "file": "assets/examples/05-zh-Hans.jpg",
-            "sha256": "9b32eab2d052fe2859d55067d2266ba6c0b404f0b1b65cb562c32d932dad2f47",
-            "sourceSha256": "b0c637a456160b609b08e5de573b92af8472f2868c3be89f4fd644014cc295ac"
+            "sha256": "b00cac3904805c324309d2fee8c39aef3a0687acf9d9e37fad099b61265a2c5e",
+            "sourceSha256": "a4980e30e282ee519f0beacb2c83e9836faa2aa5bbdd62561fa996c670b434b0"
           },
           "light": {
             "file": "assets/examples/05-zh-Hans-light.jpg",
-            "sha256": "13f88a9dcbfb50d4ed84b570ffe482385795bc36801e43c0c27e52ce365dad5a",
-            "sourceSha256": "f1bbbb26c1edaafec7c88cfff3d4114269919daa82ce8b7ed8f7f0c47f5aa75e"
+            "sha256": "ffbbe7360e1ad44aa57132b4a456618daef9d275fc759c5eda0c69aa798bc674",
+            "sourceSha256": "0fc4d7cb36348e23fc8387f5250904ee4414d55000fec9cf4289e6e56688b187"
           }
         },
         "en": {
           "dark": {
             "file": "assets/examples/05-en.jpg",
-            "sha256": "7be4e8e623c1cfe4c6e48c9d229c600c34f837e12dc267cbba9c500d8e456ef7",
-            "sourceSha256": "82a52b6cb5173195179622e0572f47fafe7122307ce31ed59429c5e21bf8f0f0"
+            "sha256": "0a781493010640c0c34f8dfaabba25d5ab8e2a0830ebc663a516126670cb1ba1",
+            "sourceSha256": "e9389c6162250d2b9137cc07c9d6cdc21d6689b84d588615b5385d10365a5176"
           },
           "light": {
             "file": "assets/examples/05-en-light.jpg",
-            "sha256": "1bd1072f76e6324f42e099292d2466717a900926b0818bed8dfff8a5711cdf68",
-            "sourceSha256": "c52b91a4f2e7101772b01a05749a7dcd2c63e43ec09a4d388a7d0ab46a97b6b9"
+            "sha256": "269bc717d92df656cb4114639017d94fa87a792b37ba9ca18ecdac2f1104128c",
+            "sourceSha256": "89b9197891dc90a5b84e04463990d7da7e45b28d211893ece29fb2b27a61ae32"
           }
         }
-      }
+      },
+      "source": "Fresh independent zh-Hans, zh-Hant and en Apple Intelligence runs on the paired iPhone on 2026-11-30; native 319 × 462 light/dark artwork. Chinese ellipsis typography is normalized for display.",
+      "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa"
     }
   ],
   "generationSources": {
-    "Fragrance.swift": "f7772ac56f3f03b4a791e5f0310730d90e2d60d232660f08f8afe2592c387193",
-    "Localization.swift": "b60f235c173a6fd2c580b632b62f4585e3f46032004bd99b84041efa56dc00f2",
-    "AppleScentModel.swift": "6b6140cf40856f3c15f30b0a0ea56a04fe656adffbea283ba3abf0c3eaa5d421",
-    "ScentComposition.swift": "27acf46660e2139c92e7de13c6be01c3a89201985898a27bd0130c9d5862681a",
-    "ModelPrompts.swift": "3d13b33dc66e5705dfdc75536eb5d8052d244bbf62fa39f5705f94d0d42daa4b",
-    "PerfumeAging.swift": "739b725ffab83bb3dd5b2fe977d93e52391a1c2febc1a61c17461a24d54fb53b"
+    "Fragrance.swift": "618dacf2f132ece1ac6c4edf32655d10bb59e26b66de5e1b47e1d27f593810f3",
+    "AppleScentModel.swift": "d3d055035078c84be338c342e577b2a50893a72e07af1203febcd7faa72c9e9a",
+    "ScentComposition.swift": "c2440a6d42964acef502502ba69bf39616c9458defbcae00014aaf1f41748405",
+    "ModelPrompts.swift": "c60c33b117e62b860bcbfdb66224b780a7fef6ab3ad44fc813b35ec6cf8c2099",
+    "PerfumeAging.swift": "739b725ffab83bb3dd5b2fe977d93e52391a1c2febc1a61c17461a24d54fb53b",
+    "Localization.swift": "b60f235c173a6fd2c580b632b62f4585e3f46032004bd99b84041efa56dc00f2"
   },
   "localizationSource": {
     "file": "Shared/Localizable.xcstrings",
-    "sha256": "971f27fda6eb36d71a597832348dc9f3e58da85cc03d967cd5a46de26df48469"
+    "sha256": "c244bf1842302974ec92bd37aabd5d69e18228fa6a788214bd47ba3d47728db7"
   },
   "rendererSources": {
     "ScentArtworkModel.swift": "34595386f68d42273e90a166c820f8a97488cca4f181b697509faffe70444162",
-    "ScentArtworkRenderer.swift": "f84a49174493f4f624233729914a3827edd3dba2103ebfe4c6608fa153be0dc2"
-  },
-  "retainedExamplesGenerationVersion": "neutral-scent-roles-v12-source-coverage-kusa"
+    "ScentArtworkRenderer.swift": "f84a49174493f4f624233729914a3827edd3dba2103ebfe4c6608fa153be0dc2",
+    "ScentArtwork.metal": "f83ff6936f4066be29c311a000ff14766926878fa1a501ec938d50fb6b044213"
+  }
 }

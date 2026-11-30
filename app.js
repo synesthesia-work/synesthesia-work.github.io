@@ -13,7 +13,8 @@ const translations = {
     "green": "绿叶与草本",
     "resin": "树脂与香脂",
     "gourmand": "美食",
-    "citrus": "柑橘"
+    "citrus": "柑橘",
+    "whiteFloral": "白花"
   },
   "zh-Hant": {
     "welcome": "Synesthesia 會嗅嗅你的文字，將其放入香水瓶中，讓它們交織成藝術。",
@@ -29,7 +30,8 @@ const translations = {
     "green": "綠葉與草本",
     "resin": "樹脂與香脂",
     "gourmand": "美食",
-    "citrus": "柑橘"
+    "citrus": "柑橘",
+    "whiteFloral": "白花"
   },
   "en": {
     "welcome": "Synesthesia takes a sniff of your words and puts them in a perfume bottle, weaving them into art.",
@@ -45,7 +47,8 @@ const translations = {
     "green": "Greens & Herbs",
     "resin": "Resins & Balsams",
     "gourmand": "Gourmand",
-    "citrus": "Citrus"
+    "citrus": "Citrus",
+    "whiteFloral": "White Floral"
   }
 };
 

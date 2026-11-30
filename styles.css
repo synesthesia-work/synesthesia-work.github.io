@@ -44,13 +44,13 @@ main > header > p:not(#availability) { margin: var(--section-gap) auto 0; line-h
 [data-i18n="welcome"] > span { display: inline-block; white-space: nowrap; }
 #examples {
   --artwork: radial-gradient(ellipse at 20% 15%, var(--scent-1), transparent 75%), linear-gradient(140deg, var(--scent-2), var(--scent-3));
-  --scent-1-light: color(display-p3 0.96304805 0.94971316 0.88084945); --scent-1-dark: color(display-p3 0.82226892 0.81232620 0.75152698);
-  --scent-2-light: color(display-p3 0.94619997 0.85651905 0.57720167); --scent-2-dark: color(display-p3 0.80926463 0.73079512 0.48899877);
-  --scent-3-light: color(display-p3 0.94619997 0.85651905 0.57720167); --scent-3-dark: color(display-p3 0.80926463 0.73079512 0.48899877);
-  --scent-4-light: color(display-p3 0.94619997 0.85651905 0.57720167); --scent-4-dark: color(display-p3 0.80926463 0.73079512 0.48899877);
+  --scent-1-light: color(display-p3 0.86332019 0.79342684 0.62667664); --scent-1-dark: color(display-p3 0.73713474 0.67573003 0.53643606);
+  --scent-2-light: color(display-p3 0.76836458 0.49917158 0.15784188); --scent-2-dark: color(display-p3 0.63659592 0.40129734 0.11392870);
+  --scent-3-light: color(display-p3 0.35453347 0.58018209 0.23568680); --scent-3-dark: color(display-p3 0.29850587 0.49340036 0.19751408);
+  --scent-4-light: color(display-p3 0.35453347 0.58018209 0.23568680); --scent-4-dark: color(display-p3 0.29850587 0.49340036 0.19751408);
   --scent-1: var(--scent-1-dark); --scent-2: var(--scent-2-dark);
   --scent-3: var(--scent-3-dark); --scent-4: var(--scent-4-dark);
-  --glow-stops: color-mix(in srgb, var(--scent-2) 51%, var(--scent-1)), var(--scent-1) 7.65% 43.35%, var(--scent-2) 58.35% 92.65%, color-mix(in srgb, var(--scent-2) 51%, var(--scent-1));
+  --glow-stops: color-mix(in srgb, var(--scent-3) 52.2388%, var(--scent-1)), var(--scent-1) 5.25% 29.75%, var(--scent-2) 39.95% 63.05%, var(--scent-3) 72.8% 95.2%, color-mix(in srgb, var(--scent-3) 52.2388%, var(--scent-1));
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; align-items: center; max-width: var(--content-width); margin-inline: auto;
 }
 #bottle-stage { --bottle-size: 29.5rem; grid-column: 1; grid-row: 1; height: 31.5rem; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; min-width: 0; touch-action: pan-y; }

@@ -1,4 +1,4 @@
-// Original iPhone results; each language uses its own formula and compressed native artwork.
+// Real iPhone results; each language uses its own formula and compressed native artwork.
 const scentNotes = {
   "Yuzu": {
     "id": "yuzu",
@@ -429,70 +429,18 @@ const scentNotes = {
     "lightP3": "color(display-p3 0.49996447 0.59507520 0.30838268)",
     "darkP3": "color(display-p3 0.42343447 0.50446467 0.25869905)"
   },
-  "Mineral": {
-    "id": "mineral",
+  "Earth": {
+    "id": "earth",
     "names": {
-      "zh-Hans": "矿物",
-      "zh-Hant": "礦物",
-      "en": "Mineral"
+      "zh-Hans": "土壤",
+      "zh-Hant": "土壤",
+      "en": "Earth"
     },
-    "light": "#7C9CA0",
-    "dark": "#698588",
+    "light": "#61442E",
+    "dark": "#573B26",
     "family": "material",
-    "lightP3": "color(display-p3 0.50296905 0.61051331 0.62850347)",
-    "darkP3": "color(display-p3 0.42719277 0.52028141 0.53388302)"
-  },
-  "Violet leaf": {
-    "id": "878ca338e9daf5d2",
-    "names": {
-      "zh-Hans": "紫罗兰叶",
-      "zh-Hant": "紫羅蘭葉",
-      "en": "Violet leaf"
-    },
-    "light": "#5EB758",
-    "dark": "#4F9C4A",
-    "family": "green",
-    "lightP3": "color(display-p3 0.41994616 0.72227788 0.33706061)",
-    "darkP3": "color(display-p3 0.35426053 0.61576345 0.28326952)"
-  },
-  "Flint": {
-    "id": "flint",
-    "names": {
-      "zh-Hans": "火石",
-      "zh-Hant": "火石",
-      "en": "Flint"
-    },
-    "light": "#5F7587",
-    "dark": "#506372",
-    "family": "material",
-    "lightP3": "color(display-p3 0.38270225 0.45717800 0.53106108)",
-    "darkP3": "color(display-p3 0.32328386 0.38674933 0.44753074)"
-  },
-  "Bakula flower": {
-    "id": "bakula-flower",
-    "names": {
-      "zh-Hans": "香榄花",
-      "zh-Hant": "香欖花",
-      "en": "Bakula flower"
-    },
-    "light": "#F2DA97",
-    "dark": "#CFBA80",
-    "family": "floral",
-    "lightP3": "color(display-p3 0.94619997 0.85651905 0.57720167)",
-    "darkP3": "color(display-p3 0.80926463 0.73079512 0.48899877)"
-  },
-  "Burnt match": {
-    "id": "burnt-match",
-    "names": {
-      "zh-Hans": "火柴烬",
-      "zh-Hant": "火柴燼",
-      "en": "Burnt match"
-    },
-    "light": "#63372D",
-    "dark": "#582E25",
-    "family": "material",
-    "lightP3": "color(display-p3 0.37995956 0.21351895 0.16913115)",
-    "darkP3": "color(display-p3 0.33739092 0.17814560 0.13812415)"
+    "lightP3": "color(display-p3 0.37338374 0.26675023 0.17556093)",
+    "darkP3": "color(display-p3 0.33430367 0.23147671 0.14479543)"
   }
 };
 
@@ -573,81 +521,77 @@ const examples = [
     }
   },
   {
-    "id": "717C6FFF-F3F7-45B8-BF1E-4657A9927356",
+    "id": "8FCEC884-013F-4EFE-A256-06EC54A7C0B5",
     "copy": {
       "zh-Hant": {
-        "title": "秩序與韌性的交織",
-        "expression": "一顆沙裡看出一個世界，一朵野花裡一座天堂，把無限放在你的手掌上，永恆在一剎那裡收藏。",
-        "interpretation": "青草與松露的結合，呈現質地堅實的寧靜，松木的層次則強化了內外平衡的永恆意識。",
+        "title": "抗衡與前進的氣息",
+        "expression": "明天我們會跑得更快一點，兩手伸得更遠一點⋯⋯總有一天——於是我們繼續往前掙扎，像逆流中的扁舟，被浪頭不斷地後推入過去。",
+        "interpretation": "廣藿香與海水構成的阻力，與土壤與海水的動力交織，呈現出踏足挑戰與追逐的複雜氛圍。",
         "portions": [
           {
-            "note": "Truffle",
-            "percentage": 64
+            "note": "Patchouli",
+            "percentage": 51
           },
           {
-            "note": "Grass",
-            "percentage": 32
+            "note": "Sea water",
+            "percentage": 45
           },
           {
-            "note": "Pine",
+            "note": "Earth",
             "percentage": 4
           }
         ],
-        "source": "《天真的預示》",
-        "artwork": "assets/examples/02.jpg?v=2efe7f7796",
-        "lightArtwork": "assets/examples/02-light.jpg?v=9e34969787"
+        "source": "《大亨小傳》",
+        "artwork": "assets/examples/02.jpg?v=d6389d0949",
+        "lightArtwork": "assets/examples/02-light.jpg?v=96fe015641"
       },
       "zh-Hans": {
-        "title": "沉稳的永恒",
-        "expression": "一颗沙里看出一个世界，一朵野花里一座天堂，把无限放在你的手掌上，永恒在一刹那里收藏。",
-        "interpretation": "紫罗兰叶、广藿香、金属、矿物组合回应原文，以微观世界的宁静与原始力量的沉重，构建出一种纯净而坚韧的整体感。",
+        "title": "前进的阻力与持续的努力",
+        "expression": "明天我们会跑得更快一点，两手伸得更远一点……总有一天——于是我们继续往前挣扎，像逆流中的扁舟，被浪头不断地后推入过去。",
+        "interpretation": "广藿香与海水的组合回应原文中身体被浪头推动的反复挣扎，支撑持续的努力；土壤的加入则赋予奔跑带来的状态更坚实的基础。",
         "portions": [
           {
-            "note": "Mineral",
-            "percentage": 32
+            "note": "Sea water",
+            "percentage": 56
           },
           {
             "note": "Patchouli",
-            "percentage": 27
+            "percentage": 40
+          },
+          {
+            "note": "Earth",
+            "percentage": 4
+          }
+        ],
+        "source": "《大亨小传》",
+        "artwork": "assets/examples/02-zh-Hans.jpg?v=248b1bc839",
+        "lightArtwork": "assets/examples/02-zh-Hans-light.jpg?v=2787ab0b03"
+      },
+      "en": {
+        "title": "River's Passage",
+        "expression": "Tomorrow we will run faster, stretch out our arms farther…And then one fine morning—So we beat on, boats against the current, borne back ceaselessly into the past.",
+        "interpretation": "Ink traces the river's momentum, while Metal anchors the boats' structural drive, with Spikenard absorbing the past's weight and Sea water softening the liminal light.",
+        "portions": [
+          {
+            "note": "Ink",
+            "percentage": 34
+          },
+          {
+            "note": "Sea water",
+            "percentage": 26
+          },
+          {
+            "note": "Spikenard",
+            "percentage": 22
           },
           {
             "note": "Metal",
-            "percentage": 23
-          },
-          {
-            "note": "Violet leaf",
             "percentage": 18
           }
         ],
-        "source": "《天真的预示》",
-        "artwork": "assets/examples/02-zh-Hans.jpg?v=2f75595121",
-        "lightArtwork": "assets/examples/02-zh-Hans-light.jpg?v=5033619708"
-      },
-      "en": {
-        "title": "Ephemeral Foundations",
-        "expression": "To see a world in a grain of sand and a heaven in a wild flower, hold infinity in the palm of your hand and eternity in an hour.",
-        "interpretation": "Ink traces the fragile permanence of Bakula flower, while Burnt match and Flint echo the fleeting nature of eternity in an hour.",
-        "portions": [
-          {
-            "note": "Flint",
-            "percentage": 30
-          },
-          {
-            "note": "Bakula flower",
-            "percentage": 27
-          },
-          {
-            "note": "Ink",
-            "percentage": 23
-          },
-          {
-            "note": "Burnt match",
-            "percentage": 20
-          }
-        ],
-        "source": "Auguries of Innocence",
-        "artwork": "assets/examples/02-en.jpg?v=e168a540e6",
-        "lightArtwork": "assets/examples/02-en-light.jpg?v=cbbe5aadc3"
+        "source": "The Great Gatsby",
+        "artwork": "assets/examples/02-en.jpg?v=232fc28087",
+        "lightArtwork": "assets/examples/02-en-light.jpg?v=209d121ce7"
       }
     }
   },

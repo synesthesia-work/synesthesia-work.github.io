@@ -1,9 +1,9 @@
 {
   "source": "Synesthesia on the paired iPhone",
   "generatedOn": "2026-11-30",
-  "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
+  "generationVersion": "per-example",
   "artworkBasis": "JPEG compression of the original native PNG artwork at its unchanged 319 × 462 resolution. Original raster hashes are recorded per image. Quality 94, no chroma subsampling, progressive encoding, original ICC color profile retained.",
-  "textBasis": "Auguries of Innocence uses matching original zh-Hant, zh-Hans and en phone history records read on 2026-11-30. Other examples retain their 2026-11-29 sources.",
+  "textBasis": "The Great Gatsby was freshly generated for zh-Hans, zh-Hant and en on the paired iPhone using the current v13 flow on 2026-11-30. The other four examples retain their existing source records. Simplified Chinese uses …… and Traditional Chinese uses ⋯⋯.",
   "examples": [
     {
       "recordId": "A5FC4CE1-6239-42F4-AA6C-F958B4DF699B",
@@ -217,104 +217,256 @@
       }
     },
     {
-      "recordId": "717C6FFF-F3F7-45B8-BF1E-4657A9927356",
+      "recordId": "8FCEC884-013F-4EFE-A256-06EC54A7C0B5",
       "original": {
-        "seed": 18144694780093989674,
-        "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
         "catalogVersion": "reviewed-scent-families-v16-kusa",
-        "language": "zh-Hant",
-        "text": "一顆沙裡看出一個世界，一朵野花裡一座天堂，把無限放在你的手掌上，永恆在一剎那裡收藏。",
+        "date": 817744625.036292,
         "formula": {
+          "id": "8FCEC884-013F-4EFE-A256-06EC54A7C0B5",
+          "interpretation": "廣藿香與海水構成的阻力，與土壤與海水的動力交織，呈現出踏足挑戰與追逐的複雜氛圍。",
           "portions": [
             {
               "ingredient": {
-                "lightColorHex": "584136",
-                "id": "truffle",
-                "family": "gourmand",
-                "englishName": "Truffle",
-                "darkColorHex": "4E382D",
-                "selectionKeywords": [
-                  "菌",
-                  "松露",
-                  "幽暗",
-                  "truffle",
-                  "mushroom"
-                ],
-                "name": "松露"
-              },
-              "percentage": 64
-            },
-            {
-              "ingredient": {
-                "lightColorHex": "3FAE59",
-                "englishName": "Grass",
-                "id": "f6cc5b085b61387a",
-                "darkColorHex": "269745",
-                "name": "青草",
-                "family": "green"
-              },
-              "percentage": 32
-            },
-            {
-              "ingredient": {
-                "darkColorHex": "367555",
+                "darkColorHex": "68714F",
+                "englishName": "Patchouli",
                 "family": "wood",
-                "id": "pine",
-                "name": "松木",
-                "englishName": "Pine",
-                "lightColorHex": "3F805E"
+                "id": "a1f407b43ac8085b",
+                "lightColorHex": "7B855E",
+                "name": "广藿香"
+              },
+              "percentage": 51
+            },
+            {
+              "ingredient": {
+                "darkColorHex": "036E9D",
+                "englishName": "Sea water",
+                "family": "material",
+                "id": "sea-water",
+                "lightColorHex": "1D83B7",
+                "name": "海水",
+                "selectionKeywords": [
+                  "海",
+                  "潮汐",
+                  "海风",
+                  "sea",
+                  "ocean",
+                  "tide"
+                ]
+              },
+              "percentage": 45
+            },
+            {
+              "ingredient": {
+                "darkColorHex": "573B26",
+                "englishName": "Earth",
+                "family": "material",
+                "id": "earth",
+                "lightColorHex": "61442E",
+                "name": "土壤",
+                "selectionKeywords": [
+                  "泥土",
+                  "土壤",
+                  "潮湿的土地",
+                  "earth",
+                  "soil"
+                ]
               },
               "percentage": 4
             }
           ],
-          "title": "秩序與韌性的交織",
-          "id": "717C6FFF-F3F7-45B8-BF1E-4657A9927356",
-          "interpretation": "青草與松露的結合，呈現質地堅實的寧靜，松木的層次則強化了內外平衡的永恆意識。"
+          "title": "抗衡與前進的氣息"
         },
-        "date": 817721711.975663
+        "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+        "language": "zh-Hant",
+        "seed": 14934173227055456577,
+        "text": "明天我們會跑得更快一點，兩手伸得更遠一點⋯⋯總有一天——於是我們繼續往前掙扎，像逆流中的扁舟，被浪頭不斷地後推入過去。"
       },
       "generated": {
         "zh-Hans": {
-          "date": 817721777.029148,
           "language": "zh-Hans",
+          "input": "明天我们会跑得更快一点，两手伸得更远一点……总有一天——于是我们继续往前挣扎，像逆流中的扁舟，被浪头不断地后推入过去。",
           "formula": {
-            "title": "沉稳的永恒",
-            "id": "F43DAD5D-7E57-4D6E-823B-FD458CEB9B66",
-            "interpretation": "紫罗兰叶、广藿香、金属、矿物组合回应原文，以微观世界的宁静与原始力量的沉重，构建出一种纯净而坚韧的整体感。",
+            "id": "7E305643-C37D-4693-99F6-D61F60D25D7F",
+            "interpretation": "广藿香与海水的组合回应原文中身体被浪头推动的反复挣扎，支撑持续的努力；土壤的加入则赋予奔跑带来的状态更坚实的基础。",
             "portions": [
               {
-                "percentage": 32,
                 "ingredient": {
-                  "englishName": "Mineral",
-                  "selectionKeywords": [
-                    "矿",
-                    "岩石",
-                    "石壁",
-                    "mineral",
-                    "rock"
-                  ],
-                  "lightColorHex": "7C9CA0",
+                  "darkColorHex": "036E9D",
+                  "englishName": "Sea water",
                   "family": "material",
-                  "darkColorHex": "698588",
-                  "name": "矿物",
-                  "id": "mineral"
-                }
+                  "id": "sea-water",
+                  "lightColorHex": "1D83B7",
+                  "name": "海水",
+                  "selectionKeywords": [
+                    "海",
+                    "潮汐",
+                    "海风",
+                    "sea",
+                    "ocean",
+                    "tide"
+                  ]
+                },
+                "percentage": 56
               },
               {
-                "percentage": 27,
                 "ingredient": {
-                  "id": "a1f407b43ac8085b",
+                  "darkColorHex": "68714F",
                   "englishName": "Patchouli",
                   "family": "wood",
-                  "name": "广藿香",
+                  "id": "a1f407b43ac8085b",
                   "lightColorHex": "7B855E",
-                  "darkColorHex": "68714F"
-                }
+                  "name": "广藿香"
+                },
+                "percentage": 40
               },
               {
-                "percentage": 23,
                 "ingredient": {
+                  "darkColorHex": "573B26",
+                  "englishName": "Earth",
+                  "family": "material",
+                  "id": "earth",
+                  "lightColorHex": "61442E",
+                  "name": "土壤",
+                  "selectionKeywords": [
+                    "泥土",
+                    "土壤",
+                    "潮湿的土地",
+                    "earth",
+                    "soil"
+                  ]
+                },
+                "percentage": 4
+              }
+            ],
+            "title": "前进的阻力与持续的努力"
+          },
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817744611.745015,
+            "formula": {
+              "id": "7E305643-C37D-4693-99F6-D61F60D25D7F",
+              "interpretation": "广藿香与海水的组合回应原文中身体被浪头推动的反复挣扎，支撑持续的努力；土壤的加入则赋予奔跑带来的状态更坚实的基础。",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "036E9D",
+                    "englishName": "Sea water",
+                    "family": "material",
+                    "id": "sea-water",
+                    "lightColorHex": "1D83B7",
+                    "name": "海水",
+                    "selectionKeywords": [
+                      "海",
+                      "潮汐",
+                      "海风",
+                      "sea",
+                      "ocean",
+                      "tide"
+                    ]
+                  },
+                  "percentage": 56
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "68714F",
+                    "englishName": "Patchouli",
+                    "family": "wood",
+                    "id": "a1f407b43ac8085b",
+                    "lightColorHex": "7B855E",
+                    "name": "广藿香"
+                  },
+                  "percentage": 40
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "573B26",
+                    "englishName": "Earth",
+                    "family": "material",
+                    "id": "earth",
+                    "lightColorHex": "61442E",
+                    "name": "土壤",
+                    "selectionKeywords": [
+                      "泥土",
+                      "土壤",
+                      "潮湿的土地",
+                      "earth",
+                      "soil"
+                    ]
+                  },
+                  "percentage": 4
+                }
+              ],
+              "title": "前进的阻力与持续的努力"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "zh-Hans",
+            "seed": 3542525436148086471,
+            "text": "明天我们会跑得更快一点，两手伸得更远一点……总有一天——于是我们继续往前挣扎，像逆流中的扁舟，被浪头不断地后推入过去。"
+          }
+        },
+        "en": {
+          "language": "en",
+          "input": "Tomorrow we will run faster, stretch out our arms farther…And then one fine morning—So we beat on, boats against the current, borne back ceaselessly into the past.",
+          "formula": {
+            "id": "DD04378B-F409-421F-A5DB-814277434C9B",
+            "interpretation": "Ink traces the river's momentum, while Metal anchors the boats' structural drive, with Spikenard absorbing the past's weight and Sea water softening the liminal light.",
+            "portions": [
+              {
+                "ingredient": {
+                  "darkColorHex": "213045",
+                  "englishName": "Ink",
+                  "family": "material",
+                  "id": "b728b7e775f708fa",
+                  "lightColorHex": "29394F",
+                  "name": "墨水"
+                },
+                "percentage": 34
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "036E9D",
+                  "englishName": "Sea water",
+                  "family": "material",
+                  "id": "sea-water",
+                  "lightColorHex": "1D83B7",
+                  "name": "海水",
+                  "selectionKeywords": [
+                    "海",
+                    "潮汐",
+                    "海风",
+                    "sea",
+                    "ocean",
+                    "tide"
+                  ]
+                },
+                "percentage": 26
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "63503A",
+                  "englishName": "Spikenard",
+                  "family": "wood",
+                  "id": "spikenard",
+                  "lightColorHex": "755F46",
+                  "name": "甘松",
+                  "selectionKeywords": [
+                    "甘松",
+                    "根系",
+                    "土质",
+                    "spikenard",
+                    "roots"
+                  ]
+                },
+                "percentage": 22
+              },
+              {
+                "ingredient": {
+                  "darkColorHex": "727C84",
                   "englishName": "Metal",
+                  "family": "material",
+                  "id": "metal",
+                  "lightColorHex": "87929B",
+                  "name": "金属",
                   "selectionKeywords": [
                     "铁",
                     "钢",
@@ -322,146 +474,154 @@
                     "冷硬",
                     "metal",
                     "steel"
-                  ],
-                  "lightColorHex": "87929B",
-                  "family": "material",
-                  "darkColorHex": "727C84",
-                  "name": "金属",
-                  "id": "metal"
-                }
-              },
-              {
-                "percentage": 18,
-                "ingredient": {
-                  "id": "878ca338e9daf5d2",
-                  "englishName": "Violet leaf",
-                  "family": "green",
-                  "name": "紫罗兰叶",
-                  "lightColorHex": "5EB758",
-                  "darkColorHex": "4F9C4A"
-                }
-              }
-            ]
-          },
-          "seed": 5039779432686727236,
-          "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
-          "catalogVersion": "reviewed-scent-families-v16-kusa",
-          "index": 1,
-          "input": "一颗沙里看出一个世界，一朵野花里一座天堂，把无限放在你的手掌上，永恒在一刹那里收藏。"
-        },
-        "en": {
-          "formula": {
-            "portions": [
-              {
-                "percentage": 30,
-                "ingredient": {
-                  "family": "material",
-                  "name": "火石",
-                  "id": "flint",
-                  "lightColorHex": "5F7587",
-                  "darkColorHex": "506372",
-                  "selectionKeywords": [
-                    "火石",
-                    "石头",
-                    "燧石",
-                    "flint",
-                    "stone"
-                  ],
-                  "englishName": "Flint"
-                }
-              },
-              {
-                "percentage": 27,
-                "ingredient": {
-                  "family": "floral",
-                  "name": "香榄花",
-                  "lightColorHex": "F2DA97",
-                  "darkColorHex": "CFBA80",
-                  "englishName": "Bakula flower",
-                  "id": "bakula-flower"
-                }
-              },
-              {
-                "percentage": 23,
-                "ingredient": {
-                  "family": "material",
-                  "name": "墨水",
-                  "darkColorHex": "213045",
-                  "id": "b728b7e775f708fa",
-                  "lightColorHex": "29394F",
-                  "englishName": "Ink"
-                }
-              },
-              {
-                "percentage": 20,
-                "ingredient": {
-                  "family": "material",
-                  "name": "火柴烬",
-                  "id": "burnt-match",
-                  "lightColorHex": "63372D",
-                  "darkColorHex": "582E25",
-                  "selectionKeywords": [
-                    "火柴",
-                    "硫磺",
-                    "match",
-                    "sulfur"
-                  ],
-                  "englishName": "Burnt match"
-                }
+                  ]
+                },
+                "percentage": 18
               }
             ],
-            "id": "539F44CC-E29E-44AB-8FBC-768F4E462D7E",
-            "interpretation": "Ink traces the fragile permanence of Bakula flower, while Burnt match and Flint echo the fleeting nature of eternity in an hour.",
-            "title": "Ephemeral Foundations"
+            "title": "River's Passage"
           },
-          "date": 817721602.447549,
-          "seed": 5922579749601339808,
-          "catalogVersion": "reviewed-scent-families-v16-kusa",
-          "generationVersion": "neutral-scent-roles-v12-source-coverage-kusa",
-          "language": "en",
-          "index": 1,
-          "input": "To see a world in a grain of sand and a heaven in a wild flower, hold infinity in the palm of your hand and eternity in an hour."
+          "record": {
+            "catalogVersion": "reviewed-scent-families-v16-kusa",
+            "date": 817744639.51675,
+            "formula": {
+              "id": "DD04378B-F409-421F-A5DB-814277434C9B",
+              "interpretation": "Ink traces the river's momentum, while Metal anchors the boats' structural drive, with Spikenard absorbing the past's weight and Sea water softening the liminal light.",
+              "portions": [
+                {
+                  "ingredient": {
+                    "darkColorHex": "213045",
+                    "englishName": "Ink",
+                    "family": "material",
+                    "id": "b728b7e775f708fa",
+                    "lightColorHex": "29394F",
+                    "name": "墨水"
+                  },
+                  "percentage": 34
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "036E9D",
+                    "englishName": "Sea water",
+                    "family": "material",
+                    "id": "sea-water",
+                    "lightColorHex": "1D83B7",
+                    "name": "海水",
+                    "selectionKeywords": [
+                      "海",
+                      "潮汐",
+                      "海风",
+                      "sea",
+                      "ocean",
+                      "tide"
+                    ]
+                  },
+                  "percentage": 26
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "63503A",
+                    "englishName": "Spikenard",
+                    "family": "wood",
+                    "id": "spikenard",
+                    "lightColorHex": "755F46",
+                    "name": "甘松",
+                    "selectionKeywords": [
+                      "甘松",
+                      "根系",
+                      "土质",
+                      "spikenard",
+                      "roots"
+                    ]
+                  },
+                  "percentage": 22
+                },
+                {
+                  "ingredient": {
+                    "darkColorHex": "727C84",
+                    "englishName": "Metal",
+                    "family": "material",
+                    "id": "metal",
+                    "lightColorHex": "87929B",
+                    "name": "金属",
+                    "selectionKeywords": [
+                      "铁",
+                      "钢",
+                      "冰冷",
+                      "冷硬",
+                      "metal",
+                      "steel"
+                    ]
+                  },
+                  "percentage": 18
+                }
+              ],
+              "title": "River's Passage"
+            },
+            "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+            "language": "en",
+            "seed": 7206985190806572347,
+            "text": "Tomorrow we will run faster, stretch out our arms farther…And then one fine morning—So we beat on, boats against the current, borne back ceaselessly into the past."
+          }
         }
       },
       "localizedArtwork": {
         "zh-Hant": {
           "dark": {
             "file": "assets/examples/02.jpg",
-            "sha256": "2efe7f77964b8c38915ef85968045197bf502ff4015f946cae1ecadbfed14cec",
-            "sourceSha256": "d86455c65c9216b511df77a29de88f7dfe55f841a2ecb0dd16b3d720239558b6"
+            "sha256": "d6389d0949de6ec313a38c085ea94a428af39fd3c60d61d71006b6474a4fe679",
+            "sourceSha256": "604bd6f386f6ba07a8ba1edaf2365c955cd39f0172bfe35066e643d5c6d09b78"
           },
           "light": {
             "file": "assets/examples/02-light.jpg",
-            "sha256": "9e34969787f01259c8db450d0bfb5f8de219c9222f769c1dfda80451a3ac7c68",
-            "sourceSha256": "d3e986940021f3996647484f6611a4b2e5231ec185c41e7ee35d88f9b44e05d0"
+            "sha256": "96fe0156414f2303a41451849cc0de75d70abe1b6f27889509571cec03d63582",
+            "sourceSha256": "8bb8175b910efcce314195dad45b247b21a531475e193eb8262a68b65d7acce4"
           }
         },
         "zh-Hans": {
           "dark": {
             "file": "assets/examples/02-zh-Hans.jpg",
-            "sha256": "2f755951219027ea3f5d08939f83de83fb132308e00a5427e31c7a48d1a83ad2",
-            "sourceSha256": "d689ff410e0ddb6f0219932bbdc4be76ed9eb107e85a6ef95a3145d9029ecbdd"
+            "sha256": "248b1bc8396a0a594641a93d4444973334ae43d1f6750542f408492a9d764cfd",
+            "sourceSha256": "5c7322769d6261f5be54e3e95999a9c7ef3eeefa4ef3f3e7963245b3ad16beaf"
           },
           "light": {
             "file": "assets/examples/02-zh-Hans-light.jpg",
-            "sha256": "503361970830dc4193a3bcef2d89f88a4531f8c2ccd5dd1c9bfabbd34e935151",
-            "sourceSha256": "54f985579fe4865f48555bb8a83b6a298b826457bfe426a47b5c33a828ba4213"
+            "sha256": "2787ab0b0320a145dfb4e959207355ef0123e3d8016a9cce525e251b4e065181",
+            "sourceSha256": "d317fd13997b21ee3846fa750e36ff24b8edd5dc7f037bf08248498ce61628bb"
           }
         },
         "en": {
           "dark": {
             "file": "assets/examples/02-en.jpg",
-            "sha256": "e168a540e6cffffe73cce14f5affac90d646813041909099ecaf12c1585273e7",
-            "sourceSha256": "7fbbb9217d60ea3ab85ce0f83e928100ea7b967ed7c6e9226f5c6b9bcc4a8f3a"
+            "sha256": "232fc28087ed838428529a65da193318654a314fb01babe37439ffbe62898f1f",
+            "sourceSha256": "fdc34954729706721191f6c6bd322a06a913dc6becc46d69a8c15f8be7c5f546"
           },
           "light": {
             "file": "assets/examples/02-en-light.jpg",
-            "sha256": "cbbe5aadc3246320f49113931d907e50d94da9df9573c75e4fd6b13f508307dc",
-            "sourceSha256": "989ac4724ede591054845ea50a4d2ccd0fa085829d76c62d9b86ef28cbbb3ed9"
+            "sha256": "209d121ce7517e00dc8dd8037417c7c8da21437e42920fd58fa8233e3d1ab47b",
+            "sourceSha256": "4b2dd7748f30d49cbf4af6e0e104a4f327c28eaa6517522592ef4386fe44e7ad"
           }
         }
       },
-      "source": "Matching original zh-Hant, zh-Hans and en history records read over USB from the paired iPhone on 2026-11-30."
+      "source": "Fresh zh-Hans, zh-Hant and en Apple Intelligence runs on the paired iPhone on 2026-11-30; unedited model results and native 319 × 462 light/dark artwork.",
+      "generationVersion": "neutral-scent-roles-v13-grounded-clues-kusa",
+      "generationSources": {
+        "Fragrance.swift": "618dacf2f132ece1ac6c4edf32655d10bb59e26b66de5e1b47e1d27f593810f3",
+        "AppleScentModel.swift": "d3d055035078c84be338c342e577b2a50893a72e07af1203febcd7faa72c9e9a",
+        "ScentComposition.swift": "c2440a6d42964acef502502ba69bf39616c9458defbcae00014aaf1f41748405",
+        "ModelPrompts.swift": "c60c33b117e62b860bcbfdb66224b780a7fef6ab3ad44fc813b35ec6cf8c2099",
+        "PerfumeAging.swift": "739b725ffab83bb3dd5b2fe977d93e52391a1c2febc1a61c17461a24d54fb53b",
+        "Localization.swift": "b60f235c173a6fd2c580b632b62f4585e3f46032004bd99b84041efa56dc00f2"
+      },
+      "rendererSources": {
+        "ScentArtworkModel.swift": "34595386f68d42273e90a166c820f8a97488cca4f181b697509faffe70444162",
+        "ScentArtworkRenderer.swift": "f84a49174493f4f624233729914a3827edd3dba2103ebfe4c6608fa153be0dc2",
+        "ScentArtwork.metal": "f83ff6936f4066be29c311a000ff14766926878fa1a501ec938d50fb6b044213"
+      },
+      "localizationSource": {
+        "file": "Shared/Localizable.xcstrings",
+        "sha256": "c244bf1842302974ec92bd37aabd5d69e18228fa6a788214bd47ba3d47728db7"
+      }
     },
     {
       "recordId": "D4301EA5-031B-4459-8C19-B18305A32B1E",
@@ -1162,5 +1322,6 @@
   "rendererSources": {
     "ScentArtworkModel.swift": "34595386f68d42273e90a166c820f8a97488cca4f181b697509faffe70444162",
     "ScentArtworkRenderer.swift": "f84a49174493f4f624233729914a3827edd3dba2103ebfe4c6608fa153be0dc2"
-  }
+  },
+  "retainedExamplesGenerationVersion": "neutral-scent-roles-v12-source-coverage-kusa"
 }

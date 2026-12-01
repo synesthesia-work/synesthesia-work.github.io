@@ -44,10 +44,10 @@ main > header > p:not(#availability) { margin: var(--section-gap) auto 0; line-h
 [data-i18n="welcome"] > span { display: inline-block; white-space: nowrap; }
 #examples {
   --artwork: radial-gradient(ellipse at 20% 15%, var(--scent-1), transparent 75%), linear-gradient(140deg, var(--scent-2), var(--scent-3));
-  --scent-1-light: color(display-p3 0.86332019 0.79342684 0.62667664); --scent-1-dark: color(display-p3 0.73713474 0.67573003 0.53643606);
-  --scent-2-light: color(display-p3 0.76836458 0.49917158 0.15784188); --scent-2-dark: color(display-p3 0.63659592 0.40129734 0.11392870);
-  --scent-3-light: color(display-p3 0.35453347 0.58018209 0.23568680); --scent-3-dark: color(display-p3 0.29850587 0.49340036 0.19751408);
-  --scent-4-light: color(display-p3 0.35453347 0.58018209 0.23568680); --scent-4-dark: color(display-p3 0.29850587 0.49340036 0.19751408);
+  --scent-1-light: color(display-p3 0.35453347 0.58018209 0.23568680); --scent-1-dark: color(display-p3 0.29850587 0.49340036 0.19751408);
+  --scent-2-light: color(display-p3 0.86332019 0.79342684 0.62667664); --scent-2-dark: color(display-p3 0.73713474 0.67573003 0.53643606);
+  --scent-3-light: color(display-p3 0.76836458 0.49917158 0.15784188); --scent-3-dark: color(display-p3 0.63659592 0.40129734 0.11392870);
+  --scent-4-light: color(display-p3 0.76836458 0.49917158 0.15784188); --scent-4-dark: color(display-p3 0.63659592 0.40129734 0.11392870);
   --scent-1: var(--scent-1-dark); --scent-2: var(--scent-2-dark);
   --scent-3: var(--scent-3-dark); --scent-4: var(--scent-4-dark);
   --glow-stops: color-mix(in srgb, var(--scent-3) 52.2388%, var(--scent-1)), var(--scent-1) 5.25% 29.75%, var(--scent-2) 39.95% 63.05%, var(--scent-3) 72.8% 95.2%, color-mix(in srgb, var(--scent-3) 52.2388%, var(--scent-1));

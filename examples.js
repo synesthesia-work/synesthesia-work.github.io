@@ -1,4 +1,4 @@
-// Current v15 iPhone results for all five examples and all three languages, with matching native light/dark artwork.
+// Current v16 iPhone results for all five examples and all three languages, with matching native light/dark artwork.
 const scentNotes = {
   "Eucalyptus": {
     "id": "eucalyptus",
@@ -52,6 +52,19 @@ const scentNotes = {
     "lightP3": "color(display-p3 0.32338950 0.68699412 0.34293905)",
     "darkP3": "color(display-p3 0.24062769 0.59637050 0.26526227)"
   },
+  "Green pepper": {
+    "id": "green-pepper",
+    "names": {
+      "zh-Hans": "青椒",
+      "zh-Hant": "青椒",
+      "en": "Green pepper"
+    },
+    "light": "#51933E",
+    "dark": "#447D34",
+    "family": "fruit",
+    "lightP3": "color(display-p3 0.35453347 0.58018209 0.23568680)",
+    "darkP3": "color(display-p3 0.29850587 0.49340036 0.19751408)"
+  },
   "Parchment": {
     "id": "5a0956fce6f663f6",
     "names": {
@@ -77,19 +90,6 @@ const scentNotes = {
     "family": "resin",
     "lightP3": "color(display-p3 0.76836458 0.49917158 0.15784188)",
     "darkP3": "color(display-p3 0.63659592 0.40129734 0.11392870)"
-  },
-  "Green pepper": {
-    "id": "green-pepper",
-    "names": {
-      "zh-Hans": "青椒",
-      "zh-Hant": "青椒",
-      "en": "Green pepper"
-    },
-    "light": "#51933E",
-    "dark": "#447D34",
-    "family": "fruit",
-    "lightP3": "color(display-p3 0.35453347 0.58018209 0.23568680)",
-    "darkP3": "color(display-p3 0.29850587 0.49340036 0.19751408)"
   },
   "Patchouli": {
     "id": "a1f407b43ac8085b",
@@ -156,19 +156,6 @@ const scentNotes = {
     "lightP3": "color(display-p3 0.64859958 0.56566562 0.27993675)",
     "darkP3": "color(display-p3 0.55086151 0.47925451 0.23490120)"
   },
-  "Ambergris": {
-    "id": "60dd31fa343d17dd",
-    "names": {
-      "zh-Hans": "龙涎香",
-      "zh-Hant": "龍涎香",
-      "en": "Ambergris"
-    },
-    "light": "#B4B2A0",
-    "dark": "#999788",
-    "family": "animal",
-    "lightP3": "color(display-p3 0.70531208 0.69859349 0.62976550)",
-    "darkP3": "color(display-p3 0.59924877 0.59261117 0.53578755)"
-  },
   "Whiskey": {
     "id": "c60aac4fce685ecd",
     "names": {
@@ -181,6 +168,19 @@ const scentNotes = {
     "family": "drink",
     "lightP3": "color(display-p3 0.73584006 0.52811051 0.19401632)",
     "darkP3": "color(display-p3 0.62720520 0.44588289 0.15762727)"
+  },
+  "Ambergris": {
+    "id": "60dd31fa343d17dd",
+    "names": {
+      "zh-Hans": "龙涎香",
+      "zh-Hant": "龍涎香",
+      "en": "Ambergris"
+    },
+    "light": "#B4B2A0",
+    "dark": "#999788",
+    "family": "animal",
+    "lightP3": "color(display-p3 0.70531208 0.69859349 0.62976550)",
+    "darkP3": "color(display-p3 0.59924877 0.59261117 0.53578755)"
   },
   "Ink": {
     "id": "b728b7e775f708fa",
@@ -286,19 +286,6 @@ const scentNotes = {
     "lightP3": "color(display-p3 0.39425760 0.49291898 0.70177190)",
     "darkP3": "color(display-p3 0.31929876 0.41042864 0.61102166)"
   },
-  "Tonic water": {
-    "id": "570a730a063b82ef",
-    "names": {
-      "zh-Hans": "汤力水",
-      "zh-Hant": "通寧水",
-      "en": "Tonic water"
-    },
-    "light": "#DEEBEA",
-    "dark": "#BDC9C8",
-    "family": "drink",
-    "lightP3": "color(display-p3 0.87871049 0.92040378 0.91751256)",
-    "darkP3": "color(display-p3 0.74874826 0.78714255 0.78419125)"
-  },
   "Blackcurrant": {
     "id": "7019275bf53483f2",
     "names": {
@@ -312,18 +299,18 @@ const scentNotes = {
     "lightP3": "color(display-p3 0.31848717 0.18109664 0.43169427)",
     "darkP3": "color(display-p3 0.27985030 0.14526798 0.38821527)"
   },
-  "Guaiac Wood": {
-    "id": "146902cc262d0a00",
+  "Tonic water": {
+    "id": "570a730a063b82ef",
     "names": {
-      "zh-Hans": "愈创木",
-      "zh-Hant": "愈創木",
-      "en": "Guaiac Wood"
+      "zh-Hans": "汤力水",
+      "zh-Hant": "通寧水",
+      "en": "Tonic water"
     },
-    "light": "#915444",
-    "dark": "#7B4639",
-    "family": "wood",
-    "lightP3": "color(display-p3 0.55716566 0.32649500 0.25610810)",
-    "darkP3": "color(display-p3 0.47239482 0.27193470 0.21451531)"
+    "light": "#DEEBEA",
+    "dark": "#BDC9C8",
+    "family": "drink",
+    "lightP3": "color(display-p3 0.87871049 0.92040378 0.91751256)",
+    "darkP3": "color(display-p3 0.74874826 0.78714255 0.78419125)"
   },
   "Freesia": {
     "id": "7edb41f85be4ccad",
@@ -351,18 +338,18 @@ const scentNotes = {
     "lightP3": "color(display-p3 0.85353652 0.87357692 0.54711000)",
     "darkP3": "color(display-p3 0.69343674 0.72429400 0.41522714)"
   },
-  "Champagne": {
-    "id": "7b5105d80367eca4",
+  "Guaiac Wood": {
+    "id": "146902cc262d0a00",
     "names": {
-      "zh-Hans": "香槟",
-      "zh-Hant": "香檳",
-      "en": "Champagne"
+      "zh-Hans": "愈创木",
+      "zh-Hant": "愈創木",
+      "en": "Guaiac Wood"
     },
-    "light": "#F1DEA1",
-    "dark": "#CEBD89",
-    "family": "drink",
-    "lightP3": "color(display-p3 0.94331344 0.87235790 0.61782871)",
-    "darkP3": "color(display-p3 0.80610825 0.74266290 0.52561051)"
+    "light": "#915444",
+    "dark": "#7B4639",
+    "family": "wood",
+    "lightP3": "color(display-p3 0.55716566 0.32649500 0.25610810)",
+    "darkP3": "color(display-p3 0.47239482 0.27193470 0.21451531)"
   },
   "Matcha": {
     "id": "matcha",
@@ -376,12 +363,25 @@ const scentNotes = {
     "family": "drink",
     "lightP3": "color(display-p3 0.59825999 0.74503664 0.30091126)",
     "darkP3": "color(display-p3 0.50888425 0.63469496 0.25167531)"
+  },
+  "Champagne": {
+    "id": "7b5105d80367eca4",
+    "names": {
+      "zh-Hans": "香槟",
+      "zh-Hant": "香檳",
+      "en": "Champagne"
+    },
+    "light": "#F1DEA1",
+    "dark": "#CEBD89",
+    "family": "drink",
+    "lightP3": "color(display-p3 0.94331344 0.87235790 0.61782871)",
+    "darkP3": "color(display-p3 0.80610825 0.74266290 0.52561051)"
   }
 };
 
 const examples = [
   {
-    "id": "9898E0E2-3078-4083-9625-1488478E8FC8",
+    "id": "BD859A19-F7C1-4413-973A-41BA2F94CE27",
     "copy": {
       "zh-Hant": {
         "title": "溫暖的記憶",
@@ -390,16 +390,16 @@ const examples = [
         "portions": [
           {
             "note": "Eucalyptus",
-            "percentage": 51
+            "percentage": 53
           },
           {
             "note": "Ambrette",
-            "percentage": 49
+            "percentage": 47
           }
         ],
         "source": "《阿麗思漫遊奇境記》",
-        "artwork": "assets/examples/01.jpg?v=9e2ab339d1",
-        "lightArtwork": "assets/examples/01-light.jpg?v=f8cbbac7f4"
+        "artwork": "assets/examples/01.jpg?v=c3a0296089",
+        "lightArtwork": "assets/examples/01-light.jpg?v=3427aca81e"
       },
       "zh-Hans": {
         "title": "回忆与夏日的芬芳",
@@ -408,16 +408,16 @@ const examples = [
         "portions": [
           {
             "note": "Geranium",
-            "percentage": 53
+            "percentage": 57
           },
           {
             "note": "Grass",
-            "percentage": 47
+            "percentage": 43
           }
         ],
         "source": "《阿丽思漫游奇境记》",
-        "artwork": "assets/examples/01-zh-Hans.jpg?v=8f5cbbc169",
-        "lightArtwork": "assets/examples/01-zh-Hans-light.jpg?v=5fda832d15"
+        "artwork": "assets/examples/01-zh-Hans.jpg?v=8a3ee7eec8",
+        "lightArtwork": "assets/examples/01-zh-Hans-light.jpg?v=c54bb3fa8d"
       },
       "en": {
         "title": "Sunlit Childhood",
@@ -425,26 +425,26 @@ const examples = [
         "interpretation": "Parchment cradles the warmth of sunlit afternoons, while Amber weaves gentle contrast through quiet moments, and Green pepper grounds the memory of open play in soft nostalgia.",
         "portions": [
           {
-            "note": "Parchment",
+            "note": "Green pepper",
             "percentage": 35
           },
           {
-            "note": "Amber",
+            "note": "Parchment",
             "percentage": 33
           },
           {
-            "note": "Green pepper",
+            "note": "Amber",
             "percentage": 32
           }
         ],
         "source": "Alice’s Adventures in Wonderland",
-        "artwork": "assets/examples/01-en.jpg?v=4c84b94ac5",
-        "lightArtwork": "assets/examples/01-en-light.jpg?v=9693563654"
+        "artwork": "assets/examples/01-en.jpg?v=4dbe215108",
+        "lightArtwork": "assets/examples/01-en-light.jpg?v=1557279b08"
       }
     }
   },
   {
-    "id": "EAF06CCC-CC40-4FF6-9FD0-3549DE9AC610",
+    "id": "B6CF6945-6BA1-4CD7-A44D-D43D995CF75C",
     "copy": {
       "zh-Hant": {
         "title": "推進與掙扎的香氣",
@@ -453,16 +453,16 @@ const examples = [
         "portions": [
           {
             "note": "Patchouli",
-            "percentage": 50
+            "percentage": 56
           },
           {
             "note": "Sea water",
-            "percentage": 50
+            "percentage": 44
           }
         ],
         "source": "《大亨小傳》",
-        "artwork": "assets/examples/02.jpg?v=e388442012",
-        "lightArtwork": "assets/examples/02-light.jpg?v=e650bbb260"
+        "artwork": "assets/examples/02.jpg?v=85963c88af",
+        "lightArtwork": "assets/examples/02-light.jpg?v=c64f2bd368"
       },
       "zh-Hans": {
         "title": "阻力与加速",
@@ -471,16 +471,16 @@ const examples = [
         "portions": [
           {
             "note": "Rubber",
-            "percentage": 50
+            "percentage": 55
           },
           {
             "note": "Sea water",
-            "percentage": 50
+            "percentage": 45
           }
         ],
         "source": "《大亨小传》",
-        "artwork": "assets/examples/02-zh-Hans.jpg?v=ff77941757",
-        "lightArtwork": "assets/examples/02-zh-Hans-light.jpg?v=9cf14bd7e7"
+        "artwork": "assets/examples/02-zh-Hans.jpg?v=e51da91d01",
+        "lightArtwork": "assets/examples/02-zh-Hans-light.jpg?v=a0da0d0e50"
       },
       "en": {
         "title": "Dynamic Passage",
@@ -489,7 +489,7 @@ const examples = [
         "portions": [
           {
             "note": "Carrot",
-            "percentage": 34
+            "percentage": 35
           },
           {
             "note": "Oak",
@@ -497,17 +497,17 @@ const examples = [
           },
           {
             "note": "Sea water",
-            "percentage": 33
+            "percentage": 32
           }
         ],
         "source": "The Great Gatsby",
-        "artwork": "assets/examples/02-en.jpg?v=8e6f3492dd",
-        "lightArtwork": "assets/examples/02-en-light.jpg?v=4a0dc3f855"
+        "artwork": "assets/examples/02-en.jpg?v=6498ce4fae",
+        "lightArtwork": "assets/examples/02-en-light.jpg?v=19916424bd"
       }
     }
   },
   {
-    "id": "4C56BAC6-0F93-4A94-B43E-3CA47FF38EED",
+    "id": "5460BF69-C0DC-4C8E-A13F-ADBD82758B1B",
     "copy": {
       "zh-Hant": {
         "title": "夜晚的想像與儀式",
@@ -516,24 +516,24 @@ const examples = [
         "portions": [
           {
             "note": "Parchment",
-            "percentage": 25
-          },
-          {
-            "note": "Ambergris",
-            "percentage": 25
+            "percentage": 32
           },
           {
             "note": "Whiskey",
-            "percentage": 25
+            "percentage": 28
           },
           {
             "note": "Eucalyptus",
-            "percentage": 25
+            "percentage": 24
+          },
+          {
+            "note": "Ambergris",
+            "percentage": 16
           }
         ],
         "source": "《波蘭來客》",
-        "artwork": "assets/examples/03.jpg?v=d5aa3d0dd3",
-        "lightArtwork": "assets/examples/03-light.jpg?v=ce6e47bd6c"
+        "artwork": "assets/examples/03.jpg?v=641db6ce61",
+        "lightArtwork": "assets/examples/03-light.jpg?v=b5d4fde57b"
       },
       "zh-Hans": {
         "title": "梦境的沉重",
@@ -564,29 +564,29 @@ const examples = [
         "portions": [
           {
             "note": "Parchment",
-            "percentage": 25
+            "percentage": 27
           },
           {
             "note": "Ink",
-            "percentage": 25
+            "percentage": 26
           },
           {
             "note": "Flint",
-            "percentage": 25
+            "percentage": 24
           },
           {
             "note": "Sea water",
-            "percentage": 25
+            "percentage": 23
           }
         ],
         "source": "Visitor from Poland",
-        "artwork": "assets/examples/03-en.jpg?v=e583cc61dc",
-        "lightArtwork": "assets/examples/03-en-light.jpg?v=63da566729"
+        "artwork": "assets/examples/03-en.jpg?v=2456f08493",
+        "lightArtwork": "assets/examples/03-en-light.jpg?v=907626c433"
       }
     }
   },
   {
-    "id": "FFD0BE77-F7FD-4BF5-8BAE-D959148DB15A",
+    "id": "0EA5ED1E-8F67-4A18-855C-8A97351DA6CE",
     "copy": {
       "zh-Hant": {
         "title": "結構與懷舊的交織",
@@ -595,7 +595,7 @@ const examples = [
         "portions": [
           {
             "note": "Copal resin",
-            "percentage": 27
+            "percentage": 29
           },
           {
             "note": "Pine tar",
@@ -603,16 +603,16 @@ const examples = [
           },
           {
             "note": "Patchouli",
-            "percentage": 25
+            "percentage": 24
           },
           {
             "note": "Metal",
-            "percentage": 22
+            "percentage": 21
           }
         ],
         "source": "《奔跑的母親》",
-        "artwork": "assets/examples/04.jpg?v=1975457130",
-        "lightArtwork": "assets/examples/04-light.jpg?v=43a9f6d01f"
+        "artwork": "assets/examples/04.jpg?v=12e18007b1",
+        "lightArtwork": "assets/examples/04-light.jpg?v=ea4b1ad3ad"
       },
       "zh-Hans": {
         "title": "空间隐喻",
@@ -620,21 +620,21 @@ const examples = [
         "interpretation": "松露与金属构建的组合，回应火车来回中空间感的错觉，桉树则在苍郁自然背景中引导远去声中空间提示。",
         "portions": [
           {
-            "note": "Eucalyptus",
-            "percentage": 34
-          },
-          {
             "note": "Metal",
-            "percentage": 33
+            "percentage": 42
           },
           {
             "note": "Truffle",
             "percentage": 33
+          },
+          {
+            "note": "Eucalyptus",
+            "percentage": 25
           }
         ],
         "source": "《奔跑的母亲》",
-        "artwork": "assets/examples/04-zh-Hans.jpg?v=d3b68f3520",
-        "lightArtwork": "assets/examples/04-zh-Hans-light.jpg?v=3f4cc85d0d"
+        "artwork": "assets/examples/04-zh-Hans.jpg?v=c4ee778af9",
+        "lightArtwork": "assets/examples/04-zh-Hans-light.jpg?v=ec696c99af"
       },
       "en": {
         "title": "Echoes of Movement",
@@ -642,26 +642,26 @@ const examples = [
         "interpretation": "Green pepper mingles with metal beneath the fading train whistle, while ozone traces the fleeting expanse of lush fields.",
         "portions": [
           {
-            "note": "Green pepper",
-            "percentage": 34
-          },
-          {
             "note": "Metal",
-            "percentage": 33
+            "percentage": 50
           },
           {
             "note": "Ozone",
-            "percentage": 33
+            "percentage": 37
+          },
+          {
+            "note": "Green pepper",
+            "percentage": 13
           }
         ],
         "source": "Running Mother",
-        "artwork": "assets/examples/04-en.jpg?v=1906797e29",
-        "lightArtwork": "assets/examples/04-en-light.jpg?v=407c065912"
+        "artwork": "assets/examples/04-en.jpg?v=a80bacf8c8",
+        "lightArtwork": "assets/examples/04-en-light.jpg?v=7b718bff5e"
       }
     }
   },
   {
-    "id": "3D943022-F1CC-4EDC-B4A1-02651AA3F760",
+    "id": "9E52D85E-09AC-4DF4-814D-8E61C9B1A878",
     "copy": {
       "zh-Hant": {
         "title": "溫暖的提醒",
@@ -669,20 +669,20 @@ const examples = [
         "interpretation": "通寧水包裹著通透的龍涎香，黑醋栗則以凝重的聲音為氛圍帶來沉澱與困惑。",
         "portions": [
           {
-            "note": "Tonic water",
-            "percentage": 34
-          },
-          {
             "note": "Ambergris",
-            "percentage": 33
+            "percentage": 39
           },
           {
             "note": "Blackcurrant",
             "percentage": 33
+          },
+          {
+            "note": "Tonic water",
+            "percentage": 28
           }
         ],
-        "artwork": "assets/examples/05.jpg?v=17ab90e242",
-        "lightArtwork": "assets/examples/05-light.jpg?v=f6001d25ce"
+        "artwork": "assets/examples/05.jpg?v=c70d869f9d",
+        "lightArtwork": "assets/examples/05-light.jpg?v=4c72163919"
       },
       "zh-Hans": {
         "title": "记忆的氤氲",
@@ -690,20 +690,20 @@ const examples = [
         "interpretation": "愈创木与小苍兰的组合回应了“淡黄色碗中盛放的记忆”与“盖子掀起时升起的水汽”，而椴树花的加入则延续了“暖色灯光照在房间里”与“耳边飘荡的泰语声音”的氛围与语言记忆。",
         "portions": [
           {
-            "note": "Guaiac Wood",
-            "percentage": 34
-          },
-          {
             "note": "Freesia",
-            "percentage": 33
+            "percentage": 39
           },
           {
             "note": "Linden blossom",
             "percentage": 33
+          },
+          {
+            "note": "Guaiac Wood",
+            "percentage": 28
           }
         ],
-        "artwork": "assets/examples/05-zh-Hans.jpg?v=d529f6055c",
-        "lightArtwork": "assets/examples/05-zh-Hans-light.jpg?v=750d9d300d"
+        "artwork": "assets/examples/05-zh-Hans.jpg?v=83dfd14788",
+        "lightArtwork": "assets/examples/05-zh-Hans-light.jpg?v=8913ca7029"
       },
       "en": {
         "title": "Echoes of the Bowl",
@@ -711,24 +711,24 @@ const examples = [
         "interpretation": "Tonic water grounds the memory within its glassy confines, while Champagne captures the fleeting steam, and Amber weaves the tang of lingering whispers into a warmly diffused ambient glow, layered with the quiet strength of Matcha.",
         "portions": [
           {
-            "note": "Tonic water",
-            "percentage": 25
-          },
-          {
-            "note": "Champagne",
-            "percentage": 25
-          },
-          {
             "note": "Amber",
-            "percentage": 25
+            "percentage": 33
           },
           {
             "note": "Matcha",
-            "percentage": 25
+            "percentage": 28
+          },
+          {
+            "note": "Tonic water",
+            "percentage": 24
+          },
+          {
+            "note": "Champagne",
+            "percentage": 15
           }
         ],
-        "artwork": "assets/examples/05-en.jpg?v=11fd265342",
-        "lightArtwork": "assets/examples/05-en-light.jpg?v=ee3a0f44f2"
+        "artwork": "assets/examples/05-en.jpg?v=70c4ddbe6a",
+        "lightArtwork": "assets/examples/05-en-light.jpg?v=d0dc5b5e7e"
       }
     }
   }

@@ -560,7 +560,7 @@ const examples = [
       "en": {
         "title": "Whispers of Distance",
         "expression": "We had dreams back then, about literature and love, about travelling across the world. Now, deep in the night, we drink, clinking our glasses together—the sound of dreams shattering.",
-        "interpretation": "Parchment cradles Ink's quiet intensity, Flint sharpens the ritual echo of clinking glasses, and Sea water lingers like the fragile aftermath of shattered dreams, all converging on the aspirational trace of travel.",
+        "interpretation": "Parchment cradles Ink’s quiet intensity, Flint sharpens the ritual echo of clinking glasses, and Sea water lingers like the fragile aftermath of shattered dreams, all converging on the aspirational trace of travel.",
         "portions": [
           {
             "note": "Parchment",

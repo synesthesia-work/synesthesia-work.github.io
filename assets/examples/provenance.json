@@ -1605,5 +1605,10 @@
     "ScentArtworkModel.swift": "34595386f68d42273e90a166c820f8a97488cca4f181b697509faffe70444162",
     "ScentArtworkRenderer.swift": "f84a49174493f4f624233729914a3827edd3dba2103ebfe4c6608fa153be0dc2",
     "ScentArtwork.metal": "f83ff6936f4066be29c311a000ff14766926878fa1a501ec938d50fb6b044213"
+  },
+  "displayTypography": {
+    "zh-Hans": "Ellipses use …….",
+    "zh-Hant": "Ellipses use ⋯⋯.",
+    "en": "Straight quotation marks and apostrophes in generated display copy use curly quotes (‘’“”). Raw generated records are preserved."
   }
 }

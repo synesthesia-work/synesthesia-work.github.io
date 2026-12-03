@@ -90,7 +90,8 @@ nav button:active { background: color-mix(in srgb, var(--foreground) 16%, transp
 nav span { width: var(--space); height: var(--space); border-radius: 50%; background: var(--secondary); opacity: .45; }
 nav [aria-current="true"] span { background: var(--foreground); opacity: 1; }
 #slide-announcement { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-footer { color: var(--secondary); font-size: var(--caption); }
+footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space) var(--section-gap); color: var(--secondary); font-size: var(--caption); }
+footer > a { white-space: nowrap; }
 footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* A square native coordinate space keeps every contour proportional. */

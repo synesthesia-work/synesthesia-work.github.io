@@ -1,7 +1,12 @@
-# 网站文案规范
+# Agent 指引
 
-- 简体与繁体网页文案在汉字与英文、数字之间显式插入普通空格，例如`使用 Synesthesia`、`约 639 MB`、`2026 年 12 月 3 日`。
-- 保留英文词组、专有名称、URL和数字与单位内部有意义的空格，不拆开链接地址、代码标识符或模型名称。
-- 仅调整网页显示文案，不为排版改动用户输入、引用原文或模型数据的原始内容。
-- 三种语言的含义和产品术语保持一致；繁体采用台湾惯用表达，英文使用弯引号及右撇号。
-- 从原生app数据生成网页时，在网页导出层处理混排空格，不将网页间距写回app原生文案。
+开始任务前，读取并遵循 [synesthesia-work 组织规范](https://github.com/synesthesia-work/.github/blob/main/AGENTS.md)，按其中标注的适用范围执行。共享规则只在该仓库维护。
+
+- 本地存在同级的 `.github` 仓库时，读取 `../.github/AGENTS.md`。
+- 否则执行以下只读命令，读取远端最新规范：
+
+```sh
+gh api --hostname github.com repos/synesthesia-work/.github/contents/AGENTS.md -H 'Accept: application/vnd.github.raw+json'
+```
+
+若无法读取，告知用户访问受阻，不要声称已加载规范。

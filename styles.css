@@ -95,59 +95,63 @@ footer > a { white-space: nowrap; }
 footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* A square native coordinate space keeps every contour proportional. */
-#bottle { position: relative; width: var(--bottle-size); aspect-ratio: 1; margin: 0; grid-area: 1 / 1; isolation: isolate; }
+#bottle { --glass-edge: #ffffff38; position: relative; width: var(--bottle-size); aspect-ratio: 1; margin: 0; grid-area: 1 / 1; isolation: isolate; }
 #bottle > div, #bottle > svg { position: absolute; }
-.bottle-halo { inset: -35%; pointer-events: none; }
+.bottle-halo { inset: -35%; opacity: .9; pointer-events: none; }
 .glow-wide::before, .glow-close::before {
   content: ""; position: absolute; inset: 20.588235%;
-  background: conic-gradient(from var(--glow-angle) at 50% 55%, var(--glow-stops));
+  background: conic-gradient(from calc(90deg + var(--glow-angle)) at 50% 55%, var(--glow-stops));
   -webkit-mask: var(--glow-mask) center / 100% 100% no-repeat;
   mask: var(--glow-mask) center / 100% 100% no-repeat;
   animation: glow-turn 16s linear infinite;
 }
-.glow-wide { --glow-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%22.14%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M.395%20.305H.605L.61%20.335C.615%20.365%20.685%20.36%20.685%20.385V.925Q.685%20.935%20.675%20.935H.325Q.315%20.935%20.315%20.925V.385C.315%20.36%20.385%20.365%20.39%20.335Z%22%2F%3E%3Cpath%20d%3D%22M.315%20.075H.685V.14C.635%20.15%20.615%20.165%20.615%20.205V.30Q.615%20.31%20.605%20.31H.395Q.385%20.31%20.385%20.30V.205C.385%20.165%20.365%20.15%20.315%20.14Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); filter: blur(calc(var(--bottle-size) * .12)); opacity: .55; animation: glow-breathe 6s ease-in-out infinite; }
+.glow-wide { --glow-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%22.14%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M.395%20.305H.605L.61%20.335C.615%20.365%20.685%20.36%20.685%20.385V.925Q.685%20.935%20.675%20.935H.325Q.315%20.935%20.315%20.925V.385C.315%20.36%20.385%20.365%20.39%20.335Z%22%2F%3E%3Cpath%20d%3D%22M.315%20.075H.685V.14C.635%20.15%20.615%20.165%20.615%20.205V.30Q.615%20.31%20.605%20.31H.395Q.385%20.31%20.385%20.30V.205C.385%20.165%20.365%20.15%20.315%20.14Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); filter: blur(calc(var(--bottle-size) * .12)); opacity: .625; animation: glow-breathe 6s ease-in-out infinite; }
 .glow-close { --glow-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%22.035%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M.395%20.305H.605L.61%20.335C.615%20.365%20.685%20.36%20.685%20.385V.925Q.685%20.935%20.675%20.935H.325Q.315%20.935%20.315%20.925V.385C.315%20.36%20.385%20.365%20.39%20.335Z%22%2F%3E%3Cpath%20d%3D%22M.315%20.075H.685V.14C.635%20.15%20.615%20.165%20.615%20.205V.30Q.615%20.31%20.605%20.31H.395Q.385%20.31%20.385%20.30V.205C.385%20.165%20.365%20.15%20.315%20.14Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); filter: blur(calc(var(--bottle-size) * .04)); opacity: .65; }
 
 .bottle-body {
   inset: 0;
   clip-path: url(#body-clip);
-  background: linear-gradient(90deg, #ffffff19 30%, #ffffff38 31.8%, #ffffff0b 34%, #ffffff05 50%, #ffffff12 66%, #ffffff45 68.3%, #ffffff12 70%), linear-gradient(180deg, transparent 32%, #ffffff26 39%, #ffffff05 43%, #ffffff09 84%, #ffffff29 91%, #ffffff7a 93.3%, #ffffff10 94%);
-  -webkit-backdrop-filter: blur(.5rem) saturate(1.3);
-  backdrop-filter: blur(.5rem) saturate(1.3);
+  background: linear-gradient(90deg, transparent 31%, #ffffff16 31.7%, #ffffff04 33.3%, transparent 36% 64%, #ffffff06 66.5%, #ffffff1c 68.1%, transparent 69%), linear-gradient(180deg, transparent 33%, #ffffff0d 38.3%, transparent 41% 87%, #ffffff05 91%, #ffffff22 93.25%, transparent 93.8%);
+  -webkit-backdrop-filter: blur(1px) saturate(1.05);
+  backdrop-filter: blur(1px) saturate(1.05);
 }
 .liquid { width: 31%; height: 45%; left: 34.5%; top: 41.25%; clip-path: url(#liquid-clip); overflow: hidden; background: var(--scent-3); }
+#bottle[data-empty] .liquid { background: transparent; }
 .scent-field {
   position: absolute; inset: 0;
-  background: var(--artwork) center / cover no-repeat;
+  background: var(--artwork) center / 100% 100% no-repeat;
   animation: scent-drift 60s linear infinite;
 }
 
 .liquid-glass {
   position: absolute; inset: 0;
-  background: linear-gradient(103deg, #ffffff8a, #ffffff10 7%, transparent 16%, #ffffff08 65%, #ffffff40 98%), linear-gradient(180deg, #ffffff75, transparent 3%, transparent 88%, #ffffff28 97%, #ffffff80);
-  box-shadow: inset 0 1px 1px #ffffffe0, inset 1px 0 2px #ffffff80, inset -1px 0 2px #00000070;
-  border-radius: 2px 2px 16% 16% / 2px 2px 10% 10%;
+  background: linear-gradient(110deg, #ffffff08, transparent 35% 72%, #ffffff05), linear-gradient(180deg, #ffffff14, transparent 2% 94%, #ffffff10);
+  -webkit-backdrop-filter: blur(.35px) saturate(1.03);
+  backdrop-filter: blur(.35px) saturate(1.03);
 }
 .bottle-reflections {
   inset: 0; clip-path: url(#body-clip); pointer-events: none;
-  background: radial-gradient(ellipse 18% 3% at 38% 38%, #ffffff4d, transparent), radial-gradient(ellipse 18% 3% at 63% 38%, #ffffff40, transparent), linear-gradient(90deg, transparent 31.4%, #ffffff55 31.6%, transparent 32.3%, transparent 67.6%, #ffffff40 68.2%, transparent 68.5%);
+  background: linear-gradient(90deg, transparent 31.3%, #ffffff1c 31.6%, transparent 32.3% 67.6%, #ffffff14 68.2%, transparent 68.5%);
 }
 .bottle-cap {
-  z-index: 2; inset: 0; clip-path: url(#cap-clip);
-  background: linear-gradient(180deg, #656568 7.5%, #111113 8.2%, #070709 12.9%, #1c1c1e 14.2%, #0d0d10 15.5%, #303033 18.3%, #171719 20.8%, #080809 23%, #080809 29.6%, #303033 31%);
+  z-index: 3; inset: 0; clip-path: url(#cap-clip);
+  background: linear-gradient(180deg, #ffffff3d 7.5%, #ffffff08 7.923%, #ffffff03 12.905%, #ffffff14 13.845%, #ffffff05 14.785%, #ffffff08 15.49%, #ffffff1a 16.9%, #ffffff2b 18.31%, #ffffff24 19.485%, #ffffff0f 20.895%, transparent 22.305% 30.06%, #ffffff0f 31%), #050506;
 }
-#bottle > svg { z-index: 1; inset: 0; width: 100%; height: 100%; fill: none; stroke: #ffffff45; stroke-width: .0015; pointer-events: none; }
+#bottle > svg { z-index: 2; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--glass-edge); stroke-width: .002; pointer-events: none; }
+#bottle > svg.cap-outline { z-index: 4; stroke: #ffffff29; }
+#bottle .liquid-outline { stroke-width: .004; }
 
 @property --glow-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
 @keyframes glow-turn { to { --glow-angle: 360deg; } }
-@keyframes glow-breathe { 0%, 100% { opacity: .5; } 50% { opacity: .65; } }
-@keyframes scent-drift { from { transform: rotate(0deg) scale(1.77); } to { transform: rotate(360deg) scale(1.77); } }
+@keyframes glow-breathe { 0%, 100% { opacity: .625; } 25% { opacity: .7; } 75% { opacity: .55; } }
+@keyframes scent-drift { from { transform: rotate(0deg) scale(1.763); } to { transform: rotate(360deg) scale(1.763); } }
 .glow-wide, .glow-close { position: absolute; inset: 0; }
 :root[data-theme="light"] { color-scheme: light; --background: #fff; --foreground: #000; --secondary: #3c3c4399; --paper: #f2f2f7; --separator: #3c3c434a; --rule: #3c3c434a; --control: #f2f2f7d9; }
 :root[data-theme="light"] #examples { --scent-1: var(--scent-1-light); --scent-2: var(--scent-2-light); --scent-3: var(--scent-3-light); --scent-4: var(--scent-4-light); }
 :root[data-theme="light"] .bottle-halo { opacity: .75; }
-:root[data-theme="light"] .bottle-body { background: linear-gradient(90deg, #00000004 31%, #00000016 31.8%, #ffffff90 33.5%, #ffffff05 50%, #ffffff70 66%, #00000016 68.3%, transparent 69%), linear-gradient(180deg, transparent 33%, #00000012 39%, #ffffff40 44%, #00000004 85%, #00000019 92%, #ffffffa0 93.3%, transparent 94%); }
-:root[data-theme="light"] #bottle > svg { stroke: #00000035; }
+:root[data-theme="light"] #bottle { --glass-edge: #00000028; }
+:root[data-theme="light"] .bottle-body { background: linear-gradient(90deg, transparent 31%, #0000000d 31.7%, #ffffff30 33.3%, transparent 36% 64%, #ffffff24 66.5%, #00000010 68.1%, transparent 69%), linear-gradient(180deg, transparent 33%, #00000008 38.3%, transparent 41% 87%, #00000004 91%, #ffffff40 93.25%, transparent 93.8%), #00000008; }
+:root[data-theme="light"] .liquid-glass { background: linear-gradient(110deg, #ffffff18, transparent 35% 72%, #ffffff08), linear-gradient(180deg, #ffffff30, transparent 2% 94%, #ffffff20), #0000000f; }
 
 @media (max-width: 1100px) and (min-width: 901px) { #examples { column-gap: 1.5rem; } #bottle-stage { --bottle-size: 26.5rem; } }
 @media (max-width: 900px) {
@@ -162,10 +166,11 @@ footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 @media (max-width: 360px) { #bottle-stage { --bottle-size: 21.5rem; } }
 :root[data-theme="light"] li { --note-color: var(--note-light); }
+:root[data-theme="light"] li i { background: radial-gradient(ellipse at 32% 10%, #ffffff80, transparent 60%), linear-gradient(#ffffff26, #0000000d), color-mix(in srgb, var(--note-color) 65%, var(--paper)); box-shadow: inset 0 1px 1px #ffffffe0, inset 0 -1px 1px #00000026; }
 
 @media (prefers-reduced-motion: reduce) { .scent-field, .glow-wide, .glow-wide::before, .glow-close::before { animation: none; } nav button { transition: none; } }
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
-  label, li i, .bottle-body { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  label, li i, .bottle-body, .liquid-glass { -webkit-backdrop-filter: none; backdrop-filter: none; }
   label { background: var(--paper); }
 }
 @media (prefers-contrast: more) { :root[data-theme] { --secondary: var(--foreground); --separator: currentColor; } nav span { opacity: .7; } #bottle > svg { stroke: var(--foreground); stroke-width: .003; } }

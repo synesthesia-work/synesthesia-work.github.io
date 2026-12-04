@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <title>Synesthesia share artwork</title>
+    <link rel="stylesheet" href="../styles.css">
+    <!-- Render at 1200 × 630. The empty bottle uses the website’s glass layers
+         with the app’s default generation spectrum frozen at its first frame. -->
+    <style>
+      body { position: relative; width: 1200px; height: 630px; margin: 0; padding: 0; overflow: hidden; }
+      #examples { --glow-stops: #0a84ff, #64d2ff, #bf5af2, #ff375f, #ff9f0a, #ff375f, #0a84ff; display: block; position: absolute; top: 14px; left: 360px; width: 480px; max-width: none; margin: 0; }
+      #bottle { --bottle-size: 480px; }
+      h1 { position: absolute; top: 512px; left: 0; right: 0; margin: 0; text-align: center; font-size: 54px; line-height: 1.2; font-weight: 650; letter-spacing: -1.5px; }
+      *, *::before, *::after { animation: none !important; }
+    </style>
+  </head>
+  <body>
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <path id="body-shape" d="M.395 .305H.605L.61 .335C.615 .365 .685 .36 .685 .385V.925Q.685 .935 .675 .935H.325Q.315 .935 .315 .925V.385C.315 .36 .385 .365 .39 .335Z"/>
+        <path id="cap-shape" d="M.315 .075H.685V.14C.635 .15 .615 .165 .615 .205V.30Q.615 .31 .605 .31H.395Q.385 .31 .385 .30V.205C.385 .165 .365 .15 .315 .14Z"/>
+        <path id="liquid-shape" d="M.015 0H.985Q1 0 1 .015L.9123 .9226A.12 .082667 0 0 1 .7927 1H.2073A.12 .082667 0 0 1 .0877 .9226L0 .015Q0 0 .015 0Z"/>
+        <clipPath id="body-clip" clipPathUnits="objectBoundingBox"><use href="#body-shape"/></clipPath>
+        <clipPath id="cap-clip" clipPathUnits="objectBoundingBox"><use href="#cap-shape"/></clipPath>
+        <clipPath id="liquid-clip" clipPathUnits="objectBoundingBox"><use href="#liquid-shape"/></clipPath>
+      </defs>
+    </svg>
+    <div id="examples">
+      <figure id="bottle" data-empty role="img" aria-label="An empty glass perfume bottle surrounded by a spectrum of light.">
+        <div class="bottle-halo" aria-hidden="true"><div class="glow-wide"></div><div class="glow-close"></div></div>
+        <div class="bottle-body" aria-hidden="true"></div>
+        <div class="liquid" aria-hidden="true"><div class="liquid-glass"></div></div>
+        <div class="bottle-reflections" aria-hidden="true"></div>
+        <div class="bottle-cap" aria-hidden="true"></div>
+        <svg viewBox="0 0 1 1" aria-hidden="true">
+          <use href="#body-shape"/>
+          <svg x=".345" y=".4125" width=".31" height=".45" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+            <use href="#liquid-shape" class="liquid-outline"/>
+          </svg>
+        </svg>
+        <svg class="cap-outline" viewBox="0 0 1 1" aria-hidden="true"><use href="#cap-shape"/></svg>
+      </figure>
+    </div>
+    <h1>Synesthesia</h1>
+  </body>
+</html>

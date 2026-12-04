@@ -6,12 +6,33 @@
     <meta name="color-scheme" content="dark light">
     <meta name="description" content="An experiment in words and senses.">
     <title>Synesthesia</title>
-    <link rel="icon" href="favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" href="assets/favicon.png" sizes="64x64">
-    <script src="theme.js?v=778d016d60"></script>
-    <link rel="stylesheet" href="styles.css?v=e438550538">
-    <script src="examples.js?v=63bdea0e68" defer></script>
-    <script src="app.js?v=555ff5716d" defer></script>
+    <link rel="canonical" href="https://synesthesia.work/">
+    <link rel="alternate" hreflang="en" href="https://synesthesia.work/en/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://synesthesia.work/zh-Hans/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://synesthesia.work/zh-Hant/">
+    <link rel="alternate" hreflang="x-default" href="https://synesthesia.work/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Synesthesia">
+    <meta property="og:title" content="Synesthesia">
+    <meta property="og:description" content="An experiment in words and senses.">
+    <meta property="og:url" content="https://synesthesia.work/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://synesthesia.work/assets/share.jpg?v=ee75503217">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="An empty glass perfume bottle surrounded by a spectrum of light.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Synesthesia">
+    <meta name="twitter:description" content="An experiment in words and senses.">
+    <meta name="twitter:image" content="https://synesthesia.work/assets/share.jpg?v=ee75503217">
+    <meta name="twitter:image:alt" content="An empty glass perfume bottle surrounded by a spectrum of light.">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/assets/favicon.png" sizes="64x64">
+    <script src="/theme.js?v=778d016d60"></script>
+    <link rel="stylesheet" href="/styles.css?v=c8ef5aad6f">
+    <script src="/examples.js?v=63bdea0e68" defer></script>
+    <script src="/app.js?v=d7fb85fa1a" defer></script>
   </head>
   <body>
     <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -20,9 +41,8 @@
         <path id="cap-shape" d="M.315 .075H.685V.14C.635 .15 .615 .165 .615 .205V.30Q.615 .31 .605 .31H.395Q.385 .31 .385 .30V.205C.385 .165 .365 .15 .315 .14Z"/>
         <clipPath id="body-clip" clipPathUnits="objectBoundingBox"><use href="#body-shape"/></clipPath>
         <clipPath id="cap-clip" clipPathUnits="objectBoundingBox"><use href="#cap-shape"/></clipPath>
-        <clipPath id="liquid-clip" clipPathUnits="objectBoundingBox">
-          <path d="M.015 0H.985Q1 0 1 .015L.915 .92Q.905 1 .79 1H.21Q.095 1 .085 .92L0 .015Q0 0 .015 0Z"/>
-        </clipPath>
+        <path id="liquid-shape" d="M.015 0H.985Q1 0 1 .015L.9123 .9226A.12 .082667 0 0 1 .7927 1H.2073A.12 .082667 0 0 1 .0877 .9226L0 .015Q0 0 .015 0Z"/>
+        <clipPath id="liquid-clip" clipPathUnits="objectBoundingBox"><use href="#liquid-shape"/></clipPath>
       </defs>
     </svg>
     <header>
@@ -60,8 +80,11 @@
             <div class="bottle-cap" aria-hidden="true"></div>
             <svg viewBox="0 0 1 1" aria-hidden="true">
               <use href="#body-shape"/>
-              <use href="#cap-shape"/>
+              <svg x=".345" y=".4125" width=".31" height=".45" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+                <use href="#liquid-shape" class="liquid-outline"/>
+              </svg>
             </svg>
+            <svg class="cap-outline" viewBox="0 0 1 1" aria-hidden="true"><use href="#cap-shape"/></svg>
           </figure>
         </div>
         <article>
@@ -86,7 +109,7 @@
     </main>
     <footer>
       <span>Copyright © 2026 <a href="https://kus.ai">Kusa Zhang Xingtian</a></span>
-      <a id="privacy-policy" href="privacy/en.html" data-i18n="privacy">Privacy Policy</a>
+      <a id="privacy-policy" href="/privacy/en.html" data-i18n="privacy">Privacy Policy</a>
     </footer>
   </body>
 </html>

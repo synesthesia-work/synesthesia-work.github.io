@@ -1,12 +1,14 @@
 const translations = {
   "zh-Hans": {
+    "locale": "zh_CN",
+    "shareImageAlt": "空的玻璃香水瓶，周围环绕着彩色光晕。",
     "welcome": "Synesthesia 会嗅嗅你的文字，将其放入香水瓶中，让它们交织成艺术。",
     "tagline": "文字通感实验",
     "privacy": "隐私政策",
     "floral": "花香",
     "wood": "木质与苔藓",
     "animal": "皮革与动物气息",
-    "meta": "Synesthesia 文字通感实验。Synesthesia 会嗅嗅这些字，将其放入香水瓶中。",
+    "meta": "文字通感实验",
     "drink": "茶与饮品",
     "spice": "香辛料",
     "material": "实物与材质",
@@ -18,13 +20,15 @@ const translations = {
     "whiteFloral": "白花"
   },
   "zh-Hant": {
+    "locale": "zh_TW",
+    "shareImageAlt": "空的玻璃香水瓶，周圍環繞著彩色光暈。",
     "welcome": "Synesthesia 會嗅嗅你的文字，將其放入香水瓶中，讓它們交織成藝術。",
     "tagline": "文字通感實驗",
     "privacy": "隱私權政策",
     "floral": "花香",
     "wood": "木質與苔蘚",
     "animal": "皮革與動物氣息",
-    "meta": "Synesthesia 文字通感實驗。Synesthesia 會嗅嗅這些字，將其放入香水瓶中。",
+    "meta": "文字通感實驗",
     "drink": "茶與飲品",
     "spice": "香辛料",
     "material": "實物與材質",
@@ -36,13 +40,15 @@ const translations = {
     "whiteFloral": "白花"
   },
   "en": {
+    "locale": "en_US",
+    "shareImageAlt": "An empty glass perfume bottle surrounded by a spectrum of light.",
     "welcome": "Synesthesia takes a sniff of your words and puts them in a perfume bottle, weaving them into art.",
     "tagline": "An experiment in words and senses.",
     "privacy": "Privacy Policy",
     "floral": "Floral",
     "wood": "Woods & Mosses",
     "animal": "Leather & Animalic",
-    "meta": "Synesthesia. An experiment in words and senses. Synesthesia takes a sniff of your words and puts them in a perfume bottle, weaving them into art.",
+    "meta": "An experiment in words and senses.",
     "drink": "Tea & Drinks",
     "spice": "Spices",
     "material": "Objects & Materials",
@@ -89,7 +95,7 @@ function loadArtwork(source) {
         image.src = '';
         reject(new Error('Artwork image timed out'));
       }, 4000);
-      image.src = source;
+      image.src = new URL(source, `${location.origin}/`).href;
       image.decode().then(() => resolve(image), reject).finally(() => clearTimeout(timer));
     });
     artworkCache.set(source, ready);
@@ -268,9 +274,22 @@ function setLanguage(nextLanguage) {
       element.textContent = text;
     }
   });
-  document.querySelector('#privacy-policy').href = `privacy/${language}.html`;
+  document.querySelector('#privacy-policy').href = `/privacy/${language}.html`;
   languagePicker.value = language;
-  document.querySelector('meta[name="description"]').content = copy.meta;
+  document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]').forEach(meta => {
+    meta.content = copy.meta;
+  });
+  document.querySelectorAll('meta[property="og:image:alt"], meta[name="twitter:image:alt"]').forEach(meta => {
+    meta.content = copy.shareImageAlt;
+  });
+  document.querySelector('meta[property="og:locale"]').content = copy.locale;
+  const url = new URL(location.href);
+  url.pathname = `/${language}/`;
+  url.searchParams.delete('lang');
+  history.replaceState(null, '', url);
+  const canonical = new URL(url.pathname, document.querySelector('link[hreflang="x-default"]').href).href;
+  document.querySelector('link[rel="canonical"]').href = canonical;
+  document.querySelector('meta[property="og:url"]').content = canonical;
   announcement.textContent = '';
   renderExample();
   sizeExamples();
@@ -345,18 +364,16 @@ bottleStage.addEventListener('pointerup', event => {
 });
 bottleStage.addEventListener('pointercancel', () => { pointerStart = null; });
 
-// An explicit URL language takes priority; otherwise follow the browser.
+// Legacy query links take priority over language paths and browser preferences.
 function syncLanguage() {
   const requestedLanguage = new URLSearchParams(location.search).get('lang');
   setLanguage(resolveLanguage(requestedLanguage)
+    || resolveLanguage(location.pathname.split('/')[1])
     || (navigator.languages || [navigator.language]).map(resolveLanguage).find(Boolean) || 'en');
 }
 syncLanguage();
 window.addEventListener('languagechange', syncLanguage);
 languagePicker.addEventListener('change', () => {
-  const url = new URL(location.href);
-  url.searchParams.set('lang', languagePicker.value);
-  history.replaceState(null, '', url);
   setLanguage(languagePicker.value);
 });
 

@@ -35,6 +35,9 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Restore site output ownership
+        # Jekyll runs in a container and creates the output as root.
+        run: sudo chown -R "$(id -u):$(id -g)" _site
       - name: Build localized share pages
         run: node scripts/build-share-pages.mjs _site
       - name: Upload artifact

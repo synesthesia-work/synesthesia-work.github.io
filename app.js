@@ -5,6 +5,7 @@ const translations = {
     "welcome": "Synesthesia 会嗅嗅你的文字，将其放入香水瓶中，让它们交织成艺术。",
     "tagline": "文字通感实验",
     "privacy": "隐私政策",
+    "download": "在 App Store 下载",
     "floral": "花香",
     "wood": "木质与苔藓",
     "animal": "皮革与动物气息",
@@ -25,6 +26,7 @@ const translations = {
     "welcome": "Synesthesia 會嗅嗅你的文字，將其放入香水瓶中，讓它們交織成藝術。",
     "tagline": "文字通感實驗",
     "privacy": "隱私權政策",
+    "download": "在 App Store 下載",
     "floral": "花香",
     "wood": "木質與苔蘚",
     "animal": "皮革與動物氣息",
@@ -45,6 +47,7 @@ const translations = {
     "welcome": "Synesthesia takes a sniff of your words and puts them in a perfume bottle, weaving them into art.",
     "tagline": "An experiment in words and senses.",
     "privacy": "Privacy Policy",
+    "download": "Download on the App Store",
     "floral": "Floral",
     "wood": "Woods & Mosses",
     "animal": "Leather & Animalic",
@@ -274,6 +277,9 @@ function setLanguage(nextLanguage) {
       element.textContent = text;
     }
   });
+  const downloadBadge = document.querySelector('#availability img');
+  downloadBadge.src = `/assets/app-store-${language}.svg`;
+  downloadBadge.alt = copy.download;
   document.querySelector('#privacy-policy').href = `/privacy/${language}.html`;
   languagePicker.value = language;
   document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]').forEach(meta => {

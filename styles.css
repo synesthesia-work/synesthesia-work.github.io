@@ -39,7 +39,10 @@ select { -webkit-appearance: none; appearance: none; display: block; min-width: 
 option { background: var(--paper); color: var(--foreground); }
 main { margin-block: var(--layout-gap) var(--section-gap); overflow-x: clip; }
 main > header { max-width: var(--content-width); margin: 0 auto var(--layout-gap); text-align: center; }
-#availability { margin: var(--space) 0 0; color: var(--secondary); font-size: var(--caption); }
+#availability { margin: var(--section-gap) 0 0; }
+#availability a { display: inline-flex; padding: .25rem; border-radius: .5rem; }
+#availability img { display: block; width: auto; height: 2.5rem; }
+#availability a:focus-visible { outline: 2px solid var(--foreground); outline-offset: 4px; }
 hgroup p { margin-top: var(--space); }
 h1 { font-size: 2.5rem; font-weight: 650; letter-spacing: -1px; text-wrap: balance; }
 main > header > p:not(#availability) { margin: var(--section-gap) auto 0; color: var(--secondary); }

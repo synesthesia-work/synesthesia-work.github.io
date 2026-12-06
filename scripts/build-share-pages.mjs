@@ -16,6 +16,8 @@ for (const [language, copy] of Object.entries(translations)) {
     .replace('<html lang="en">', `<html lang="${language}">`)
     .replace('href="/privacy/en.html"', `href="/privacy/${language}.html"`)
     .replace('data-i18n="privacy">Privacy Policy', `data-i18n="privacy">${copy.privacy}`)
+    .replace('src="/assets/app-store-en.svg"', `src="/assets/app-store-${language}.svg"`)
+    .replace('alt="Download on the App Store"', `alt="${copy.download}"`)
     .replaceAll(translations.en.meta, copy.meta)
     .replaceAll(translations.en.shareImageAlt, copy.shareImageAlt)
     .replace('property="og:locale" content="en_US"', `property="og:locale" content="${copy.locale}"`)

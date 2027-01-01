@@ -1,4 +1,4 @@
-// Current v18 iPhone results for all five examples and all three languages, with matching native light/dark artwork.
+// Apple Intelligence on iPhone 17e, v27 (bb4aed8). Swift selected each reading from the recorded responses for its language.
 const scentNotes = {
   "Eucalyptus": {
     "id": "eucalyptus",
@@ -402,17 +402,30 @@ const scentNotes = {
     "family": "green",
     "lightP3": "color(display-p3 0.57250519 0.62952942 0.46902252)",
     "darkP3": "color(display-p3 0.48560930 0.53478736 0.39705401)"
+  },
+  "Tonka Bean": {
+    "id": "fa06faad3cd2adb7",
+    "names": {
+      "zh-Hans": "零陵香豆",
+      "zh-Hant": "零陵香豆",
+      "en": "Tonka Bean"
+    },
+    "light": "#78533D",
+    "dark": "#654633",
+    "family": "spice",
+    "lightP3": "color(display-p3 0.46326750 0.32457863 0.23081233)",
+    "darkP3": "color(display-p3 0.38838455 0.27456189 0.19532258)"
   }
 };
 
 const examples = [
   {
-    "id": "45F51D83-2522-4436-AC3B-B72006B059CA",
+    "id": "9FC379DA-D197-40F2-B1DD-C7A846B0C5E9",
     "copy": {
       "zh-Hant": {
-        "title": "清新與溫暖的交織",
+        "title": "對孩子的關懷與懷念",
         "expression": "將來她一定真能夠同愁他們孩子們的小愁ㄦ，同樂他們孩子們的小快樂，總還常常戀記著她自己小時候的情景，和那些快活的夏季天。",
-        "interpretation": "尤加利與黃葵籽的融合，帶來清新與柔軟的記憶，彷彿帶著過去的溫暖回憶與自然力量的印記。",
+        "interpretation": "濃郁的尤加利氣息彷彿帶著孩子們的歡笑與安心，黃葵籽如同柔軟的記憶，靜靜承載著對童年夏日的溫柔懷念。",
         "portions": [
           {
             "note": "Eucalyptus",
@@ -428,9 +441,9 @@ const examples = [
         "lightArtwork": "assets/examples/01-light.jpg?v=3427aca81e"
       },
       "zh-Hans": {
-        "title": "童年回忆的芬芳",
+        "title": "童年与孩子们的小快乐",
         "expression": "将来她一定真能够同愁他们孩子们的小愁ㄦ，同乐他们孩子们的小快乐，总还常常恋记着她自己小时候的情景，和那些快活的夏季天。",
-        "interpretation": "天竺葵与青草的交织，带来清新自然的童年印记，象征轻松自在的时光。",
+        "interpretation": "天竺葵带来柔软细腻的自然气息，青草映衬阳光下的欢声笑语。",
         "portions": [
           {
             "note": "Geranium",
@@ -446,9 +459,9 @@ const examples = [
         "lightArtwork": "assets/examples/01-zh-Hans-light.jpg?v=c54bb3fa8d"
       },
       "en": {
-        "title": "Warm Nostalgia Blend",
+        "title": "Finding Joy in Simple Joys",
         "expression": "How she would feel with all their simple sorrows, and find a pleasure in all their simple joys, remembering her own child-life, and the happy summer days.",
-        "interpretation": "Green pepper, parchment, and amber weave nostalgia, grounding sensory contrast with gentle contrast.",
+        "interpretation": "Warm amber grounds memories of green pepper fields and aged parchment whispers.",
         "portions": [
           {
             "note": "Green pepper",
@@ -470,12 +483,12 @@ const examples = [
     }
   },
   {
-    "id": "BD0C65DE-334F-4ED2-8BCA-107070835444",
+    "id": "21CB3393-E96E-413B-9F50-21D4FA9EBE50",
     "copy": {
       "zh-Hant": {
-        "title": "壓力下的自然之聲",
+        "title": "持續前進的奮鬥歷程",
         "expression": "明天我們會跑得更快一點，兩手伸得更遠一點⋯⋯總有一天——於是我們繼續往前掙扎，像逆流中的扁舟，被浪頭不斷地向後推。",
-        "interpretation": "廣藿香、孜然與海水的交織，呈現出阻力與疲憊的氛圍，彷彿在潮汐與汗感中沉浸於壓力的循環中。",
+        "interpretation": "廣藿香帶有深濕泥土與草木的質感，孜然蘊含熱辛與汗感的堅韌力量。",
         "portions": [
           {
             "note": "Patchouli",
@@ -495,9 +508,9 @@ const examples = [
         "lightArtwork": "assets/examples/02-light.jpg?v=b30d29f848"
       },
       "zh-Hans": {
-        "title": "运动与阻力",
+        "title": "向前挣扎的奔跑",
         "expression": "明天我们会跑得更快一点，两手伸得更远一点……总有一天——于是我们继续往前挣扎，像逆流中的扁舟，被浪头不断地向后推。",
-        "interpretation": "莳萝与海水的交织带来清新与潮湿的交织感，象征运动中的活力与前进的阻碍。",
+        "interpretation": "莳萝气息如晨雾，包裹着坚韧的步伐，海水味道如潮汐，推动着无尽的坚持。",
         "portions": [
           {
             "note": "Dill",
@@ -513,9 +526,9 @@ const examples = [
         "lightArtwork": "assets/examples/02-zh-Hans-light.jpg?v=e5bb0fe82a"
       },
       "en": {
-        "title": "Rooted Motion",
+        "title": "Against the Current, Forward Still",
         "expression": "Tomorrow we will run faster, stretch out our arms farther…And then one fine morning—So we beat on, boats against the current, borne back ceaselessly into the past.",
-        "interpretation": "Carrot, oak, and sea water blend to convey movement-driven vitality, resistance, and the weight of history.",
+        "interpretation": "Carrot and oak weave strength through the salty sea breeze.",
         "portions": [
           {
             "note": "Carrot",
@@ -537,30 +550,34 @@ const examples = [
     }
   },
   {
-    "id": "387B7CAE-00BB-4832-B4A7-B811280805AE",
+    "id": "F87A1F25-4BFC-4B41-994D-45B03CEF36C2",
     "copy": {
       "zh-Hant": {
-        "title": "沉重的交織",
+        "title": "夢想破碎的共鳴",
         "expression": "那時我們有夢，關於文學，關於愛情，關於穿越世界的旅行。如今我們深夜飲酒，杯子碰到一起，都是夢破碎的聲音。",
-        "interpretation": "干邑與威士忌交織的氣息，如打破寧靜的聲音，帶出沉浸在無奈中的沉重意象，橡木與酒精的層次感更顯其複雜與壓抑。",
+        "interpretation": "羊皮紙的氣息，映照破碎的書頁痕跡，干邑的餘韻，與橡木酒桶的紋理共鳴。",
         "portions": [
           {
-            "note": "Cognac",
-            "percentage": 52
+            "note": "Parchment",
+            "percentage": 38
           },
           {
-            "note": "Whiskey",
-            "percentage": 48
+            "note": "Cognac",
+            "percentage": 33
+          },
+          {
+            "note": "Tonka Bean",
+            "percentage": 29
           }
         ],
         "source": "《波蘭來客》",
-        "artwork": "assets/examples/03.jpg?v=43d3fd24c3",
-        "lightArtwork": "assets/examples/03-light.jpg?v=3b69e40a99"
+        "artwork": "assets/examples/03.jpg?v=090dbb4559",
+        "lightArtwork": "assets/examples/03-light.jpg?v=c77b334605"
       },
       "zh-Hans": {
-        "title": "探索的混合气味",
+        "title": "梦境与破碎的声响",
         "expression": "那时我们有梦，关于文学，关于爱情，关于穿越世界的旅行。如今我们深夜饮酒，杯子碰到一起，都是梦破碎的声音。",
-        "interpretation": "墨水、芬博斯灌木与威士忌交织，形成声音的象征与想象力的载体——探索的标记，如未知的土地与沉淀的酒香交织成图景。",
+        "interpretation": "墨水的质感凝练，如同书页间的沉默，芬博斯灌木的干草气息，勾勒出旅途的痕迹。",
         "portions": [
           {
             "note": "Ink",
@@ -580,9 +597,9 @@ const examples = [
         "lightArtwork": "assets/examples/03-zh-Hans-light.jpg?v=94ad054aa2"
       },
       "en": {
-        "title": "Echoes of Thought",
+        "title": "Dreams Shattering in the Night",
         "expression": "We had dreams back then, about literature and love, about travelling across the world. Now, deep in the night, we drink, clinking our glasses together—the sound of dreams shattering.",
-        "interpretation": "Parchment, Ink, Flint, and Sea water blend to craft a ritual echo where fragile aftermath and aspirational trace meet an intellectual backdrop.",
+        "interpretation": "Ink, parchment, and flint echo the collapse of dreams, where literature and travel dissolve into tangible reality.",
         "portions": [
           {
             "note": "Parchment",
@@ -608,12 +625,12 @@ const examples = [
     }
   },
   {
-    "id": "AA8186F9-FA2E-45A8-9589-D4AF6B3DFA2B",
+    "id": "8A948CB1-D74A-4CD0-906A-7DAAD7913432",
     "copy": {
       "zh-Hant": {
-        "title": "結構與懷舊的交織",
+        "title": "火車與矮屋的童年風景",
         "expression": "每當火車來而復去，鐵軌兩旁的矮屋就顯得更其矮小，蒼鬱的綠野舒展成為全部的天地。遠去的笛聲揭開了天空的奧秘。只有這時，你心甘情願做成了小孩。",
-        "interpretation": "松焦油與金屬的結構性壓迫，透過廣藿香與柯巴脂的舒緩與沉澱，勾勒出懷舊感的沉靜圖景。",
+        "interpretation": "柯巴脂的清亮樹脂，映襯火車來回的童年風景，松焦油的燻黑木材，帶出純真與遠去的懷念。",
         "portions": [
           {
             "note": "Copal resin",
@@ -637,9 +654,9 @@ const examples = [
         "lightArtwork": "assets/examples/04-light.jpg?v=ea4b1ad3ad"
       },
       "zh-Hans": {
-        "title": "自然与工业的交织",
+        "title": "火车与矮屋的童年瞬间",
         "expression": "每当火车来而复去，铁轨两旁的矮屋就显得更其矮小，苍郁的绿野舒展成为全部的天地。远去的笛声揭开了天空的奥秘。只有这时，你心甘情愿做成了小孩。",
-        "interpretation": "金属的坚硬与松露的湿润、桉树的清凉交织，构成自然与人工的对话空间，展现自然在结构中的展现与提示。",
+        "interpretation": "火车驶过，冰冷的金属映衬出童年的轨迹，矮屋内，松露气息与湿土交织成回忆。",
         "portions": [
           {
             "note": "Metal",
@@ -659,9 +676,9 @@ const examples = [
         "lightArtwork": "assets/examples/04-zh-Hans-light.jpg?v=ec696c99af"
       },
       "en": {
-        "title": "Industrial Horizon",
+        "title": "Childhood Amidst Trains and Fields",
         "expression": "The small houses by the railroad tracks appeared even smaller whenever the trains came and went, and the lush, green fields unfolded, expanding to fill heaven and earth. The fading whistle revealed the mystery of the sky. Only at such moments did you wish you were a child again.",
-        "interpretation": "Metal, ozone, and green pepper blend to frame a structural expanse marked by natural rhythms and fleeting intensity.",
+        "interpretation": "Trains and fields evoke nostalgia through structural presence and natural expanse marked by ozone and green pepper.",
         "portions": [
           {
             "note": "Metal",
@@ -683,12 +700,12 @@ const examples = [
     }
   },
   {
-    "id": "38DE5633-543F-4C3C-9E99-BA26C0BD21FA",
+    "id": "301E0F3D-76A3-449A-BBE3-73495B40B9F5",
     "copy": {
       "zh-Hant": {
-        "title": "海邊迷霧的交織",
+        "title": "碗中記憶的氤氳氣息",
         "expression": "盛放在這淡黃色碗中的我的記憶。蓋子掀起的瞬間，氤氳而上的水汽，飄散在暖色燈光的小房間，居住在這裡的我的記憶。酸酸的，在我的耳邊說著我聽不懂的泰語。",
-        "interpretation": "鹹潤與深色酸澀交織，包裹著氣泡般的迷離與提醒，營造出困惑與沉靜的氛圍。",
+        "interpretation": "記憶如龍涎香般的鹹潤海風，透過碗中水汽與房間氛圍呈現，黑醋栗般的酸澀與深色凝滯，隱藏著語言困惑的沉重。",
         "portions": [
           {
             "note": "Ambergris",
@@ -707,9 +724,9 @@ const examples = [
         "lightArtwork": "assets/examples/05-light.jpg?v=4c72163919"
       },
       "zh-Hans": {
-        "title": "自然氛围",
+        "title": "记忆与温暖的房间",
         "expression": "盛放在这淡黄色碗中的我的记忆。盖子掀起的瞬间，氤氲而上的水汽，飘散在暖色灯光的小房间，居住在这里的我的记忆。酸酸的，在我的耳边说着我听不懂的泰语。",
-        "interpretation": "小苍兰、椴树花与愈创木交织，带来清新与温暖的氛围，如同氤氲的容器色调与语言记忆共鸣。",
+        "interpretation": "小苍兰如清透鲜花的记忆，椴树花轻盈蜜甜的芬芳，藏着温暖与安宁的深情。",
         "portions": [
           {
             "note": "Freesia",
@@ -728,9 +745,9 @@ const examples = [
         "lightArtwork": "assets/examples/05-zh-Hans-light.jpg?v=8913ca7029"
       },
       "en": {
-        "title": "Layered Reflections",
+        "title": "Memories in a Yellow Bowl",
         "expression": "My memories, held in this pale yellow bowl. The moment the lid is lifted, steam rises and drifts through the small, warmly lit room—the memories of my life here. Tangy, they whisper in my ear in Thai, in words I cannot understand.",
-        "interpretation": "Amber, Matcha, Tonic water, and Champagne blend into a contained glow, where evaporating traces whisper of lingering warmth and subtle effervescence.",
+        "interpretation": "Memories in a yellow bowl whisper softly, blending amber warmth and matcha freshness.",
         "portions": [
           {
             "note": "Amber",
